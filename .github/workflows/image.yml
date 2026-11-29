@@ -1,0 +1,28 @@
+name: Story images
+on:
+  push:
+    branches: [main]
+    paths: ["image/scripts/**", "tools/image.mjs", ".github/workflows/image.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: image
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Make missing images
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/image.mjs
+      - name: Save the new files
+        if: always()
+        run: |
+          git config user.name "VELORA images"
+          git config user.email "images@users.noreply.github.com"
+          git add image/out
+          git diff --cached --quiet || (git commit -m "Story images: new files" && git pull --rebase && git push)
