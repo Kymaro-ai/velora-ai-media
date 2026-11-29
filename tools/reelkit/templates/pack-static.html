@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{margin:0;overflow:hidden;background:#061514}
+.f{position:absolute;inset:0;background:radial-gradient(900px 800px at 50% 60%,#16403b,#061514 72%)}
+.k{position:absolute;left:70px;top:70px;font:500 24px "Inter";letter-spacing:.3em;color:#2FE0CF}
+.n{position:absolute;right:70px;top:60px;font:300 30px "Inter Display";color:#9fb3b0}
+.t{position:absolute;left:70px;right:70px;font:300 92px/1.02 "Inter Display";letter-spacing:-.045em;color:#F4EFE6}
+.s{position:absolute;left:70px;right:70px;font:400 36px/1.35 "Inter";color:#bcd0cc}
+.num{display:inline-block;width:96px;height:96px;border-radius:50%;background:#F1DDB6;color:#071C1B;font:500 56px/96px "Inter Display";text-align:center;margin-bottom:22px}
+.shot{position:absolute;border-radius:42px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.45),0 40px 90px rgba(0,0,0,.8)}
+.shot img{display:block;width:100%}
+.opt{display:flex;align-items:center;gap:26px;padding:30px 36px;margin-bottom:26px;border-radius:34px;background:rgba(10,40,38,.9);border:2px solid rgba(47,224,207,.35);font:500 46px "Inter";color:#F4EFE6}
+.opt b{flex:0 0 90px;height:90px;border-radius:50%;background:#F1DDB6;color:#071C1B;font:500 52px/90px "Inter Display";text-align:center}
+.thought{position:absolute;width:150px;height:150px;border-radius:50%;background:rgba(244,239,230,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+svg.full{position:absolute;left:0;top:0}
+</style></head><body><div id="root"></div>
+<script src="/home/claude/ig/kit/person.js"></script><script src="/home/claude/ig/kit/person3.js"></script>
+<script>
+const cp=x=>JSON.parse(JSON.stringify(x));
+function man(svg,P,x,y,s,mood){const p=PersonHuman(svg);p.mood=mood;p.draw(P,x,y,s);}
+function frame(w,h,html){document.body.style.width=w+"px";document.body.style.height=h+"px";const r=document.getElementById("root");r.innerHTML=`<div class="f"></div>${html}<svg class="full" width="${w}" height="${h}" id="sv"></svg>`;return document.getElementById("sv");}
+const ICON={cake:'<svg width="90" height="90" viewBox="0 0 90 90"><rect x="15" y="45" width="60" height="32" rx="6" fill="#ff8a7a"/><rect x="15" y="40" width="60" height="12" rx="6" fill="#F1DDB6"/><rect x="42" y="20" width="6" height="20" fill="#2FE0CF"/><path d="M45 8 q6 8 0 12 q-6-4 0-12z" fill="#D8BB8A"/></svg>',
+ letter:'<svg width="90" height="90" viewBox="0 0 90 90"><rect x="14" y="20" width="62" height="50" rx="6" fill="#fff" stroke="#071C1B" stroke-width="4"/><path d="M14 24 L45 48 L76 24" fill="none" stroke="#071C1B" stroke-width="4"/><circle cx="70" cy="22" r="12" fill="#ff8a7a"/><text x="70" y="28" text-anchor="middle" font-size="18" font-family="Inter" font-weight="700" fill="#fff">!</text></svg>',
+ book:'<svg width="90" height="90" viewBox="0 0 90 90"><path d="M12 22 q16-8 33 0 v50 q-17-8-33 0z" fill="#2FE0CF"/><path d="M45 22 q17-8 33 0 v50 q-16-8-33 0z" fill="#1c9d91"/></svg>'};
+const S={
+ c1(){const sv=frame(1080,1350,`<div class="k">VELORA · SAVE THIS</div><div class="n">1 / 5</div>
+   <div class="t" style="top:150px">3 things you'll<br><span class="gold">never forget again.</span></div>
+   <div class="thought" style="left:560px;top:560px">${ICON.cake}</div><div class="thought" style="left:760px;top:720px">${ICON.letter}</div><div class="thought" style="left:600px;top:900px">${ICON.book}</div>
+   <div class="s" style="top:1220px;text-align:right">Swipe →</div>`);
+   const P=cp(POSES.think); man(sv,P,330,1300,1.45,0.3);},
+ c2(){const sv=frame(1080,1350,`<div class="k">THING 1</div><div class="n">2 / 5</div>
+   <div class="t" style="top:150px;font-size:80px"><span class="num">1</span><br>Mum's birthday.</div>
+   <div class="s" style="top:520px;width:440px">Say it once on Tuesday. She reminds you on Friday at 6.</div>
+   <div class="shot" style="left:560px;top:560px;width:450px"><img src="flowers_end.png" style="margin-top:-60px"></div>`);
+   const P=cp(POSES.cheer); man(sv,P,260,1300,1.05,1);},
+ c3(){const sv=frame(1080,1350,`<div class="k">THING 2</div><div class="n">3 / 5</div>
+   <div class="t" style="top:150px;font-size:80px"><span class="num">2</span><br>The deadline<br>in the letter.</div>
+   <div class="s" style="top:610px;width:440px">Send a photo. She tells you what they want and by when.</div>
+   <div class="shot" style="left:560px;top:600px;width:450px;height:700px"><img src="letter_end.png" style="margin-top:-220px"></div>`);
+   const P=cp(POSES.think); P.hf=[70,-420]; P.ef=[110,-340]; man(sv,P,260,1300,1.05,0.2);},
+ c4(){const sv=frame(1080,1350,`<div class="k">THING 3</div><div class="n">4 / 5</div>
+   <div class="t" style="top:150px;font-size:80px"><span class="num">3</span><br>What you studied.</div>
+   <div class="s" style="top:520px;width:440px">Send your notes. She quizzes you and explains every answer.</div>
+   <div class="shot" style="left:560px;top:560px;width:450px;height:740px"><img src="s6_right.png" style="margin-top:-80px"></div>`);
+   const P=cp(POSES.cheer); man(sv,P,260,1300,1.05,1);},
+ c5(){const sv=frame(1080,1350,`<div class="k">VELORA</div><div class="n">5 / 5</div>
+   <div class="t" style="top:170px;text-align:center">Say it once.<br><span class="gold">She remembers.</span></div>
+   <div class="s" style="top:520px;text-align:center">Which one would save you first?<br>Comment 1, 2 or 3.</div>
+   <div style="position:absolute;left:0;right:0;top:1180px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>`);
+   const P=cp(POSES.cheer); man(sv,P,540,1120,1.05,1);},
+ s1(){const sv=frame(1080,1920,`<div class="k" style="top:140px">QUESTION</div>
+   <div class="t" style="top:220px">What do you<br><span class="gold">forget the most?</span></div>
+   <div style="position:absolute;left:70px;right:70px;top:560px"><div class="opt"><b>1</b>Birthdays</div><div class="opt"><b>2</b>Deadlines</div><div class="opt"><b>3</b>What I studied</div><div class="opt"><b>4</b>Where I put my keys</div></div>
+   <div class="s" style="top:1290px;text-align:center;color:#F1DDB6;font-weight:500">Reply with the number ↓</div>`);
+   const P=cp(POSES.think); man(sv,P,540,1840,0.95,0.2);},
+ s2(){const sv=frame(1080,1920,`<div class="k" style="top:140px">NEW REEL</div>
+   <div class="t" style="top:220px">Me ignoring<br><span class="gold">everything</span> until…</div>
+   <div class="s" style="top:1690px;text-align:center;color:#F1DDB6;font-weight:500">Watch it on our profile →</div>`);
+   const so=document.createElementNS("http://www.w3.org/2000/svg","g");so.innerHTML='<rect x="160" y="1380" width="760" height="200" rx="60" fill="#2d5a54"/><rect x="130" y="1270" width="110" height="330" rx="50" fill="#244a45"/><rect x="840" y="1270" width="110" height="330" rx="50" fill="#244a45"/><rect x="200" y="1150" width="680" height="260" rx="70" fill="#244a45"/>';sv.append(so);
+   const P=cp(POSES.sitDespair); man(sv,P,520,1640,1.25,-0.7);},
+ s3(){const sv=frame(1080,1920,`<div class="k" style="top:140px">VELORA</div>
+   <div class="t" style="top:220px;text-align:center">Early access<br><span class="gold">is open.</span></div>
+   <div class="s" style="top:520px;text-align:center">Apply at veloraaiapp.com<br>— link in bio.</div>
+   <div class="s" style="top:1700px;text-align:center;color:#F1DDB6;font-weight:500">Less to carry. More to live.</div>`);
+   const P=cp(POSES.cheer); man(sv,P,540,1600,1.4,1);}
+};
+window.show=k=>S[k]();
+</script></body></html>
