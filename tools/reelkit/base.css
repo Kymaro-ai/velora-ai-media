@@ -1,0 +1,14 @@
+@font-face{font-family:"Inter";src:url("Inter-Regular.woff");font-weight:400}
+@font-face{font-family:"Inter";src:url("Inter-Medium.woff");font-weight:500}
+@font-face{font-family:"Inter Display";src:url("InterDisplay-Light.woff");font-weight:300}
+@font-face{font-family:"Inter Display";src:url("InterDisplay-Medium.woff");font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;color:#F4EFE6;font-family:"Inter";background:#061514;position:relative}
+.abs{position:absolute}.gold{color:#D8BB8A}.teal{color:#2FE0CF}.red{color:#ff8a7a}
+.big{font:300 120px/1 "Inter Display";letter-spacing:-.045em}
+/* Instagram-native caption label */
+.lab{position:absolute;left:0;right:0;text-align:center}
+.lab span{display:inline;background:#fff;color:#111;font:500 50px/1.42 "Inter";padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lab.dark span{background:rgba(0,0,0,.78);color:#fff}
+.cta{display:inline-block;padding:28px 50px;border-radius:999px;background:linear-gradient(135deg,#F1DDB6,#C9A46B);color:#071C1B;font:500 38px "Inter"}
+video{position:absolute;display:block}

@@ -1,0 +1,184 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514}
+.sc{position:absolute;inset:0;overflow:hidden;opacity:0}
+svg.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.kick{position:absolute;left:0;right:0;top:150px;text-align:center;font:500 26px "Inter";letter-spacing:.34em;z-index:6}
+.ttl{position:absolute;left:60px;right:60px;top:230px;text-align:center;font:300 96px/1.02 "Inter Display";letter-spacing:-.045em;z-index:6}
+.chip{display:inline-block;padding:12px 26px;border-radius:999px;border:2px solid rgba(216,187,138,.7);color:#F1DDB6;font:500 26px "Inter";letter-spacing:.28em;background:rgba(7,28,27,.6)}
+.sub{position:absolute;left:80px;right:80px;text-align:center;font:400 34px/1.35 "Inter";color:#bcd0cc;z-index:6}
+.card{position:absolute;width:500px;height:1083px;left:500px;top:560px;border-radius:56px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.35),0 50px 120px -20px rgba(0,0,0,.9),0 0 160px -40px rgba(47,224,207,.5)}
+.card video{left:0;top:0;width:500px}
+.ic{position:absolute;left:130px;top:500px;width:820px;padding:40px 44px 44px;border-radius:48px;background:linear-gradient(160deg,#103a36,#0a2422);box-shadow:0 0 0 2px rgba(216,187,138,.45),0 50px 110px -20px rgba(0,0,0,.95),0 0 120px -40px rgba(47,224,207,.45);opacity:0;z-index:8;transform-origin:50% 50%}
+.ic .hd{display:flex;align-items:center;gap:24px;margin-bottom:28px}
+.ic .hd b{flex:0 0 92px;height:92px;border-radius:50%;background:#F1DDB6;color:#071C1B;font:500 54px/92px "Inter Display";text-align:center}
+.ic .hd span{font:300 56px/1.05 "Inter Display";letter-spacing:-.03em;color:#F4EFE6}
+.ic .tag{display:inline-block;margin-bottom:22px;padding:8px 18px;border-radius:999px;border:1.5px solid rgba(216,187,138,.7);color:#F1DDB6;font:500 20px "Inter";letter-spacing:.26em}
+.ic .box{border-radius:28px;background:rgba(0,0,0,.28);padding:28px 30px;font:400 34px/1.35 "Inter";color:#dfe9e6}
+.ic .box .k{font:500 22px "Inter";letter-spacing:.24em;color:#2FE0CF;margin-bottom:10px}
+.ic .arrow{font:500 34px "Inter";color:#D8BB8A;margin:14px 0}
+.ic .hl{color:#F1DDB6;font-weight:500}
+.pill{display:inline-block;padding:14px 26px;border-radius:20px;font:500 30px "Inter";margin-right:12px}
+.tile{position:absolute;width:440px;height:138px;border-radius:30px;background:rgba(10,40,38,.9);border:1.5px solid rgba(47,224,207,.4);display:flex;align-items:center;gap:20px;padding:0 24px;font:500 30px/1.15 "Inter";color:#E8F2EF}
+.tile b{flex:0 0 70px;height:70px;border-radius:50%;background:#F1DDB6;color:#071C1B;font:500 40px/70px "Inter Display";text-align:center}
+#flash{position:absolute;inset:0;background:#F1DDB6;opacity:0;pointer-events:none;z-index:50}
+</style></head><body>
+
+<!-- the room with the box (used from the start to the close) -->
+<div class="sc" id="sB" style="opacity:1">
+ <div style="position:absolute;inset:0;background:radial-gradient(1000px 900px at 50% 62%,#1d4540 0%,#10302c 45%,#050f0e 100%)"></div>
+ <canvas id="dust" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
+ <div class="kick" id="bK"><span class="chip">IN THE FUTURE</span></div>
+ <div class="ttl" id="bT">What's coming<br><span class="gold">next to VELORA?</span></div>
+ <svg class="full" id="boxSvg">
+  <defs>
+   <linearGradient id="bf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c5a53"/><stop offset="1" stop-color="#0c2d2a"/></linearGradient>
+   <linearGradient id="bs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14443f"/><stop offset="1" stop-color="#08201e"/></linearGradient>
+   <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F1DDB6" stop-opacity=".9"/><stop offset="1" stop-color="#F1DDB6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <line x1="0" y1="1760" x2="1080" y2="1760" stroke="rgba(216,187,138,.3)" stroke-width="3"/>
+  <ellipse cx="560" cy="1762" rx="300" ry="26" fill="rgba(0,0,0,.45)"/>
+  <g id="box" transform="translate(560,1500)">
+   <ellipse id="gl" cx="0" cy="-40" rx="330" ry="200" fill="url(#glow)" opacity="0"/>
+   <polygon points="-230,-40 230,-40 290,-90 -170,-90" fill="#0a2523"/>  <!-- inside back -->
+   <polygon id="flapB" points="-170,-90 290,-90 260,-170 -200,-170" fill="#1a524b" stroke="#D8BB8A" stroke-width="3"/>
+   <polygon points="230,-40 290,-90 290,170 230,260" fill="url(#bs)"/>        <!-- side -->
+   <rect x="-230" y="-40" width="460" height="300" fill="url(#bf)" stroke="#D8BB8A" stroke-width="3"/>
+   <path d="M-48 60 L0 160 L48 60" fill="none" stroke="#D8BB8A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="0" y="225" text-anchor="middle" font-family="Inter" font-weight="500" font-size="30" letter-spacing="9" fill="#D8BB8A">VELORA</text>
+   <polygon id="flapF" points="-230,-40 230,-40 200,40 -260,40" fill="#1f6159" stroke="#D8BB8A" stroke-width="3"/>
+   <polygon id="flapL" points="-230,-40 -170,-90 -260,-130 -320,-70" fill="#17504a" stroke="#D8BB8A" stroke-width="3"/>
+   <polygon id="flapR" points="230,-40 290,-90 380,-60 320,-10" fill="#17504a" stroke="#D8BB8A" stroke-width="3"/>
+   <polygon id="lid" points="-236,-42 236,-42 296,-94 -176,-94" fill="#1f6159" stroke="#D8BB8A" stroke-width="3" opacity="0"/>
+   <g id="ribbon" opacity="0"><rect x="-230" y="-48" width="460" height="16" fill="#D8BB8A"/><rect x="-14" y="-40" width="28" height="300" fill="#D8BB8A"/></g>
+   <text id="cnt" x="350" y="-140" font-family="Inter Display" font-weight="300" font-size="64" fill="#F1DDB6" text-anchor="middle"></text>
+  </g>
+ </svg>
+ <svg class="full" id="pB"></svg>
+ <div class="sub" id="more" style="top:1820px;font:500 30px 'Inter';letter-spacing:.24em;color:#F1DDB6;opacity:0">…AND MORE IS COMING</div>
+</div>
+
+<!-- TODAY -->
+<div class="sc" id="sT">
+ <div style="position:absolute;inset:0;background:radial-gradient(900px 800px at 60% 45%,#123a37,#051110)"></div>
+ <div class="kick teal">TODAY · REAL APP</div>
+ <div class="sub" id="tdS" style="top:230px;font:300 64px/1.08 'Inter Display';color:#F4EFE6">She already reads your<br><span class="gold">notes, photos and files.</span></div>
+ <div class="card" id="cd"><video id="vq" src="quiz.mp4" preload="auto"></video></div>
+ <svg class="full" id="pT"></svg>
+</div>
+
+<!-- idea cards (fly into the box) -->
+<div id="cards">
+ <div class="ic" id="c1"><div class="hd"><b>1</b><span>Government letters,<br>in plain words</span></div>
+  <div class="box"><div class="k">YOU SEND A PHOTO</div>Tax Department — Notice 4471/26…<div class="arrow">↓ VELORA</div><span class="hl">Pay €120 by 15 January.</span> You can pay online. I'll remind you on the 10th.</div></div>
+ <div class="ic" id="c2"><div class="hd"><b>2</b><span>Job interview practice,<br>out loud</span></div>
+  <div class="box"><div class="k">VOICE · 5 QUESTIONS</div>“Tell me about yourself.”<div class="arrow">↓ VELORA</div><span class="hl">Score 8/10.</span> Great examples. Speak a little slower, and end with why you want this job.</div></div>
+ <div class="ic" id="c3"><div class="hd"><b>3</b><span>A study plan<br>for your exams</span></div>
+  <div class="box"><div class="k">FROM YOUR SYLLABUS</div><div style="display:grid;grid-template-columns:90px 1fr;row-gap:10px"><span class="hl">Mon</span><span>Biology ch. 4 + quiz</span><span class="hl">Tue</span><span>Chemistry ch. 2</span><span class="hl">Wed</span><span>Mixed quiz · 20 min</span><span class="hl">Thu</span><span>Rest. You've earned it.</span></div></div></div>
+ <div class="ic" id="c4"><div class="hd"><b>4</b><span>She explains<br>your bills</span></div>
+  <div class="box"><div class="k">ELECTRICITY · DECEMBER</div><span class="hl">€86</span> — that's €14 more than last month.<div class="arrow">↓ WHY</div>Mostly heating in the evenings. Two cold weeks.</div></div>
+ <div class="ic" id="c5"><div class="hd"><b>5</b><span>A morning briefing,<br>every day</span></div>
+  <div class="box"><div class="k">07:30 · GOOD MORNING, ALEX</div>· Exam at 10:00 — you're ready<br>· Gym at 18:00<br>· <span class="hl">Mum's birthday is on Friday</span></div></div>
+ <div class="ic" id="c6"><div class="hd"><b>6</b><span>Social posts,<br>with your approval</span></div>
+  <div class="box"><div class="k">INSTAGRAM · DRAFT</div>“Our new autumn menu is here. Come and taste it this weekend.”<div style="margin-top:22px"><span class="pill" style="background:#2FE0CF;color:#071C1B">Approve</span><span class="pill" style="background:rgba(255,255,255,.1);color:#F4EFE6">Edit</span></div></div></div>
+ <div class="ic" id="c7"><div class="hd"><b>7</b><span>Translate a menu,<br>from a photo</span></div>
+  <div class="box"><div class="k">ITALIAN → ENGLISH</div>Polpo alla griglia<div class="arrow">↓</div><span class="hl">Grilled octopus</span> — with lemon and olive oil.</div></div>
+ <div class="ic" id="c8"><div class="hd"><b>8</b><span>Cook with what's<br>in your fridge</span></div>
+  <div class="box"><div class="k">PHOTO OF YOUR FRIDGE</div>Eggs · spinach · feta<div class="arrow">↓ VELORA</div><span class="hl">Spinach and feta omelette</span> — 12 minutes.</div></div>
+</div>
+
+<!-- END -->
+<div class="sc" id="sE">
+ <div style="position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)"></div>
+ <div class="ttl" id="eT" style="top:140px">Which one<br><span class="gold">first?</span></div>
+ <div id="tiles"></div>
+ <svg class="full" id="pE"></svg>
+ <div class="sub" id="eA" style="top:1260px;font:300 64px/1.1 'Inter Display';color:#F4EFE6">Comment the <span class="gold">number.</span></div>
+ <div class="sub" id="eB" style="top:1380px;font-size:30px">Ideas for the future, not promises.<br>Vote at veloraaiapp.com</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1750px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+
+<script src="/home/claude/ig/kit/person.js"></script><script src="/home/claude/ig/kit/person3.js"></script><script src="kit.js"></script>
+<script>
+const TL={"a": 0.35, "b": 2.6, "ideas": [[7.6, 11.63], [11.63, 15.64], [15.64, 18.85], [18.85, 21.94], [21.94, 25.29], [25.29, 28.74], [28.74, 32.87], [32.87, 35.74]], "close": 35.74, "end": 38.54, "D": 42.14};   // {a,b,ideas:[[start,end]...],close,end,D}
+const NS="http://www.w3.org/2000/svg";
+const pB=PersonHuman($("pB")), pT=PersonHuman($("pT")), pE=PersonHuman($("pE"));
+const blink=t=>(t%3.1)<.1, cp=P=>JSON.parse(JSON.stringify(P));
+const dc=$("dust").getContext("2d"), dust=[...Array(70)].map(()=>({x:Math.random()*1080,y:Math.random()*1920,r:1+Math.random()*3,s:10+Math.random()*30,p:Math.random()*6}));
+const TILES=["Letters in plain words","Interview practice","Exam study plan","Explains your bills","Morning briefing","Social posts","Menu translator","Fridge to recipe"];
+const tiles=TILES.map((s,i)=>{const d=document.createElement("div");d.className="tile";d.innerHTML=`<b>${i+1}</b><span>${s}</span>`;d.style.left=(i%2?570:70)+"px";d.style.top=(420+Math.floor(i/2)*165)+"px";$("tiles").append(d);return d;});
+const BOX=[560,1470];
+function flaps(open){ // open 0..1
+  const o=open;
+  $("flapF").setAttribute("transform",`translate(0,${-40+40}) scale(1,${1-2*o}) translate(0,${40-40})`);
+  $("flapF").setAttribute("transform",`translate(0,-40) scale(1,${1-1.8*o}) translate(0,40)`);
+  $("flapB").setAttribute("transform",`translate(0,-90) scale(1,${(1-o)*-0.6+o*1}) translate(0,90)`);
+  $("flapL").setAttribute("transform",`rotate(${-o*40+ (1-o)*0} -230 -40)`); $("flapR").setAttribute("transform",`rotate(${o*40} 230 -40)`);
+  ["flapL","flapR","flapF","flapB"].forEach(id=>$(id).style.opacity=cl(o*1.6)); $("lid").setAttribute("opacity",cl((1-o)*1.6-0.3));
+}
+async function render(t){
+  const ideas=TL.ideas, close=TL.close, end=TL.end;
+  // scenes
+  $("sT").style.opacity=(t>=TL.b&&t<ideas[0][0])?1:0;
+  $("sB").style.opacity=(t<TL.b||(t>=ideas[0][0]&&t<end))?1:0;
+  $("sE").style.opacity=t>=end?1:0;
+  const fl=[TL.b,ideas[0][0],end].map(a=>t>=a-.05&&t<a+.3?(1-(t-a+.05)/.35):0); $("flash").style.opacity=Math.max(...fl)*.7;
+  dc.clearRect(0,0,1080,1920); dc.fillStyle="rgba(241,221,182,.5)"; dust.forEach(d=>{const yy=(d.y-t*d.s)%1920; dc.beginPath(); dc.arc(d.x+Math.sin(t+d.p)*12,(yy+1920)%1920,d.r,0,6.3); dc.fill();});
+
+  // ---- box room
+  if(t<TL.b||(t>=ideas[0][0]&&t<end)){
+    const hook=t<TL.b;
+    $("bT").style.opacity=hook?1:0; if(hook) slam($("bT"),t,0.15,1.35);
+    $("bK").style.opacity=1;
+    let open = hook? eo(cl((t-1.6)/.6)) : (t<close? 1 : 1-eo(cl((t-close)/.5)));
+    flaps(open); $("gl").setAttribute("opacity",open*(0.6+0.2*Math.sin(t*5)));
+    // which card is live
+    let n=0, inBox=0;
+    ideas.forEach(([a,b],i)=>{
+      const el=$("c"+(i+1)); if(hook){el.style.opacity=0;return;}
+      if(t>=b) inBox=i+1;
+      if(t<a||t>=b){el.style.opacity=0;return;}
+      n=i+1; const lt=t-a, dur=b-a, fly=cl((t-(b-0.55))/0.5);
+      const inK=back(cl(lt/.4));
+      let x=(1-inK)*700, y=0, s=1, r=(1-inK)*8;
+      if(fly>0){const k=ei(fly); x=lerp(0,BOX[0]-540,k); y=lerp(0,BOX[1]-760,k); s=lerp(1,0.12,k); r=lerp(0,-25,k);}
+      el.style.opacity=cl(lt/.12)*(fly>0.92?1-(fly-0.92)/0.08:1);
+      el.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`;
+    });
+    // box bump when a card lands
+    let bump=0; ideas.forEach(([a,b])=>{const d=t-b; if(d>-0.05&&d<0.35) bump=Math.max(bump,Math.sin(cl((d+.05)/.4)*Math.PI));});
+    const cz=t>=close?Math.sin(cl((t-close-0.45)/.35)*Math.PI):0;
+    $("box").setAttribute("transform",`translate(560,${1500+bump*10}) scale(${1+bump*0.04+cz*0.06},${1-bump*0.05+cz*0.04})`);
+    $("cnt").textContent=(!hook&&inBox>0&&t<close+0.6)?inBox+" / 8":"";
+    $("ribbon").setAttribute("opacity",cl((t-close-0.5)/.3));
+    $("more").style.opacity=cl((t-close-0.7)/.3);
+    if(t>=close){ $("bT").style.opacity=1; $("bT").innerHTML=$("bT").dataset.close; slam($("bT"),t,close+0.5,1.3); }
+    // the person
+    let P, x=170, y=1760, s=0.95;
+    if(hook){ const wk=cl((t-0.2)/1.2); x=lerp(-120,190,ease(wk)); P=wk<1?poseWalk(t*8,1):poseMix(POSES.stand,POSES.think,eo(cl((t-1.5)/.4))); pB.mood=0.6; }
+    else if(t>=close){ const k=cl((t-close-0.4)/.9); P=poseMix(POSES.stand,POSES.cheer,eo(cl(k*3))); y=1760-Math.sin(k*Math.PI)*110; pB.mood=1; }
+    else { const [a,b]=ideas[n-1]||[0,1], lt=t-a;
+      const R=[POSES.think,POSES.reach,POSES.cheer,POSES.think,POSES.stand,POSES.reach,POSES.think,POSES.cheer][(n-1+8)%8];
+      P=poseMix(POSES.stand,R,eo(cl(lt/.35))); if(lt>(b-a)-0.6){P=poseMix(R,POSES.reach,eo(cl((lt-(b-a)+0.6)/.3)));}
+      if(R===POSES.cheer){y=1760-Math.sin(cl(lt/.7)*Math.PI)*60;}
+      pB.mood=1; }
+    P=cp(P); pB.blink=blink(t); pB.draw(P,x,y,s);
+  }
+  // ---- today
+  if(t>=TL.b&&t<ideas[0][0]){
+    const lt=t-TL.b;
+    $("cd").style.transform="perspective(2000px) translateX("+(1-eo(cl(lt/.5)))*700+"px) rotateY("+(-8+Math.sin(t*.7)*3)+"deg)";
+    await seek($("vq"),2.7+lt*1.6);
+    $("tdS").style.opacity=cl((lt-.1)/.25);
+    let P=cp(POSES.reach); P.hf=[150,-430];P.ef=[90,-390]; pT.mood=1; pT.blink=blink(t); pT.draw(lt<.6?poseWalk(t*8,1):P,lerp(-100,240,ease(cl(lt/.6))),1720,1.2);
+  }
+  // ---- end
+  if(t>=end){
+    slam($("eT"),t,end+0.05,1.3);
+    tiles.forEach((d,i)=>{pop(d,t,end+0.15+i*0.1,99,50); d.style.boxShadow=(t>end+1.3&&Math.floor((t-end-1.3)*3)%8===i)?"0 0 0 4px rgba(241,221,182,.8)":"none";});
+    slam($("eA"),t,end+0.2,1.3); pop($("eB"),t,end+0.6); pop($("cta"),t,end+1.4);
+    let P=t<end+1.2?POSES.think:POSES.cheer; pE.mood=1; pE.blink=blink(t); pE.draw(P,540,1700-(t>end+1.2&&t<end+1.8?Math.sin((t-end-1.2)/.6*Math.PI)*80:0),0.5);
+  }
+}
+document.getElementById("bT").dataset.close='All in the box.<br><span class="gold">And more is coming.</span>';
+</script></body></html>
