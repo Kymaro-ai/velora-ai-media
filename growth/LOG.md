@@ -32,3 +32,15 @@ Approved schedule («Ξεκίνα»):
 - Mon 30/11 19:00 — Reel «Let's…» (posts/2026-11-30-pack/reel.mp4)
 - Tue 1/12 19:00 — Reel «5 stages» (posts/2026-11-29-reel-5-stages)
 - Wed 2/12 — on hold: the letter story uses an AI-made girl, not our character; a new reel in the approved style goes there instead, after the founder's «Ναι».
+
+## 29 Nov 2026, 19:11 — founder: «Never the same» (READ THIS FIRST, it overrides older notes)
+- Every Reel is a NEW idea. Never repeat a concept, hook, format or joke already in posts/ or in «Ideas used» below.
+- Something that pulls people in.
+- The character can TALK: short spoken lines in his own TTS voice (not VELORA's; VELORA keeps hers), mouth moving with the voice loudness, and the words also on screen for viewers without sound.
+- Only the new style (illustrated character, natural moves, real app screens). No AI-made people.
+
+### Ideas used (do not repeat)
+- «Let's…» — ignoring everything until… one message to VELORA (dance on the beat)
+- «5 stages of being a student the night before an exam»
+- «3 things you'll never forget again» (carousel)
+- Exam night, today & future, 8 ideas, ideas box, yiayia/mum/letter stories, PDF→quiz, Same day two versions, A Monday with VELORA, Say her name (old ones)
