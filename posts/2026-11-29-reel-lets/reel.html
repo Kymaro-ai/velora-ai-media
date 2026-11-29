@@ -63,9 +63,21 @@ async function render(t){
   else if(t<GO){Q=cp(POSES.sitDespair); Q.hf=[60,-440]; Q.ef=[70,-350]; mood=-0.8;}                    // face in hands
   else { const d=t-GO;
     if(d<0.45){Q=poseMix(POSES.sitDespair,POSES.jump,eo(d/.45)); y=1720-Math.sin(d/.45*Math.PI/2)*160; x=lerp(330,300,d/.45);}
-    else { const b=(d-0.45)*4.4, s=Math.sin(b*Math.PI); Q=poseMix(POSES.cheer,POSES.jump,(s+1)/2); Q=cp(Q); if(Math.floor(b)%2){Q.hf=[-Q.hf[0],Q.hf[1]];} y=1720-Math.abs(s)*70; x=300+Math.sin(d*2.2)*40; }
+    else { const b=(d-0.45)*2.0;                    // 2 beats per second
+      const ph=b%1, beat=Math.floor(b), down=Math.abs(Math.sin(Math.PI*b)), sw=Math.sin(Math.PI*b);
+      Q=cp(POSES.stand);
+      const dip=down*22;                                             // knees bend on every beat
+      ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>{Q[j]=[Q[j][0]+sw*14,Q[j][1]+dip];});
+      Q.kf=[26+dip*0.6+sw*8,-118+dip*0.4]; Q.kb=[-24+dip*0.6+sw*8,-118+dip*0.4]; Q.ff=[34,0]; Q.fb=[-34,0];
+      if(beat%4<2){ // fist pump with the front arm, back hand on the hip
+        Q.ef=[100+sw*14,-400+dip]; Q.hf=[80+sw*14,-500+dip-Math.abs(Math.sin(Math.PI*b*2))*35];
+        Q.eb=[-70+sw*14,-300+dip]; Q.hb=[-30+sw*14,-240+dip]; }
+      else {        // both hands up, waving side to side
+        Q.ef=[70+sw*30,-450+dip]; Q.hf=[90+sw*60,-560+dip]; Q.eb=[-60+sw*30,-450+dip]; Q.hb=[-80+sw*60,-560+dip]; }
+      Q.head=[Q.head[0]+Math.sin(Math.PI*b*2)*5,Q.head[1]+Math.abs(Math.sin(Math.PI*b*2))*6];  // head nod
+      y=1720; x=300; }
     mood=1; }
-  P.mood=mood; P.blink=t<GO?blink(t):false; P.draw(Q,x,y,1.32, t>GO+0.45 && Math.floor((t-GO)*2.2)%2===1);
+  P.mood=mood; P.blink=t<GO?blink(t):false; P.draw(Q,x,y,1.32);
   $("sofa").style.opacity=1;
   // end
   $("end").style.opacity=cl((t-END)/.3); slam($("e1"),t,END+0.2,1.3); pop($("e2"),t,END+0.9); pop($("cta"),t,END+1.4);
