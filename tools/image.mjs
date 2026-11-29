@@ -2,7 +2,8 @@
 // For every image/scripts/<id>.json without image/out/<id>.png, asks the Gemini image
 // model and saves a PNG. Script: { "prompt": "...", "refs": ["image/out/x.png"], "aspect": "9:16" }
 // "refs" are earlier images of the same characters, so faces and clothes stay the same.
-import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
+mkdirSync("image/out", { recursive: true });
 const MODELS = ["gemini-3.1-flash-image", "gemini-2.5-flash-image", "gemini-3.1-flash-lite-image"];
 const key = process.env.GEMINI_API_KEY;
 if (!key) { console.error("GEMINI_API_KEY is missing"); process.exit(1); }
