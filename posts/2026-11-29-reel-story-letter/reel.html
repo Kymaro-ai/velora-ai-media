@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#000}
+.shot{position:absolute;inset:0;overflow:hidden;opacity:0}
+.shot img{position:absolute;left:50%;top:50%;width:1080px;height:1935px;margin:-967px 0 0 -540px;object-fit:cover;transform-origin:50% 50%}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.55));pointer-events:none;z-index:5}
+.sub{position:absolute;left:70px;right:70px;bottom:330px;text-align:center;z-index:9;font:500 50px/1.3 "Inter";color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.9)}
+.sub i{display:block;font:500 28px "Inter";font-style:normal;letter-spacing:.24em;color:#F1DDB6;margin-bottom:10px}
+.cap{position:absolute;left:60px;right:60px;top:220px;text-align:center;z-index:9;font:300 84px/1.05 "Inter Display";letter-spacing:-.04em;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.8)}
+.phone{position:absolute;left:230px;top:330px;width:620px;height:1343px;border-radius:70px;overflow:hidden;box-shadow:0 0 0 10px #101413,0 0 0 12px rgba(216,187,138,.55),0 60px 140px rgba(0,0,0,.9);z-index:7;opacity:0}
+.phone video{position:absolute;left:0;top:0;width:620px}
+.notif{position:absolute;left:110px;right:110px;top:640px;padding:26px 30px;border-radius:34px;background:rgba(18,24,24,.82);backdrop-filter:blur(10px);display:flex;gap:22px;align-items:center;z-index:9;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.notif b{flex:0 0 76px;height:76px;border-radius:20px;background:linear-gradient(135deg,#0f3a36,#071C1B);box-shadow:inset 0 0 0 2px rgba(216,187,138,.6);display:flex;align-items:center;justify-content:center}
+.notif div{font:400 30px/1.3 "Inter";color:#e9efed}.notif div s{display:block;text-decoration:none;font:500 24px "Inter";letter-spacing:.14em;color:#9fb3b0}
+.msg{position:absolute;right:120px;top:600px;padding:26px 34px;border-radius:36px 36px 8px 36px;background:#2FE0CF;color:#071C1B;font:500 46px "Inter";z-index:9;opacity:0;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+#grain{position:absolute;inset:0;z-index:8;opacity:.07;pointer-events:none;mix-blend-mode:overlay}
+#flash{position:absolute;inset:0;background:#000;opacity:0;z-index:30}
+#end{position:absolute;inset:0;z-index:20;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+.cap .gold{color:#F1DDB6;text-shadow:0 2px 16px rgba(0,0,0,1),0 0 4px rgba(0,0,0,.9)}</style></head><body>
+<div id="shots" style="position:absolute;inset:0;z-index:0">
+<div class="shot" id="h1"><img src="c01-arrive.png"></div>
+<div class="shot" id="h2"><img src="c02-letter.png"></div>
+<div class="shot" id="h3"><img src="c03-photo.png"></div>
+<div class="shot" id="h4"><img src="c03-photo.png" style="filter:blur(18px) brightness(.45)"></div>
+<div class="shot" id="h5"><img src="c04-office.png"></div>
+<div class="shot" id="h6"><img src="c05-call.png"></div>
+</div>
+<div class="phone" id="ph"><video id="v" src="letter.mp4" preload="auto"></video></div>
+
+
+<div class="vig"></div><div style="position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.25) 70%,rgba(0,0,0,0));z-index:6;pointer-events:none"></div>
+<canvas id="grain" width="540" height="960" style="width:1080px;height:1920px"></canvas>
+<div class="cap" id="cp"></div>
+<div class="sub" id="sb"></div>
+<div id="end">
+ <div style="position:absolute;left:60px;right:60px;top:430px;text-align:center;font:300 92px/1.05 'Inter Display';letter-spacing:-.045em" id="e2">Send this to a friend<br><span class="gold">who studies abroad.</span></div>
+ <div style="position:absolute;left:60px;right:60px;top:880px;text-align:center;font:300 84px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="kit.js"></script>
+<script>
+// shots: [id, start, end, zoomFrom, zoomTo, panX, panY]
+const SH=[["h1",0,3.0,1.15,1.04,0,-20],["h2",3.0,6.0,1.04,1.16,0,-30],["h3",6.0,8.6,1.12,1.02,-10,0],["h4",8.6,17.0,1.1,1.1,0,0],["h5",17.0,20.0,1.04,1.14,20,0],["h6",20.0,23.0,1.14,1.04,0,0]];
+const SUB=[[20.4,22.8,"MARIA","“Mum, I did it!”"]];
+const CAP=[[0.15,2.9,"Day 1 in Germany."],[3.15,5.9,"Day 3. A letter.<br><span class='gold'>All in German.</span>"],[6.15,8.5,"One photo<br>to VELORA."],[17.2,19.9,"Done.<br><span class='gold'>Before the deadline.</span>"]];
+const END=23.0;
+const g=$("grain").getContext("2d"), gi=g.createImageData(540,960);
+async function render(t){
+  SH.forEach(([id,a,b,z0,z1,px,py])=>{const el=$(id), on=t>=a-0.35&&t<b+0.35; if(!on){el.style.opacity=0;return;}
+    const k=cl((t-a)/(b-a)), fi=cl((t-(a-0.35))/0.35), fo=cl((b+0.35-t)/0.35);
+    el.style.opacity=Math.min(fi,fo); el.style.zIndex=Math.round(a*10);
+    el.firstElementChild.style.transform=`translate(${px*k}px,${py*k}px) scale(${lerp(z0,z1,ease(k))})`;});
+  const s=SUB.find(x=>t>=x[0]&&t<x[1]); const sb=$("sb"); const st=s?`<i>${s[2]}</i>${s[3]}`:""; if(sb.dataset.c!==st){sb.innerHTML=st;sb.dataset.c=st;} sb.style.opacity=s?Math.min(cl((t-s[0])/.2),cl((s[1]-t)/.2)):0;
+  const c=CAP.find(x=>t>=x[0]&&t<x[1]); const cp=$("cp"); const ct=c?c[2]:""; if(cp.dataset.c!==ct){cp.innerHTML=ct;cp.dataset.c=ct;} cp.style.opacity=c?Math.min(cl((t-c[0])/.3),cl((c[1]-t)/.3)):0; cp.style.transform="translateY("+(c?(1-eo(cl((t-c[0])/.5)))*20:0)+"px)";
+  // the real app
+  const pa=8.6, pb=17.0; $("ph").style.opacity=t>=pa&&t<pb?Math.min(cl((t-pa)/.3),cl((pb-t)/.3)):0;
+  $("ph").style.transform="translateY("+(1-eo(cl((t-pa)/.5)))*200+"px) scale("+(1+0.03*cl((t-pa)/6))+")";
+  if(t>=pa-0.1&&t<pb) await seek($("v"),Math.min(17.8,1.2+(t-pa)*2.0));
+  // film grain
+  if(t<END){for(let i=0;i<gi.data.length;i+=4){const v=Math.random()*255;gi.data[i]=gi.data[i+1]=gi.data[i+2]=v;gi.data[i+3]=255;} g.putImageData(gi,0,0);}
+  $("end").style.opacity=cl((t-END)/.5); slam($("e2"),t,END+0.2,1.3); slam($("e1"),t,END+1.0,1.3); pop($("cta"),t,END+1.8);
+  $("flash").style.opacity=t<0.25?1-t/0.25:0;
+}
+</script></body></html>
