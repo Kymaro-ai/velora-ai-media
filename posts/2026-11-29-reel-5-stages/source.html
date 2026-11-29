@@ -1,0 +1,95 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#050d0c}
+.top{position:absolute;left:0;right:0;top:110px;text-align:center;font:500 30px/1.3 "Inter";color:#F4EFE6;z-index:9}
+.top span{background:rgba(0,0,0,.55);padding:10px 20px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.stage{position:absolute;left:60px;right:60px;top:220px;text-align:center;z-index:9}
+.stage b{display:block;font:300 120px/1 "Inter Display";letter-spacing:-.045em}
+.stage i{display:block;margin-top:22px;font:400 44px/1.25 "Inter";font-style:normal;color:#dfe9e6}
+.clock{position:absolute;right:70px;top:500px;font:200 64px "Inter Display";letter-spacing:.05em;z-index:9}
+.card{position:absolute;width:560px;height:1213px;left:260px;top:560px;border-radius:60px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 50px 120px -20px rgba(0,0,0,.9),0 0 200px -40px rgba(47,224,207,.6);z-index:6}
+.card video{left:0;top:0;width:560px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:50}
+#tint{position:absolute;inset:0;background:#ff3b2f;mix-blend-mode:overlay;opacity:0;pointer-events:none;z-index:8}
+</style></head><body>
+<div id="cam" style="position:absolute;inset:0;transform-origin:50% 60%">
+ <div id="sky" style="position:absolute;inset:0;background:linear-gradient(180deg,#2a2347,#16243a 55%,#0b1716)"></div>
+ <svg width="1080" height="1920" style="position:absolute;left:0;top:0">
+  <defs><radialGradient id="cone" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#F1DDB6" stop-opacity=".5"/><stop offset="1" stop-color="#F1DDB6" stop-opacity="0"/></radialGradient></defs>
+  <rect x="600" y="760" width="400" height="430" rx="18" fill="#0c1f2e" stroke="rgba(216,187,138,.35)" stroke-width="6" id="win"/>
+  <circle id="moon" cx="900" cy="850" r="40" fill="#F4EFE6"/><circle cx="918" cy="840" r="38" fill="#0c1f2e" id="moonC"/>
+  <path d="M606 1184 V1090 h40 v-50 h50 v80 h30 v-120 h60 v120 h40 v-70 h50 v-50 h40 v130 h40 v-90 h48 v124 z" fill="#061413"/>
+  <g id="notes"></g>
+  <rect x="300" y="1440" width="760" height="26" rx="6" fill="#2a3a36"/><rect x="330" y="1466" width="18" height="300" fill="#1f2c29"/><rect x="1010" y="1466" width="18" height="300" fill="#1f2c29"/>
+  <polygon points="860,1190 640,1440 1060,1440" fill="url(#cone)"/>
+  <line x1="960" y1="1440" x2="960" y2="1310" stroke="#5b6b66" stroke-width="10" stroke-linecap="round"/><line x1="960" y1="1310" x2="880" y2="1200" stroke="#5b6b66" stroke-width="10" stroke-linecap="round"/>
+  <path d="M830 1170 L930 1170 L905 1220 L855 1220 Z" fill="#D8BB8A" transform="rotate(-20 880 1195)"/>
+  <rect x="380" y="1372" width="58" height="68" rx="10" fill="#E9E2D6"/>
+  <g id="pens"><rect x="470" y="1400" width="10" height="40" rx="3" fill="#2FE0CF"/><rect x="490" y="1395" width="10" height="45" rx="3" fill="#D8BB8A"/><rect x="510" y="1405" width="10" height="35" rx="3" fill="#ff8a7a"/></g>
+  <g id="chair"><line x1="420" y1="1530" x2="600" y2="1530" stroke="#3b4c48" stroke-width="16" stroke-linecap="round"/><line x1="430" y1="1530" x2="430" y2="1766" stroke="#3b4c48" stroke-width="12"/><line x1="590" y1="1530" x2="590" y2="1766" stroke="#3b4c48" stroke-width="12"/><line x1="426" y1="1530" x2="410" y2="1270" stroke="#3b4c48" stroke-width="14" stroke-linecap="round"/></g>
+  <g id="pages"></g>
+  <g id="alarms"></g>
+  <line x1="0" y1="1766" x2="1080" y2="1766" stroke="rgba(216,187,138,.25)" stroke-width="2"/>
+ </svg>
+ <svg width="1080" height="1920" style="position:absolute;left:0;top:0" id="pp"></svg>
+</div>
+<div id="tint"></div>
+<div class="card" id="cd" style="opacity:0"><video id="vq" src="quiz.mp4" preload="auto"></video></div>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:7" id="pp2"></svg>
+<div class="top"><span>5 stages of being a student<br>the night before an exam</span></div>
+<div class="stage" id="st"><b id="stb"></b><i id="sti"></i></div>
+<div class="clock" id="clk"></div>
+<div id="end" style="position:absolute;inset:0;opacity:0;z-index:20;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)">
+ <div style="position:absolute;left:60px;right:60px;top:420px;text-align:center;font:300 96px/1.05 'Inter Display';letter-spacing:-.04em" id="e1">Send this to your<br><span class="gold">exam buddy.</span></div>
+ <div style="position:absolute;left:0;right:0;top:900px;text-align:center;font:300 80px/1.1 'Inter Display';letter-spacing:-.04em" id="e2">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1500px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="/home/claude/ig/kit/person.js"></script><script src="/home/claude/ig/kit/person3.js"></script><script src="kit.js"></script>
+<script>
+const NS="http://www.w3.org/2000/svg";
+const P1=PersonHuman($("pp")), P2=PersonHuman($("pp2"));
+const cp=P=>JSON.parse(JSON.stringify(P)), blink=t=>(t%2.9)<.1;
+const pages=[];for(let i=0;i<38;i++){const r=document.createElementNS(NS,"rect");r.setAttribute("width",230);r.setAttribute("height",9);r.setAttribute("rx",2);r.setAttribute("fill",i%2?"#F4EFE6":"#E2DACB");$("pages").append(r);pages.push(r);}
+const notes=[];const NC=["#F1DDB6","#2FE0CF","#ff8a7a","#E9E2D6"];for(let i=0;i<9;i++){const r=document.createElementNS(NS,"rect");r.setAttribute("width",70);r.setAttribute("height",70);r.setAttribute("rx",6);r.setAttribute("fill",NC[i%4]);r.setAttribute("x",120+(i%3)*90);r.setAttribute("y",820+Math.floor(i/3)*90);$("notes").append(r);notes.push(r);}
+const AL=["03:00","05:00","05:30","06:00"];const al=AL.map((s,i)=>{const g=document.createElementNS(NS,"g");g.innerHTML=`<circle r="62" fill="#F4EFE6"/><circle r="52" fill="#0b1f1d"/><text y="14" text-anchor="middle" font-family="Inter" font-weight="500" font-size="34" fill="#F4EFE6">${s}</text><circle cx="-44" cy="-52" r="16" fill="#ff8a7a"/><circle cx="44" cy="-52" r="16" fill="#ff8a7a"/>`;$("alarms").append(g);return g;});
+// stage timeline
+const S=[[0,2.6,"1. Confidence","“I have the whole evening.”","20:00"],[2.6,5.0,"2. Denial","“First, let me organise my desk.”","21:30"],[5.0,7.3,"3. Panic","38 pages.","23:47"],[7.3,9.7,"4. Bargaining","“If I sleep now and wake up at 5…”","00:30"],[9.7,14.4,"5. Sends the notes to VELORA","She makes a quiz. You actually learn.","00:31"]];
+const END=14.4;
+async function render(t){
+  const cur=S.find(s=>t>=s[0]&&t<s[1])||S[4], i=S.indexOf(cur), lt=t-cur[0];
+  $("end").style.opacity=t>=END?cl((t-END)/.2):0;
+  // header text per stage
+  if($("stb").dataset.k!=i){$("stb").textContent=cur[2];$("sti").textContent=cur[3];$("clk").textContent=cur[4];$("stb").dataset.k=i;}
+  $("stb").style.color=i===2?"#ff8a7a":(i===4?"#2FE0CF":"#F4EFE6"); $("stb").style.fontSize=i===4?"84px":"120px";
+  const k=cl(lt/.22); $("st").style.transform="scale("+(1.35-.35*eo(k))+")"; $("st").style.opacity=t<END?k:0; $("st").style.filter="blur("+(1-k)*8+"px)";
+  $("clk").style.color=i===2?"#ff8a7a":"#F4EFE6"; $("clk").style.opacity=t<END?(i===2&&Math.floor(t*4)%2?.5:1):0;
+  const fl=S.map(s=>s[0]).concat([END]).map(a=>t>=a&&t<a+.18?1-(t-a)/.18:0); $("flash").style.opacity=Math.max(...fl)*.35;
+  // sky darkens through the night
+  const night=cl(t/9.7); $("sky").style.filter="brightness("+(1-0.5*night)+")"; $("moon").setAttribute("cy",850-night*40); $("moonC").setAttribute("cy",840-night*40);
+  // camera
+  let sh=0; if(i===2) sh=Math.sin(t*70)*10*Math.max(0,1-lt/1.2); const zoom=i===2?1.06:(i===3?1.03:1);
+  $("cam").style.transform="translate("+sh+"px,0) scale("+(zoom+0.01*Math.sin(t))+")";
+  $("tint").style.opacity=i===2?0.35*(1-cl((lt-1.5)/.6)):0;
+  // props
+  notes.forEach((n,j)=>{const on=i>=1; const kk=cl((t-2.75-j*0.12)/.2); n.setAttribute("opacity",on?(i===1?kk:1):0); n.setAttribute("transform",i===1?`translate(0,${(1-back(kk))*-30})`:"");});
+  $("pens").setAttribute("transform",i===1?`translate(${Math.sin(t*6)*20},0)`:"");
+  const pk=i>=2?38:0; pages.forEach((p,j)=>{const kk=cl((t-5.0-j*0.025)/.15); p.setAttribute("x",640+Math.sin(j*2.1)*14); p.setAttribute("y",1430-j*11-(1-eo(kk))*200); p.setAttribute("opacity",i>=2&&i<4?kk:0); p.setAttribute("transform","rotate("+Math.sin(j*1.7)*3+" 755 "+(1435-j*11)+")");});
+  al.forEach((g,j)=>{const kk=back(cl((t-7.6-j*0.4)/.3)); g.setAttribute("transform",`translate(${180+j*190},${640+(j%2)*90}) scale(${i===3?kk:0}) rotate(${i===3?Math.sin(t*30)*6:0})`);});
+  // the person
+  let P, x=520, y=1766, s=1.05; P1.blink=blink(t);
+  if(i===0){P=cp(POSES.sit);P.head=[12,-458];P.hf=[60,-430];P.ef=[90,-340];P.hb=[-30,-470];P.eb=[-60,-380];P1.mood=1;x=520;}
+  else if(i===1){$("chair").setAttribute("opacity",1);P=cp(POSES.lean);P.hf=[150+Math.sin(t*6)*25,-300];P.ef=[90,-330];P1.mood=0.5;x=420;}
+  else if(i===2){P=cp(POSES.sitDespair);P.head=[40,-418+Math.sin(t*9)*4];P1.mood=-1;x=470;}
+  else if(i===3){P=cp(POSES.sitDespair);P.head=[110,-380];P.neck=[60,-370];P.hf=[180,-420];P.ef=[120,-400];P.hb=[170,-440];P.eb=[110,-420];P1.mood=-0.6;P1.blink=true;x=470;}
+  else {P=cp(POSES.sit);P1.mood=1;x=470;}
+  $("pp").style.opacity=(i<4)?1:0; P1.draw(P,x,y,s);
+  // stage 5: the real app
+  const c5=i===4&&t<END; $("cd").style.opacity=c5?cl(lt/.25):0;
+  if(c5){ $("cd").style.transform="perspective(2000px) translateY("+(1-back(cl(lt/.45)))*500+"px) rotateY("+(-6+Math.sin(t*.8)*3)+"deg)";
+    await seek($("vq"),2.9+lt*1.7<7.2?2.9+lt*1.7:Math.min(13.6,11.0+(lt-(7.2-2.9)/1.7)));
+    const tap=9.7+(7.2-2.9)/1.7+0.5; let Q; if(t<tap){Q=cp(POSES.think);}else{const kk=cl((t-tap)/.8);Q=poseMix(POSES.think,POSES.cheer,eo(cl(kk*3)));}
+    P2.mood=t>tap?1:0.3; P2.blink=blink(t); $("pp2").style.opacity=1; P2.draw(Q,150,1800-(t>tap&&t<tap+.8?Math.sin((t-tap)/.8*Math.PI)*90:0),0.6);
+  } else $("pp2").style.opacity=0;
+  slam($("e1"),t,END+0.1,1.3); slam($("e2"),t,END+0.9,1.3); pop($("cta"),t,END+1.4);
+}
+</script></body></html>
