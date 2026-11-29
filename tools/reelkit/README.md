@@ -11,3 +11,6 @@ How every reel is made (1080×1920, 30 fps, English only):
 Characters: `PersonHuman` (person3.js) is the house character (the founder chose the illustrated person, not AI photos). Poses come from `POSES`, `poseMix`, `poseWalk` in person.js.
 
 Real app footage: `clips/quiz.mp4` (attach PDF → quiz → tap the right answer → explanation) and `clips/plan.mp4` (plan for Monday). They were recorded from the real app running locally (`clips/rec.py` with `clips/server9.mjs`; the answers come from a test model, so never call them "live" or "unedited").
+
+## Story reels with AI images (cinematic style)
+`image/scripts/<id>.json` → the "Story images" workflow (`tools/image.mjs`, Gemini image model, same key as the voice) writes `image/out/<id>.png` (768×1376, 9:16). Keep characters the same by passing earlier images in `"refs"`. Name files so references are made first (e.g. a01-, a02-…). Template: `templates/story-ai-images.html` (Ken Burns moves, subtitles, captions, grain, real app clip in a phone). Real clip of a reminder: `clips/remind.mp4`. Story reels get the Instagram "AI info" label when published.
