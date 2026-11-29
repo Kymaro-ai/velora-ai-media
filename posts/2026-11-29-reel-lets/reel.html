@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514}
+.top{position:absolute;left:60px;right:60px;top:150px;text-align:center;font:300 82px/1.05 "Inter Display";letter-spacing:-.04em;z-index:9}
+.inv{position:absolute;left:120px;right:120px;top:460px;padding:34px 40px;border-radius:40px;background:rgba(10,40,38,.92);border:2px solid rgba(216,187,138,.6);box-shadow:0 30px 70px rgba(0,0,0,.6);z-index:8;opacity:0;transform-origin:50% 100%}
+.inv small{display:block;font:500 24px "Inter";letter-spacing:.3em;color:#D8BB8A;margin-bottom:12px}
+.inv b{display:block;font:300 70px/1.05 "Inter Display";letter-spacing:-.03em;color:#F4EFE6}
+.inv.go{border-color:#2FE0CF;box-shadow:0 0 0 4px rgba(47,224,207,.35),0 30px 90px rgba(47,224,207,.35)}
+.inv.go small{color:#2FE0CF}
+.bub{position:absolute;padding:18px 28px;border-radius:30px 30px 30px 8px;background:#F4EFE6;color:#071C1B;font:500 40px "Inter";z-index:9;opacity:0}
+.card{position:absolute;width:470px;height:1018px;left:560px;top:520px;border-radius:54px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 40px 110px rgba(0,0,0,.85),0 0 160px -30px rgba(47,224,207,.6);z-index:7;opacity:0}
+.card video{left:0;top:0;width:470px}
+#flash{position:absolute;inset:0;background:#2FE0CF;opacity:0;pointer-events:none;z-index:40;mix-blend-mode:screen}
+#end{position:absolute;inset:0;z-index:30;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+</style></head><body>
+<div id="bg" style="position:absolute;inset:0;background:radial-gradient(1000px 900px at 50% 60%,#16403b,#061514 70%)"></div>
+<canvas id="disco" width="1080" height="1920" style="position:absolute;inset:0;opacity:0"></canvas>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0">
+ <line x1="0" y1="1720" x2="1080" y2="1720" stroke="rgba(216,187,138,.3)" stroke-width="3"/>
+ <g id="sofa" transform="translate(320,1720) scale(1.3) translate(-320,-1720)"><rect x="60" y="1470" width="520" height="150" rx="40" fill="#2d5a54"/><rect x="40" y="1380" width="80" height="250" rx="36" fill="#244a45"/><rect x="520" y="1380" width="80" height="250" rx="36" fill="#244a45"/><rect x="90" y="1300" width="470" height="190" rx="50" fill="#244a45"/><rect x="90" y="1620" width="24" height="100" fill="#1b3532"/><rect x="530" y="1620" width="24" height="100" fill="#1b3532"/></g>
+</svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:6" id="pp"></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:10" id="conf"></svg>
+<div class="top" id="top">Me ignoring<br><span class="gold">everything</span> until…</div>
+<div class="inv" id="i1"><small>LET'S…</small><b>read 38 pages?</b></div>
+<div class="inv" id="i2"><small>LET'S…</small><b>answer 47 emails?</b></div>
+<div class="inv" id="i3"><small>LET'S…</small><b>plan the whole week?</b></div>
+<div class="inv go" id="i4"><small>LET'S…</small><b>ask VELORA.</b></div>
+<div class="bub" id="b1">Nope.</div><div class="bub" id="b2">Later.</div><div class="bub" id="b3">Tomorrow.</div>
+<div class="card" id="cd"><video id="v" src="plan.mp4" preload="auto"></video></div>
+<div id="end">
+ <div style="position:absolute;left:60px;right:60px;top:520px;text-align:center;font:300 104px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:880px;text-align:center;font:400 38px/1.4 'Inter';color:#bcd0cc" id="e2">Which one do you ignore the most?<br>1, 2 or 3?</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="/home/claude/ig/kit/person.js"></script><script src="/home/claude/ig/kit/person3.js"></script><script src="kit.js"></script>
+<script>
+const NS="http://www.w3.org/2000/svg", P=PersonHuman($("pp")), cp=x=>JSON.parse(JSON.stringify(x)), blink=t=>(t%2.7)<.1;
+const conf=[];for(let i=0;i<70;i++){const r=document.createElementNS(NS,"rect");r.setAttribute("width",14);r.setAttribute("height",26);r.setAttribute("rx",3);r.setAttribute("fill",["#D8BB8A","#2FE0CF","#F4EFE6","#F1DDB6"][i%4]);$("conf").append(r);conf.push({r,x:Math.random()*1080,v:500+Math.random()*700,a:Math.random()*6.3});}
+const dc=$("disco").getContext("2d");
+const INV=[["i1","b1",1.2,3.4],["i2","b2",3.4,5.6],["i3","b3",5.6,7.8]], GO=7.8, END=13.0;
+async function render(t){
+  $("top").style.opacity=t<GO?cl((t-.1)/.2):0; if(t<0.4) slam($("top"),t,0.05,1.4);
+  // invitations: slide in, the person refuses, the card is flicked away
+  INV.forEach(([id,bid,a,b])=>{const el=$(id), on=t>=a&&t<b+0.4; if(!on){el.style.opacity=0;$(bid).style.opacity=0;return;}
+    const k=back(cl((t-a)/.35)), out=cl((t-(b-0.35))/.4);
+    el.style.opacity=1-out; el.style.transform=`translateX(${(1-k)*700+out*-900}px) rotate(${(1-k)*8+out*-25}deg)`;
+    const bb=$(bid); bb.style.left="380px"; bb.style.top="1010px"; pop(bb,t,a+0.75,b-0.2,30);});
+  const g=$("i4"); if(t>=GO&&t<END){const k=back(cl((t-GO)/.35)); g.style.opacity=1; g.style.transform=`translateY(${t>GO+1.0?-200*eo(cl((t-GO-1)/.4)):0}px) scale(${(0.6+0.4*k)*(1+0.03*Math.sin(t*12))})`;} else g.style.opacity=0;
+  $("flash").style.opacity=t>=GO&&t<GO+.3?(1-(t-GO)/.3)*.6:0;
+  // disco lights after the drop
+  $("disco").style.opacity=t>=GO&&t<END?.55:0;
+  if(t>=GO&&t<END){dc.clearRect(0,0,1080,1920);for(let i=0;i<5;i++){const a=t*1.6+i*1.3, x=540+Math.cos(a)*420, y=900+Math.sin(a*1.3)*500;const gr=dc.createRadialGradient(x,y,0,x,y,420);gr.addColorStop(0,i%2?"rgba(47,224,207,.35)":"rgba(241,221,182,.32)");gr.addColorStop(1,"rgba(0,0,0,0)");dc.fillStyle=gr;dc.fillRect(0,0,1080,1920);}}
+  conf.forEach(o=>{const d=t-GO; if(d>0&&d<2.2){const y=-40+d*o.v,x=o.x+Math.sin(d*3+o.a)*60;o.r.setAttribute("x",x);o.r.setAttribute("y",y);o.r.setAttribute("transform","rotate("+(d*320+o.a*57)+" "+(x+7)+" "+(y+13)+")");o.r.setAttribute("opacity",d<1.8?1:1-(d-1.8)/.4);}else o.r.setAttribute("opacity",0);});
+  // the real app (plans the week)
+  const ca=GO+1.1; $("cd").style.opacity=t>=ca&&t<END?cl((t-ca)/.3):0; $("cd").style.transform="perspective(2000px) translateX("+(1-back(cl((t-ca)/.45)))*600+"px) rotateY("+(-8+Math.sin(t*.9)*3)+"deg)";
+  if(t>=ca-0.1&&t<END) await seek($("v"),Math.min(7.9,3.6+(t-ca)*1.25));
+  // the person
+  let Q, x=330, y=1720, mood=-0.2;
+  if(t<1.2){Q=cp(POSES.sit); Q.hf=[90,-430]; Q.ef=[100,-340]; Q.head=[10,-456]; mood=0.1;}            // scrolling the phone
+  else if(t<3.4){Q=cp(POSES.sit); Q.hf=[90,-430]; Q.ef=[100,-340]; const sh=t>1.9&&t<2.7?Math.sin((t-1.9)*28)*14:0; Q.head=[10+sh,-456]; mood=-0.3;}   // shakes head
+  else if(t<5.6){const k=eo(cl((t-3.4)/.5)); Q=poseMix(POSES.sit,POSES.sitDespair,k*.7); mood=-0.6;}   // sinks into the sofa
+  else if(t<GO){Q=cp(POSES.sitDespair); Q.hf=[60,-440]; Q.ef=[70,-350]; mood=-0.8;}                    // face in hands
+  else { const d=t-GO;
+    if(d<0.45){Q=poseMix(POSES.sitDespair,POSES.jump,eo(d/.45)); y=1720-Math.sin(d/.45*Math.PI/2)*160; x=lerp(330,300,d/.45);}
+    else { const b=(d-0.45)*4.4, s=Math.sin(b*Math.PI); Q=poseMix(POSES.cheer,POSES.jump,(s+1)/2); Q=cp(Q); if(Math.floor(b)%2){Q.hf=[-Q.hf[0],Q.hf[1]];} y=1720-Math.abs(s)*70; x=300+Math.sin(d*2.2)*40; }
+    mood=1; }
+  P.mood=mood; P.blink=t<GO?blink(t):false; P.draw(Q,x,y,1.32, t>GO+0.45 && Math.floor((t-GO)*2.2)%2===1);
+  $("sofa").style.opacity=1;
+  // end
+  $("end").style.opacity=cl((t-END)/.3); slam($("e1"),t,END+0.2,1.3); pop($("e2"),t,END+0.9); pop($("cta"),t,END+1.4);
+}
+</script></body></html>
