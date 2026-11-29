@@ -22,3 +22,13 @@ Drafts waiting for the founder's «Ναι»:
 - posts/2026-11-29-reel-ideas-box (8 realistic future ideas into the box)
 - posts/2026-11-29-reel-8-ideas
 - posts/2026-11-29-reel-today-and-future
+
+## 29 Nov 2026, 19:05 — founder's decision on publishing
+Publish ONLY content in the new approved style (illustrated character, natural moves, real app screens). Nothing more that looks like the old videos.
+Old scheduled items (PDF→quiz reel, carousel #2 panorama, «Same day. Two versions.», «A Monday with VELORA», «Say her name», the old 30/11 production) are NOT published.
+Approved schedule («Ξεκίνα»):
+- Mon 30/11 09:00 — Stories 1–3 from posts/2026-11-30-pack/stories
+- Mon 30/11 13:00 — carousel «3 things you'll never forget again» (posts/2026-11-30-pack/carousel)
+- Mon 30/11 19:00 — Reel «Let's…» (posts/2026-11-30-pack/reel.mp4)
+- Tue 1/12 19:00 — Reel «5 stages» (posts/2026-11-29-reel-5-stages)
+- Wed 2/12 — on hold: the letter story uses an AI-made girl, not our character; a new reel in the approved style goes there instead, after the founder's «Ναι».
