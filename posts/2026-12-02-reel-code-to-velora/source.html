@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#040d0c}
+#bg{position:absolute;inset:0;background:radial-gradient(900px 1100px at 50% 40%,#0d2a27,#040d0c 75%)}
+#hook{position:absolute;left:70px;right:70px;top:150px;text-align:center;font:300 62px/1.12 "Inter Display";letter-spacing:-.03em;z-index:9;text-shadow:0 6px 30px rgba(0,0,0,.8)}
+#hook b{font-weight:500;color:#F1DDB6}
+#win{position:absolute;left:60px;right:60px;top:430px;height:1120px;border-radius:30px;background:#06100f;border:1px solid rgba(47,224,207,.22);box-shadow:0 50px 140px rgba(0,0,0,.8),0 0 120px -40px rgba(47,224,207,.45);overflow:hidden}
+#bar{height:70px;display:flex;align-items:center;gap:14px;padding:0 30px;border-bottom:1px solid rgba(244,239,230,.08);font:400 26px "Inter";color:#7f9793}
+#bar i{width:16px;height:16px;border-radius:50%;background:#2a3d3a}#bar span{margin-left:16px}
+#code{padding:34px 40px;font:400 29px/1.62 "DejaVu Sans Mono";color:#cfdcd9;white-space:pre-wrap;word-break:break-word}
+#code .k{color:#2FE0CF}#code .s{color:#E8CF9F}#code .c{color:#5f7a75}#code .f{color:#F4EFE6}
+#code .cur{display:inline-block;width:16px;height:34px;background:#2FE0CF;vertical-align:-6px;margin-left:2px}
+#term{position:absolute;left:0;right:0;bottom:0;padding:26px 40px;background:#030a09;border-top:1px solid rgba(244,239,230,.08);font:400 28px/1.6 "DejaVu Sans Mono";color:#9fb3af;opacity:0}
+#term .ok{color:#2FE0CF}
+#fx{position:absolute;left:0;top:0;z-index:8}
+#sub{position:absolute;left:0;right:0;top:1060px;text-align:center;font:300 46px/1.25 "Inter Display";letter-spacing:-.02em;color:#F4EFE6;z-index:9;opacity:0}
+#sub em{font-style:normal;color:#F1DDB6}#sub i{font-style:normal;color:#2FE0CF}
+.card{position:absolute;width:470px;height:1018px;left:305px;top:470px;border-radius:54px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 40px 110px rgba(0,0,0,.85),0 0 160px -30px rgba(47,224,207,.6);z-index:7;opacity:0}
+.card video{position:absolute;left:0;top:0;width:470px}
+#cap{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font:400 40px/1.3 "Inter";color:#dfe9e6;z-index:9;opacity:0}
+#end{position:absolute;inset:0;z-index:30;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+</style></head><body>
+<div id="bg"></div>
+<div id="hook">POV: 3 a.m.<br>Writing the code that becomes <b>VELORA.</b></div>
+<div id="win"><div id="bar"><i></i><i></i><i></i><span>worker.js — VELORA</span></div><div id="code"></div>
+<div id="term"></div></div>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<div id="sub">She <em>gets</em> you.<br>And she <i>gets it done.</i></div>
+<div class="card" id="cd"><video id="v" src="remind.mp4" preload="auto"></video></div>
+<div id="cap">“Remind me…” — one sentence, done.</div>
+<div id="end">
+ <img src="logo-96.png" style="position:absolute;left:480px;top:470px;width:120px;height:120px;border-radius:28px" id="e0">
+ <div style="position:absolute;left:60px;right:60px;top:660px;text-align:center;font:300 104px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:1000px;text-align:center;font:400 38px/1.4 'Inter';color:#bcd0cc" id="e2">What would you hand her first?</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<script src="kit.js"></script>
+<script>
+// real lines from VELORA's worker.js (lightly shortened)
+const T=[["c","// VELORA — the brain\n"],["k","function "],["f","veloraBuildIntelligencePrompt"],["","(options) {\n  "],["k","return "],["s","`\nYou are VELORA AI —\nYour Personal Intelligence.\n\n2. Detect the user's language and\n   respond in that language.\n9. Use authorized personal memories\n   to personalize assistance.\n17. WELLBEING AND SAFETY: answer first\n    with warmth and without judgement.\n`"],["",";\n}\n\n"],["k","const "],["f","VELORA_VERSION"],[""," = "],["s","\"4.48\""],["",";"]];
+const FULL=T.map(x=>x[1]).join(""), TYPE0=0.45, TYPE1=4.9, TERM=5.05, BURST=6.35, FORM=7.75, APP=9.1, END=11.9, DUR=14.5;
+function codeHTML(n){let out="",c=0;for(const [cls,s] of T){if(c>=n)break;const part=s.slice(0,n-c);c+=part.length;const esc=part.replace(/&/g,"&amp;").replace(/</g,"&lt;");out+=cls?`<span class="${cls}">${esc}</span>`:esc;}return out;}
+// typing speed: a little uneven, like a person
+const step=[];{let tt=TYPE0;for(let i=0;i<FULL.length;i++){step.push(tt);const ch=FULL[i];tt+=(ch==="\n"?0.09:0.018)+((i*7919)%13)/1300;}const sc=(TYPE1-TYPE0)/(step[step.length-1]-TYPE0);for(let i=0;i<step.length;i++)step[i]=TYPE0+(step[i]-TYPE0)*sc;}
+const typedAt=t=>{let n=0;while(n<step.length&&step[n]<=t)n++;return n;};
+window.TYPED_TIMES=step;
+// particles: from the code glyphs to the word VELORA
+const fx=$("fx"), g=fx.getContext("2d");
+function sample(draw,n,w=1080,h=1920){const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");draw(x);const d=x.getImageData(0,0,w,h).data,pts=[];for(let y=0;y<h;y+=3)for(let X=0;X<w;X+=3)if(d[(y*w+X)*4+3]>128)pts.push([X,y]);const out=[];for(let i=0;i<n;i++)out.push(pts[Math.floor((i*7.31%1)*pts.length+((i*104729)%pts.length))%pts.length]);return out;}
+let SRC=null,DST=null;const N=2600;
+function prep(){
+  const r=$("code").getBoundingClientRect();
+  SRC=sample(x=>{x.font='29px "DejaVu Sans Mono"';x.fillStyle="#fff";const lines=FULL.split("\n");lines.forEach((l,i)=>x.fillText(l,r.left+40,r.top+34+30+i*47));},N);
+  DST=sample(x=>{x.font='300 210px "Inter Display"';x.textAlign="center";x.fillStyle="#fff";x.fillText("VELORA",540,920);},N);
+}
+const rnd=i=>{const s=Math.sin(i*12.9898)*43758.5453;return s-Math.floor(s);};
+function particles(t){
+  g.clearRect(0,0,1080,1920); if(t<BURST||t>APP+0.4)return; if(!SRC)prep();
+  const fadeOut=cl((APP+0.4-t)/0.6);
+  for(let i=0;i<N;i++){const d=rnd(i)*0.55, k=cl((t-BURST-d)/(FORM-BURST-0.55)), e=ease(k);
+    const a=SRC[i],b=DST[i],sw=Math.sin(k*Math.PI)*(140+rnd(i+7)*220), ang=rnd(i+3)*6.283+k*3;
+    const x=lerp(a[0],b[0],e)+Math.cos(ang)*sw, y=lerp(a[1],b[1],e)+Math.sin(ang)*sw*0.7;
+    const tw=0.55+0.45*Math.sin(t*6+i), gold=rnd(i+11)<0.55, r=(1.2+rnd(i+5)*2.2)*(k>=1?1:1.25);
+    g.globalAlpha=tw*fadeOut; g.fillStyle=gold?"#F1DDB6":"#7ff0e4"; g.beginPath(); g.arc(x,y,r,0,6.283); g.fill();
+    if(rnd(i+2)<0.12){g.globalAlpha=0.18*tw*fadeOut; g.beginPath(); g.arc(x,y,r*4,0,6.283); g.fill();}}
+  g.globalAlpha=1;
+}
+async function render(t){
+  const n=typedAt(t), done=n>=FULL.length;
+  $("code").innerHTML=codeHTML(n)+((t<TERM&&(Math.floor(t*2.2)%2===0||!done))?'<span class="cur"></span>':"");
+  $("code").scrollTop=1e6;
+  const term=$("term"); term.style.opacity=cl((t-TERM)/.2);
+  term.innerHTML="$ git push origin main"+(t>TERM+0.35?'<br>Deploying VELORA…':'')+(t>TERM+0.8?'<br><span class="ok">✓ VELORA 4.48 is live</span>':'');
+  $("hook").style.opacity=t<BURST?1:cl(1-(t-BURST)/.3);
+  // the window breaks into light
+  const w=$("win"), kb=cl((t-BURST)/.35); w.style.opacity=1-kb; w.style.transform="scale("+(1+kb*0.04)+")"; w.style.filter="blur("+kb*12+"px)";
+  particles(t);
+  const s=$("sub"); s.style.opacity=t<APP?cl((t-FORM-0.1)/.4):cl(1-(t-APP)/.3); s.style.transform="translateY("+(1-eo(cl((t-FORM)/.5)))*30+"px)";
+  const c=$("cd"); c.style.opacity=t>=APP&&t<END?cl((t-APP)/.35):0; c.style.transform="perspective(2000px) translateY("+(1-back(cl((t-APP)/.5)))*500+"px) rotateY("+Math.sin(t*.9)*4+"deg)";
+  if(t>=APP-0.1&&t<END) await seek($("v"),Math.min(6.9,(t-APP)*2.2+0.3));
+  pop($("cap"),t,APP+0.5,END);
+  $("end").style.opacity=cl((t-END)/.3); pop($("e0"),t,END+0.15); slam($("e1"),t,END+0.35,1.3); pop($("e2"),t,END+1.1); pop($("cta"),t,END+1.6);
+}
+</script></body></html>

@@ -49,3 +49,7 @@ Approved schedule («Ξεκίνα»):
 Website hero (live, Website 5.1): «Whatever you're carrying. Whatever you're building.» + rotating lines (24, heavy/bright) + «She gets you. And she gets it done.»
 Why VELORA exists (founder): to help people in their everyday life — the heavy things (debt, gambling, depression…) AND the things they build (business, deals, team, dreams). Personal and assistant at the same time.
 NEXT: 1-minute Reel — the character TALKS («Someone asked me: what makes VELORA different?»), carries labelled boxes that VELORA takes one by one, then builds something. Real app screens for today's features, «In the future» label for the rest. Needs new voices (TTS quota). Show to the founder before publishing.
+
+## 30 Nov 2026, 00:45 — new reel approved by the founder («NAIIII»)
+«Code → VELORA» (posts/2026-12-02-reel-code-to-velora): real lines of worker.js typed, git push, «✓ VELORA 4.48 is live», code turns into sparkles that form VELORA, real app, end card. 14.5 s. Scheduled Wed 2/12 19:00.
+Ideas used: + «POV: writing the code that becomes VELORA».
