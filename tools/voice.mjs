@@ -53,10 +53,16 @@ for (const file of readdirSync("voice/scripts").filter(f => f.endsWith(".json"))
   const s = JSON.parse(readFileSync(`voice/scripts/${file}`, "utf8"));
   const voice = VOICES.includes(s.voice) ? s.voice : "Kore";
   const style = (STYLES[s.style] || STYLES.warm) + ", " + (SPEEDS[s.speed] || SPEEDS.normal);
-  try {
-    writeFileSync(out, await speak(String(s.text).slice(0, 1500), voice, style));
-    console.log("made", out); made++;
-  } catch (e) { console.error("failed", id, e.message); failed++; }
+  let done = false;
+  for (let tryNo = 1; tryNo <= 5 && !done; tryNo++) {
+    try {
+      writeFileSync(out, await speak(String(s.text).slice(0, 1500), voice, style));
+      console.log("made", out); made++; done = true;
+    } catch (e) {
+      if (String(e.message).includes("429") && tryNo < 5) { console.log("busy, waiting", id); await new Promise(r => setTimeout(r, 25000)); continue; }
+      console.error("failed", id, e.message); failed++; break;
+    }
+  }
 }
 console.log(`done: ${made} made, ${failed} failed`);
 if (failed) process.exit(1);
