@@ -75,3 +75,6 @@ Kit: person3.js now has `P.talk` (mouth opens with the voice loudness).
 - «Dear Santa, I'm a size…» (reel) · «Born to… / Forced to…» (carousel) · «What do you forget the most?» (story)
 ## 30 Nov 2026, 13:00 — published: carousel «3 things you'll never forget again» (posts/2026-11-30-pack/carousel)
 Media id: 18418076761091143.
+
+## 30 Nov 2026, 19:00 — published: Reel «Let's…» (posts/2026-11-30-pack/reel.mp4)
+Media id: 18078136016777505. The old «Same day. Two versions.» was skipped (founder: new style only).
