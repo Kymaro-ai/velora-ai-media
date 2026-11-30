@@ -78,7 +78,7 @@
     // front arm on top
     F("uaF", `url(#${id}top)`); F("faF", `url(#${id}top)`); F("cuffF", o.topD);
     E.handF = add(g, "g", {}); add(E.handF, "path", { fill: `url(#${id}sk)`, class: "palm" }); add(E.handF, "path", { fill: o.skin, class: "thumb" });
-    let mood = 0, blink = false;
+    let mood = 0, blink = false, talk = 0;
     function hand(el, wrist, elbow, R, f) {
       const a = Math.atan2(wrist[1] - elbow[1], wrist[0] - elbow[0]) * 180 / Math.PI;
       el.setAttribute("transform", `translate(${wrist[0]},${wrist[1]}) rotate(${a}) scale(${R / 10},${(R / 10) * f})`);
@@ -87,7 +87,7 @@
     }
     return {
       g,
-      set mood(v) { mood = v; }, set blink(v) { blink = v; },
+      set mood(v) { mood = v; }, set blink(v) { blink = v; }, set talk(v) { talk = v; },
       draw(Pose, ox, oy, s, flip) {
         const f = flip ? -1 : 1, Q = {};
         J.forEach(j => Q[j] = [ox + Pose[j][0] * f * s, oy + Pose[j][1] * s]);
@@ -144,7 +144,8 @@
         E.brow.setAttribute("d", mood < -0.3 ? "M11,-15 Q17,-17 23,-12" : "M11,-13 Q17,-17 24,-14");
         const bl = blink ? 0.4 : 3.2; E.eyeW.setAttribute("ry", bl); ["iris", "pupil", "glint"].forEach(k => E[k].setAttribute("opacity", blink ? 0 : 1));
         E.lid.setAttribute("d", blink ? "M13,-6 Q17,-4.5 21.5,-6" : "M12.5,-8.6 Q17,-10.6 21.8,-8");
-        E.mouth.setAttribute("d", mood > 0.3 ? "M17,14 Q23,20 28,13" : mood < -0.3 ? "M18,18 Q23,14 27,18" : "M18,15 Q23,17 27,14");
+        if (talk > 0.05) { const o2 = Math.min(1, talk) * 7; E.mouth.setAttribute("d", `M18,14 Q23,${13 - o2 * .15} 28,13.5 Q23,${15 + o2 * 1.3} 18,14 Z`); E.mouth.setAttribute("fill", "#5a2620"); }
+        else { E.mouth.setAttribute("fill", "none"); E.mouth.setAttribute("d", mood > 0.3 ? "M17,14 Q23,20 28,13" : mood < -0.3 ? "M18,18 Q23,14 27,18" : "M18,15 Q23,17 27,14"); }
         // ground shadow
         const gx = (Q.ff[0] + Q.fb[0]) / 2, lift = Math.max(0, oy - Math.max(Q.ff[1], Q.fb[1]));
         shadow.setAttribute("cx", gx); shadow.setAttribute("cy", oy + R(4)); shadow.setAttribute("rx", R(80) * (1 - Math.min(.6, lift / R(400)))); shadow.setAttribute("ry", R(11)); shadow.setAttribute("opacity", 1 - Math.min(.7, lift / R(300)));

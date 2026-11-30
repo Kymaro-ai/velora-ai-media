@@ -1,0 +1,109 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514;width:1080px;height:1350px}
+.bg{position:absolute;inset:0;background:radial-gradient(1000px 900px at 50% 55%,#16403b,#061514 72%)}
+.s{position:absolute;inset:0;display:none}
+.h{position:absolute;left:70px;right:70px;font:300 84px/1.04 "Inter Display";letter-spacing:-.04em}
+.k{font:500 26px "Inter";letter-spacing:.24em;color:#D8BB8A}
+.row{font:300 64px/1.1 "Inter Display";letter-spacing:-.03em}
+.row em{font-style:normal;font:500 26px "Inter";letter-spacing:.2em;display:block;margin-bottom:6px}
+.born em{color:#D8BB8A}.forced em{color:#ff9d8f}.forced{color:#d9c9c4}
+.ph{position:absolute;width:420px;border-radius:44px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 30px 90px rgba(0,0,0,.8),0 0 140px -30px rgba(47,224,207,.55)}
+.ph img{display:block;width:100%}
+.fix{position:absolute;padding:26px 32px;border-radius:30px;background:rgba(10,40,38,.92);border:2px solid #2FE0CF;font:400 36px/1.3 "Inter";color:#F4EFE6}
+.fix b{display:block;font:500 24px "Inter";letter-spacing:.22em;color:#2FE0CF;margin-bottom:8px}
+.num{position:absolute;right:60px;top:60px;width:84px;height:84px;border-radius:50%;border:2px solid #D8BB8A;color:#D8BB8A;font:500 40px/80px "Inter";text-align:center}
+.foot{position:absolute;left:70px;bottom:46px;font:500 24px "Inter";letter-spacing:.2em;color:#6f8c87}
+.opt{display:flex;align-items:center;gap:30px;margin:0 0 26px;padding:30px 36px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16);font:400 46px "Inter"}
+.opt i{font-style:normal;width:74px;height:74px;border-radius:50%;background:#D8BB8A;color:#071C1B;font:500 40px/74px "Inter";text-align:center;flex:none}
+svg.pp{position:absolute;left:0;top:0}
+</style></head><body>
+<div class="bg"></div>
+
+<!-- CAROUSEL -->
+<div class="s" id="c1">
+ <div class="h" style="top:110px">Born to <span class="gold">dream.</span><br>Forced to <span class="red">remember<br>everything.</span></div>
+ <div style="position:absolute;left:70px;top:500px;width:450px;height:740px;border-radius:40px;background:rgba(216,187,138,.08);border:2px solid rgba(216,187,138,.3)"><div class="k" style="position:absolute;left:34px;top:30px">BORN TO…</div></div>
+ <div style="position:absolute;left:560px;top:500px;width:450px;height:740px;border-radius:40px;background:rgba(255,157,143,.07);border:2px solid rgba(255,157,143,.3)"><div class="k" style="position:absolute;left:34px;top:30px;color:#ff9d8f">FORCED TO…</div></div>
+ <div id="notes"></div>
+ <svg class="pp" width="1080" height="1350" id="pa"></svg>
+ <div class="foot">SWIPE → 3 FIXES THAT ARE REAL TODAY</div>
+</div>
+
+<div class="s" id="c2"><div class="num">1</div>
+ <div class="h row born" style="top:90px;right:300px"><em>BORN TO</em>learn.</div>
+ <div class="h row forced" style="top:250px;right:300px"><em>FORCED TO</em>re-read 38 pages before the exam.</div>
+ <div class="ph" style="left:590px;top:450px"><img src="quiz.png"></div>
+ <div class="fix" style="left:70px;top:560px;width:470px"><b>VELORA</b>Send the PDF. She turns it into a quiz and explains every answer.</div>
+ <svg class="pp" width="1080" height="1350" id="pb"></svg>
+</div>
+
+<div class="s" id="c3"><div class="num">2</div>
+ <div class="h row born" style="top:90px;right:300px"><em>BORN TO</em>live.</div>
+ <div class="h row forced" style="top:250px;right:300px"><em>FORCED TO</em>decode official letters.</div>
+ <div class="ph" style="left:590px;top:450px"><img src="letter.png"></div>
+ <div class="fix" style="left:70px;top:560px;width:470px"><b>VELORA</b>Send a photo. She says what they want, and by when.</div>
+ <svg class="pp" width="1080" height="1350" id="pc"></svg>
+</div>
+
+<div class="s" id="c4"><div class="num">3</div>
+ <div class="h row born" style="top:90px;right:300px"><em>BORN TO</em>rest.</div>
+ <div class="h row forced" style="top:250px;right:300px"><em>FORCED TO</em>plan the whole Monday.</div>
+ <div class="ph" style="left:590px;top:450px"><img src="plan.png"></div>
+ <div class="fix" style="left:70px;top:560px;width:470px"><b>VELORA</b>Say what's on. She makes a calm plan and reminds you.</div>
+ <svg class="pp" width="1080" height="1350" id="pd"></svg>
+</div>
+
+<div class="s" id="c5">
+ <div class="h" style="top:150px;text-align:center">Born to live.<br><span class="teal">VELORA carries the rest.</span></div>
+ <div style="position:absolute;left:0;right:0;top:470px;text-align:center;font:400 44px/1.4 'Inter';color:#bcd0cc">Which one are you? <b style="color:#F4EFE6">1, 2 or 3?</b><br>Save this for exam week.</div>
+ <svg class="pp" width="1080" height="1350" id="pe"></svg>
+ <div style="position:absolute;left:0;right:0;top:650px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+
+<!-- STORIES -->
+<div class="s" id="s1">
+ <div class="k" style="position:absolute;left:0;right:0;top:200px;text-align:center">QUICK QUESTION</div>
+ <div class="h" style="top:260px;text-align:center;font-size:96px">What do you<br><span class="gold">forget</span> the most?</div>
+ <div style="position:absolute;left:90px;right:90px;top:580px">
+  <div class="opt"><i>1</i>Deadlines</div><div class="opt"><i>2</i>Birthdays</div><div class="opt"><i>3</i>What I studied</div><div class="opt"><i>4</i>Bills &amp; letters</div></div>
+ <div style="position:absolute;left:0;right:0;top:1250px;text-align:center"><span class="cta">Reply with the number</span></div>
+ <svg class="pp" width="1080" height="1920" id="s1p"></svg>
+</div>
+
+<div class="s" id="s2">
+ <div class="k" style="position:absolute;left:0;right:0;top:220px;text-align:center">NEW REEL</div>
+ <div class="h" style="top:280px;text-align:center;font-size:100px">Dear Santa,<br><span class="gold">I'm a size…</span></div>
+ <div style="position:absolute;left:170px;right:170px;top:620px;padding:44px 50px;border-radius:18px;background:#F4EFE6;color:#1c2a28;transform:rotate(-3deg);box-shadow:0 30px 80px rgba(0,0,0,.6)"><div class="k" style="color:#a07a3e;margin-bottom:14px">DEAR SANTA,</div><div style="font:400 58px/1.12 'Inter Display'">I'm a size “please remember <span style="color:#0f8f84">everything</span> for me.”</div></div>
+ <div style="position:absolute;left:0;right:0;top:1060px;text-align:center;font:400 44px/1.4 'Inter';color:#bcd0cc">He didn't get a reply.<br>Watch who did 👀</div>
+ <svg class="pp" width="1080" height="1920" id="s2p"></svg>
+ <div style="position:absolute;left:0;right:0;top:1690px;text-align:center"><span class="cta">Tap to watch the Reel</span></div>
+</div>
+
+<div class="s" id="s3">
+ <div class="h" style="top:190px;text-align:center;font-size:100px">Early access<br><span class="teal">is open.</span></div>
+ <div style="position:absolute;left:0;right:0;top:450px;text-align:center;font:400 42px/1.4 'Inter';color:#bcd0cc">Say it once. She remembers.</div>
+ <div class="ph" style="left:560px;top:600px;width:440px"><img src="remind.png"></div>
+ <svg class="pp" width="1080" height="1920" id="s3p"></svg>
+ <div style="position:absolute;left:0;right:0;top:1640px;text-align:center"><span class="cta">Link in bio · veloraaiapp.com</span></div>
+</div>
+
+<script src="person.js"></script><script src="person3.js"></script><script src="kit.js"></script>
+<script>
+const cp=x=>JSON.parse(JSON.stringify(x));
+function pose(name,mod){const Q=cp(POSES[name]); if(mod) mod(Q); return Q;}
+function show(id){document.querySelectorAll('.s').forEach(e=>e.style.display='none'); $(id).style.display='block';
+  const story=id[0]=='s'; document.body.style.height=story?'1920px':'1350px';}
+const draw=(svg,Q,x,y,s,mood,flip)=>{const P=PersonHuman($(svg)); P.mood=mood; P.blink=false; P.draw(Q,x,y,s,flip);};
+// cover: happy dreamer vs. buried in notes
+draw('pa',pose('cheer'),290,1200,1.15,1);
+draw('pa',pose('sitDespair'),760,1200,1.15,-0.8);
+const N=["Exam Fri!","Pay rent","Mum's bday","Reply to letter","Gym 18:00","Ch. 4–7","Call dentist","Email prof"];
+N.forEach((t,i)=>{const d=document.createElement('div');d.textContent=t;Object.assign(d.style,{position:'absolute',left:(590+(i%3)*130+(i%2)*20)+'px',top:(620+Math.floor(i/3)*90+(i%3)*14)+'px',padding:'14px 16px',background:['#F1DDB6','#ffd0c7','#cdeee9'][i%3],color:'#1c2a28',font:'500 24px Inter',borderRadius:'8px',transform:`rotate(${[-8,5,-3,9,-6,4,-9,6][i]}deg)`,boxShadow:'0 8px 20px rgba(0,0,0,.4)',zIndex:5});$('notes').append(d);});
+draw('pb',pose('slump'),300,1290,0.95,-0.4);
+draw('pc',pose('think'),300,1290,0.95,-0.1);
+draw('pd',pose('sitDespair'),300,1290,0.95,-0.6);
+draw('pe',pose('cheer'),500,1330,1.05,1);
+draw('s1p',pose('think'),540,1880,0.95,0.2);
+draw('s2p',pose('stand',Q=>{Q.ef=[70,-330];Q.hf=[96,-400];Q.eb=[-30,-310];Q.hb=[40,-380];}),540,1640,0.85,0.3);
+draw('s3p',pose('reach'),280,1560,1.4,1);
+</script></body></html>

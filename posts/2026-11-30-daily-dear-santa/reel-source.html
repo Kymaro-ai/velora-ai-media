@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514}
+.top{position:absolute;left:60px;right:60px;top:170px;text-align:center;font:300 92px/1.04 "Inter Display";letter-spacing:-.04em;z-index:9}
+.letter{position:absolute;left:150px;right:150px;top:500px;padding:44px 50px 50px;border-radius:18px;background:#F4EFE6;color:#1c2a28;z-index:8;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.6);transform-origin:50% 100%}
+.letter small{display:block;font:500 26px "Inter";letter-spacing:.25em;color:#a07a3e;margin-bottom:16px}
+.letter b{display:block;font:400 60px/1.12 "Inter Display";letter-spacing:-.02em}
+.letter i{position:absolute;right:30px;top:24px;width:70px;height:84px;border:3px dashed #c9a46b;border-radius:6px}
+.seen{position:absolute;left:0;right:0;top:640px;text-align:center;z-index:9;opacity:0}
+.seen span{display:inline-block;padding:22px 40px;border-radius:40px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);font:500 42px "Inter";color:#bcd0cc}
+.sub{position:absolute;left:60px;right:60px;top:1765px;z-index:12}
+.card{position:absolute;width:470px;height:1018px;left:570px;top:520px;border-radius:54px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 40px 110px rgba(0,0,0,.85),0 0 160px -30px rgba(47,224,207,.6);z-index:7;opacity:0}
+.card video{left:0;top:0;width:470px}
+.tag{position:absolute;left:570px;width:470px;top:462px;text-align:center;font:500 30px "Inter";letter-spacing:.18em;color:#2FE0CF;z-index:9;opacity:0}
+#flash{position:absolute;inset:0;background:#2FE0CF;opacity:0;pointer-events:none;z-index:40;mix-blend-mode:screen}
+#end{position:absolute;inset:0;z-index:30;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+</style></head><body>
+<div style="position:absolute;inset:0;background:radial-gradient(1000px 900px at 50% 60%,#16403b,#061514 70%)"></div>
+<canvas id="snow" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0"><line x1="0" y1="1720" x2="1080" y2="1720" stroke="rgba(216,187,138,.3)" stroke-width="3"/></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:6" id="pp"></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:6"><g id="paper"><rect x="-34" y="-46" width="68" height="88" rx="6" fill="#F4EFE6" stroke="#c9a46b" stroke-width="2"/><path d="M-22,-26h44M-22,-12h44M-22,2h30" stroke="#9aa" stroke-width="3"/></g></svg>
+<div class="top" id="top">Dear Santa,<br><span class="gold">I'm a size…</span></div>
+<div class="letter" id="let"><i></i><small>DEAR SANTA,</small><b>I'm a size<br>“please remember<br><span style="color:#0f8f84">everything</span> for me.”</b></div>
+<div class="seen" id="seen"><span>Santa · Seen ✓ · no reply</span></div>
+<div class="top" id="top2" style="opacity:0">Say it once.<br><span class="teal">She remembers.</span></div>
+<div class="tag" id="tag">THE REAL APP</div>
+<div class="card" id="cd"><video id="v" src="remind.mp4" preload="auto"></video></div>
+<div class="lab dark sub" id="sub"><span id="subt"></span></div>
+<div id="end">
+ <div style="position:absolute;left:60px;right:60px;top:520px;text-align:center;font:300 104px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:880px;text-align:center;font:400 40px/1.4 'Inter';color:#bcd0cc" id="e2">What would you ask Santa for?<br>One word 👇</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="person.js"></script><script src="person3.js"></script><script src="kit.js"></script><script src="env.js"></script>
+<script>
+const P=PersonHuman($("pp")), cp=x=>JSON.parse(JSON.stringify(x)), blink=t=>(t%2.9)<.1;
+const SC=1.6, V1=0.3, V2=3.65, V3=6.9, APP=9.4, END=14.7;
+const SUBS=[[V1,V1+3.1,"Dear Santa, I'm a size…"],[V2,V2+2.4,"…please remember everything for me."],[V3,V3+1.5,"Santa didn't reply."],[V3+1.5,V3+3.1,"So I asked VELORA."]];
+const sc=$("snow").getContext("2d"), flakes=[];for(let i=0;i<70;i++)flakes.push({x:Math.random()*1080,y:Math.random()*1920,r:2+Math.random()*4,v:40+Math.random()*70,a:Math.random()*6});
+function loud(t){const i=Math.round(t*30);return ENV[i]||0;}
+async function render(t){
+  // snow
+  sc.clearRect(0,0,1080,1920); sc.fillStyle="rgba(244,239,230,.55)";
+  flakes.forEach(f=>{const y=(f.y+t*f.v)%1920, x=f.x+Math.sin(t*.8+f.a)*20; sc.beginPath(); sc.arc(x,y,f.r,0,7); sc.fill();});
+  // hook text — readable from the first frame
+  const top=$("top"); top.style.opacity=t<V3-0.3?1:cl(1-(t-(V3-0.3))/.3); top.style.transform="scale("+(1.06-0.06*eo(cl(t/.4)))+")";
+  // the letter
+  const L=$("let");
+  if(t>=V2&&t<6.6){const k=back(cl((t-V2)/.4)), fly=cl((t-6.0)/.6);
+    L.style.opacity=1-fly*.2; L.style.transform=`translate(${fly*500}px,${-fly*900}px) rotate(${(1-k)*-6+fly*30}deg) scale(${(0.7+0.3*k)*(1-fly*.5)})`;} else L.style.opacity=0;
+  pop($("seen"),t,6.75,V3+1.6);
+  // subtitles
+  const s=SUBS.find(x=>t>=x[0]&&t<x[1]); $("sub").style.opacity=s&&t<END?1:0; if(s) $("subt").textContent=s[2];
+  // real app
+  $("flash").style.opacity=t>=APP&&t<APP+.3?(1-(t-APP)/.3)*.5:0;
+  $("cd").style.opacity=t>=APP&&t<END?cl((t-APP)/.3):0; $("cd").style.transform="perspective(2000px) translateX("+(1-back(cl((t-APP)/.45)))*600+"px) rotateY("+(-8+Math.sin(t*.9)*3)+"deg)";
+  $("top2").style.opacity=t>=APP+.2&&t<END?cl((t-APP-.2)/.3):0;
+  $("tag").style.opacity=t>=APP+.5&&t<END?cl((t-APP-.5)/.3):0;
+  if(t>=APP-0.1&&t<END) await seek($("v"),Math.min(6.9,0.8+(t-APP)*1.5));
+  // the person (natural moves, faces right)
+  let Q, x=300, y=1720, mood=0.2, hold=true;
+  if(t<V2){ Q=cp(POSES.stand); Q.ef=[70,-330]; Q.hf=[96,-400]; Q.eb=[-30,-310]; Q.hb=[40,-380];        // holds the letter with both hands
+    Q.head=[6+Math.sin(t*1.3)*3,-448]; mood=0.2; x=300; }
+  else if(t<6.0){ const k=eo(cl((t-V2)/.5)); Q=poseMix(POSES.stand,POSES.think,k); Q.head=[10,-446+Math.sin(t*2)*2]; mood=0.5; hold=false; } // dreamy, hand to chin
+  else if(t<6.6){ const k=eo(cl((t-6.0)/.3)); Q=poseMix(POSES.think,POSES.throw,k*.7); mood=0.6; hold=false; }                          // sends it off
+  else if(t<V3+1.6){ const k=eo(cl((t-6.6)/.5)); Q=poseMix(POSES.stand,POSES.slump,k*.6); Q.head=[Q.head[0]+Math.sin(t*2.2)*4,Q.head[1]]; mood=-0.5; hold=false; } // waits… nothing
+  else if(t<APP){ const k=eo(cl((t-(V3+1.6))/.4)); Q=poseMix(poseMix(POSES.stand,POSES.slump,.6),POSES.lean,k); Q.hf=[lerp(120,110,k),lerp(-380,-430,k)]; mood=0.4; hold=false; } // pulls out the phone
+  else { const b=(t-APP)*2.0, down=Math.abs(Math.sin(Math.PI*b)), sw=Math.sin(Math.PI*b), beat=Math.floor(b);  // bounces on the beat (120 bpm)
+    Q=cp(POSES.stand); const dip=down*20;
+    ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>{Q[j]=[Q[j][0]+sw*12,Q[j][1]+dip];});
+    Q.kf=[26+dip*.6+sw*8,-118+dip*.4]; Q.kb=[-24+dip*.6+sw*8,-118+dip*.4]; Q.ff=[34,0]; Q.fb=[-34,0];
+    if(beat%4<2){ Q.ef=[96+sw*12,-400+dip]; Q.hf=[80+sw*12,-500+dip-Math.abs(Math.sin(Math.PI*b*2))*30]; Q.eb=[-70+sw*12,-300+dip]; Q.hb=[-30+sw*12,-240+dip]; }
+    else { Q.ef=[70+sw*26,-450+dip]; Q.hf=[90+sw*50,-560+dip]; Q.eb=[-60+sw*26,-450+dip]; Q.hb=[-80+sw*50,-560+dip]; }
+    Q.head=[Q.head[0]+Math.sin(Math.PI*b*2)*4,Q.head[1]+Math.abs(Math.sin(Math.PI*b*2))*5];
+    x=270; mood=1; hold=false; }
+  P.mood=mood; P.blink=blink(t); P.talk=t<APP?loud(t):0; P.draw(Q,x,y,SC);
+  const pg=$("paper"), hx=x+Q.hf[0]*SC, hy=y+Q.hf[1]*SC; pg.setAttribute("transform",`translate(${hx-10},${hy-40}) rotate(-8) scale(1.3)`); pg.style.opacity=hold?1:0;
+  // end
+  $("end").style.opacity=cl((t-END)/.3); slam($("e1"),t,END+0.2,1.3); pop($("e2"),t,END+1.0); pop($("cta"),t,END+1.5);
+}
+</script></body></html>

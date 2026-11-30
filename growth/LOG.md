@@ -56,3 +56,20 @@ Ideas used: + «POV: writing the code that becomes VELORA».
 
 ## 30 Nov 2026, 09:00 — published: Stories 1–3 (posts/2026-11-30-pack/stories)
 Media ids: 18435750340146704, 18098649152675747, 17905874196372530.
+
+## 30 Nov 2026 — daily run (numbers, research, new pack)
+Numbers (Windsor, last 30 days): 8 followers (same as 29/11). 10 feed posts, total reach 280. No new feed post since 28/11 yet (the 30/11 Stories are not in the media list; today's carousel 13:00 and Reel 19:00 are not in the data yet).
+- Best reach: vision Reel 26/11 (124) but 85% skip. Best watch: website Reel 27/11 (12 s avg, 50% skip). Most shares: private beta post 4/11 (9) — an opportunity people can pass on.
+- Weak: carousels (7 reach each), 8-languages Reel (18 reach, 0 likes). Saves/comments ~0.
+Lesson: nothing new to measure yet — the new style starts today. Check tomorrow: skip rate of «Let's…» (<70% = hook works) and saves on the «3 things» carousel.
+
+Research (Later 27/11, NewEngen 27/11, SocialBee 26/11): Christmas formats are rising — «Dear Santa, I'm a size…» (wish that doesn't come in sizes), wrapping-paper reveal, «My kind of Christmas tree»; carousels «Born to… / Forced to…» and «These can coexist». Audio trends fade in 7–10 days.
+
+New pack (drafts, waiting for «Ναι»): posts/2026-11-30-daily-dear-santa
+- Reel 18.4 s «Dear Santa, I'm a size… please remember everything for me» — the character TALKS (own voice Orus, r19-c1..3, mouth follows the voice), letter flies off, «Santa · Seen ✓ · no reply», then the real reminder clip («Say it once. She remembers.»), bounce dance on the beat, VELORA voice «Less to carry. More to live.» (r09-b), end card + CTA.
+- Carousel 5 slides «Born to… / Forced to…» with 3 real screens (quiz from PDF, letter from photo, Monday plan).
+- Stories 3: «What do you forget the most? 1–4», Reel teaser, early access + link.
+Kit: person3.js now has `P.talk` (mouth opens with the voice loudness).
+
+### Ideas used (add)
+- «Dear Santa, I'm a size…» (reel) · «Born to… / Forced to…» (carousel) · «What do you forget the most?» (story)
