@@ -53,3 +53,6 @@ NEXT: 1-minute Reel — the character TALKS («Someone asked me: what makes VELO
 ## 30 Nov 2026, 00:45 — new reel approved by the founder («NAIIII»)
 «Code → VELORA» (posts/2026-12-02-reel-code-to-velora): real lines of worker.js typed, git push, «✓ VELORA 4.48 is live», code turns into sparkles that form VELORA, real app, end card. 14.5 s. Scheduled Wed 2/12 19:00.
 Ideas used: + «POV: writing the code that becomes VELORA».
+
+## 30 Nov 2026, 09:00 — published: Stories 1–3 (posts/2026-11-30-pack/stories)
+Media ids: 18435750340146704, 18098649152675747, 17905874196372530.
