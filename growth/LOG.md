@@ -113,3 +113,7 @@ Chosen: series «Building VELORA» (5 parts, one a day, 19:00 Cyprus). IG cuts s
 - Wed 2/12 Part 2 · Thu 3/12 Part 3 · Fri 4/12 Part 4 · Sat 5/12 Part 5 (captions in posts/series-building-velora/caption_partN.txt).
 - «5 stages» (1/12) and «Code → VELORA» (2/12) are held back so the series runs alone, one post per day. Not deleted; can go out later.
 - Other 9 series (The Exam, The Letter, The Café, The Drawer done; Grandpa, First Job, Two Lives, I Woke Up, The Dream need voices) are in /home/claude/ig/film. Next series starts after Part 5, the best one by data.
+
+## 1 Dec 2026, 19:05 — founder: «Ανέβαζε τα όλα χωρίς [να ρωτάς]. Σε εμπιστεύομαι. Κάνε ό,τι μπορείς.»
+Standing approval to publish the new-style content without asking each time. Plan in growth/SCHEDULE.md: two series running, 13:00 + 19:00 daily, Stories with every part.
+The «5 stages» trigger fired at 19:00, 7 minutes after Part 1 went live → moved to Sat 5/12 10:00 (not two reels within minutes). «Code → VELORA» → Thu 3/12 10:00.

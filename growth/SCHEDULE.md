@@ -1,5 +1,5 @@
 # Instagram schedule (Cyprus time)
-Founder standing approval (1/12 18:52): «Ανέβαζε τα όλα… Σε εμπιστεύομαι. Κάνε ό,τι μπορείς.» — publish without asking each time. New style only (the series). Old items stay skipped.
+Founder standing approval (1/12 18:52): «Ανέβαζε τα όλα… Σε εμπιστεύομαι. Κάνε ό,τι μπορείς.» — publish without asking each time. New style only (the series). Old items stay skipped. The 19:00 «Code → VELORA» trigger on Wed 2/12 is NOT used — that reel moved to Thu 3/12 10:00.
 
 How to publish a row: Windsor `create_video_post`, account 17841429089864504,
 video_url = https://raw.githubusercontent.com/Kymaro-ai/velora-ai-media/main/posts/series-<series>/ig_part<N>.mp4,
@@ -12,10 +12,12 @@ Log the media id in growth/LOG.md and mark the row ✅.
 | Tue 1/12 | 19:00 | building-velora | 1 | 12500 | ✅ 17931091875429445 |
 | Wed 2/12 | 13:00 | letter | 1 | 6460 | |
 | Wed 2/12 | 19:00 | building-velora | 2 | 8000 | |
+| Thu 3/12 | 10:00 | STANDALONE «Code → VELORA»: posts/2026-12-02-reel-code-to-velora (reel.mp4 + caption.txt) — goes with Building VELORA «Deploy» | – | 500 | |
 | Thu 3/12 | 13:00 | letter | 2 | 5740 | |
 | Thu 3/12 | 19:00 | building-velora | 3 | 9500 | |
 | Fri 4/12 | 13:00 | letter | 3 | 6850 | |
 | Fri 4/12 | 19:00 | building-velora | 4 | 11000 | |
+| Sat 5/12 | 10:00 | STANDALONE «5 stages»: posts/2026-11-29-reel-5-stages (reel.mp4 + caption.txt) — warms up The Exam series | – | 500 | |
 | Sat 5/12 | 13:00 | letter | 4 | 7950 | |
 | Sat 5/12 | 19:00 | building-velora | 5 | 2500 | |
 | Sun 6/12 | 13:00 | exam | 1 | 5460 | |
