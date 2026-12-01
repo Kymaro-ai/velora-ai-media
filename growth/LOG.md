@@ -106,3 +106,10 @@ posts/series-building-velora/part1..5.mp4 (+ src): letterbox, grain, vignette, t
 - Part 1 «3 a.m.» (30.5 s) · Part 2 «Why.» (32.5 s) · Part 3 «Deploy.» (28.3 s) · Part 4 «The first person.» (23.5 s) · Part 5 «Your turn.» (17.5 s, 10 spots + comment VELORA + follow).
 Every part ends: «Part N+1 — tomorrow. Follow so you don't miss it.»
 Ideas used: + «Building VELORA» series (3 a.m. doubt, why, deploy, first person, your turn).
+
+## 1 Dec 2026, 18:55 — founder: «θα σε εμπιστευτώ… ξεκίνα» (trusts Claude to choose and publish)
+Chosen: series «Building VELORA» (5 parts, one a day, 19:00 Cyprus). IG cuts start at 2.3 s (cold open, no black card).
+- Tue 1/12 — Part 1 published. Media id 17931091875429445. Story 18128854991018179.
+- Wed 2/12 Part 2 · Thu 3/12 Part 3 · Fri 4/12 Part 4 · Sat 5/12 Part 5 (captions in posts/series-building-velora/caption_partN.txt).
+- «5 stages» (1/12) and «Code → VELORA» (2/12) are held back so the series runs alone, one post per day. Not deleted; can go out later.
+- Other 9 series (The Exam, The Letter, The Café, The Drawer done; Grandpa, First Job, Two Lives, I Woke Up, The Dream need voices) are in /home/claude/ig/film. Next series starts after Part 5, the best one by data.
