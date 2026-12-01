@@ -96,3 +96,6 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-01-daily-done-this-year
 
 ### Ideas used (add)
 - «I feel like I haven't done much this year» (reel) · «These can coexist btw» (carousel) · «What did you actually finish in 2026?» (story)
+
+## 1 Dec 2026, 14:30 — founder: CANCELLED «Dear Santa…» (posts/2026-11-30-daily-dear-santa) and «I feel like I haven't done much this year…» (posts/2026-12-01-daily-done-this-year). Never publish them.
+New goal from the founder: get people to FOLLOW. Views without follows are not enough (Let's…: 104 reach, 0 follows).
