@@ -78,3 +78,21 @@ Media id: 18418076761091143.
 
 ## 30 Nov 2026, 19:00 — published: Reel «Let's…» (posts/2026-11-30-pack/reel.mp4)
 Media id: 18078136016777505. The old «Same day. Two versions.» was skipped (founder: new style only).
+
+## 1 Dec 2026 — daily run (numbers, research, new pack)
+Numbers (Windsor, last 30 days, cached data): 8 followers (same). 12 feed posts, total reach ≈ 389.
+- «Let's…» Reel (30/11, new style): reach 104, 114 views, skip rate 60.6% (old reels 75–92%), avg watch 4.2 s, 0 likes/saves/shares. → The hook in the new style works better (first time under 70%), but nobody acts yet: the end/CTA does not pull.
+- Carousel «3 things you'll never forget again» (30/11): reach 5, 0 saves. Carousels stay weakest (5–7 reach) — the algorithm does not push them to non-followers with 8 followers.
+- Stories 30/11: not in the media data.
+- «5 stages» Reel goes out today 19:00 — check tomorrow.
+Lesson: Reels = our only reach engine right now (~100 per reel). Carousels are for saves from people who already follow; keep them, but the growth must come from Reels. Give people a reason to comment (one word) and to share.
+
+Research (Later 27/11 & 20/11, New Engen 30/11–1/12, SocialBee 26/11 & 19/11): «I feel like I haven't done much this year» (month-labelled montage, on both Later and New Engen), «Dear Santa, I'm a size…», «5 stages of being», «These can coexist btw» (carousel), «Born to/Forced to», «Guys, I'm looking for a job», «It's NO-vember», «Christmas wrapping paper reveal», «My kind of Christmas tree».
+
+New pack (drafts, waiting for «Ναι»): posts/2026-12-01-daily-done-this-year
+- Reel 19.0 s «I feel like I haven't done much this year…» — the character TALKS (Orus, r20-y1/y2) sitting on a moving box, then months on the beat (FEB exam week, APR moved out, JUN passed everything, AUG first trip alone, OCT new job, NOV still standing), «Wait… I did all of that?», real app clip (flowers reminder), bounce dance, VELORA voice «Less to carry. More to live.», end card «Your 2026 in one word?» + CTA.
+- Carousel 5 slides «These can coexist btw» with 3 real screens (quiz, reminder, Monday plan).
+- Stories 3: «What did you actually finish in 2026?» 1–4, Reel teaser, early access + link.
+
+### Ideas used (add)
+- «I feel like I haven't done much this year» (reel) · «These can coexist btw» (carousel) · «What did you actually finish in 2026?» (story)

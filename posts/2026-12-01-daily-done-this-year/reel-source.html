@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514}
+#bg{position:absolute;inset:0}
+.top{position:absolute;left:60px;right:60px;top:170px;text-align:center;font:300 88px/1.06 "Inter Display";letter-spacing:-.04em;z-index:9}
+.mon{position:absolute;left:0;right:0;top:300px;text-align:center;z-index:9;opacity:0}
+.mon b{display:block;font:500 210px/1 "Inter Display";letter-spacing:-.04em;color:#D8BB8A}
+.mon span{display:inline-block;margin-top:26px;padding:16px 36px;border-radius:999px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);font:500 52px "Inter";color:#fff}
+.yr{position:absolute;left:0;right:0;top:170px;text-align:center;font:500 34px "Inter";letter-spacing:.3em;color:#8fb3ad;z-index:9;opacity:0}
+.sub{position:absolute;left:60px;right:60px;top:1765px;z-index:12}
+.card{position:absolute;width:470px;height:1018px;left:570px;top:560px;border-radius:54px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 40px 110px rgba(0,0,0,.85),0 0 160px -30px rgba(47,224,207,.6);z-index:7;opacity:0}
+.card video{position:absolute;left:0;top:0;width:470px}
+.tag{position:absolute;left:570px;width:470px;top:500px;text-align:center;font:500 30px "Inter";letter-spacing:.18em;color:#2FE0CF;z-index:9;opacity:0}
+#flash{position:absolute;inset:0;background:#2FE0CF;opacity:0;pointer-events:none;z-index:40;mix-blend-mode:screen}
+#end{position:absolute;inset:0;z-index:30;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+</style></head><body>
+<div id="bg"></div>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0"><line x1="0" y1="1720" x2="1080" y2="1720" stroke="rgba(216,187,138,.3)" stroke-width="3"/></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:5"><g id="crate"><rect x="-110" y="-372" width="220" height="372" rx="10" fill="#b88a55" stroke="#7d5a33" stroke-width="5"/><path d="M-110,-330h220" stroke="#7d5a33" stroke-width="5"/><rect x="-34" y="-372" width="68" height="42" fill="#d9b27c"/><path d="M-80,-200h60M-80,-180h40" stroke="#7d5a33" stroke-width="4" opacity=".6"/></g></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:6" id="pp"></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:7"><g id="prop"></g></svg>
+<div class="top" id="top">I feel like I haven't<br>done <span class="gold">much</span> this year…</div>
+<div class="yr" id="yr">MY 2026, ACTUALLY</div>
+<div class="mon" id="mon"><b id="mb">JAN</b><span id="ms">x</span></div>
+<div class="top" id="top3" style="opacity:0">Wait…<br><span class="gold">I did all of that?</span></div>
+<div class="top" id="top2" style="opacity:0;font-size:78px">Next year, just tell VELORA.<br><span class="teal">She keeps track.</span></div>
+<div class="tag" id="tag">THE REAL APP</div>
+<div class="card" id="cd"><video id="v" src="flowers.mp4" preload="auto"></video></div>
+<div class="lab dark sub" id="sub"><span id="subt"></span></div>
+<div id="end">
+ <div style="position:absolute;left:60px;right:60px;top:520px;text-align:center;font:300 104px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:880px;text-align:center;font:400 40px/1.4 'Inter';color:#bcd0cc" id="e2">Your 2026 in one word?<br>Tell us 👇</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="person.js"></script><script src="person3.js"></script><script src="kit.js"></script><script src="env.js"></script>
+<script>
+const P=PersonHuman($("pp")), cp=x=>JSON.parse(JSON.stringify(x)), blink=t=>(t%2.9)<.1;
+const SC=1.6, V1=0.3, M0=3.0, MD=1.0, W=9.0, V2=9.1, APP=10.6, END=15.0;
+const SUBS=[];
+// months: label, line, pose, background
+const MON=[["FEB","Survived exam week 📚","think","#10302d"],["APR","Moved out 📦","carry","#1d2a3a"],["JUN","Passed everything 🎓","cheer","#103a2a"],
+           ["AUG","First trip alone ✈️","walk","#2b2a1a"],["OCT","Started a new job 💼","wave","#2a1d33"],["NOV","Still standing 💪","proud","#13383a"]];
+function loud(t){const i=Math.round(t*30);return ENV[i]||0;}
+function hexmix(a,b,k){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=p(a),B=p(b);return"rgb("+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(",")+")";}
+function poseOf(name,t){
+  if(name==="sit"){const Q=cp(POSES.sitDespair); Q.head=[Q.head[0]+Math.sin(t*1.2)*3,Q.head[1]]; return Q;}
+  if(name==="walk") return poseWalk(t*2*Math.PI,1);           // one step per beat
+  if(name==="wave"){const Q=cp(POSES.stand); const w=Math.sin(t*2*Math.PI*2); Q.ef=[80,-430]; Q.hf=[100+w*18,-540]; return Q;}
+  if(name==="proud"){const Q=cp(POSES.stand); Q.ef=[70,-260]; Q.hf=[20,-236]; Q.eb=[-70,-260]; Q.hb=[-20,-236]; return Q;} // hands on hips
+  if(name==="carry"){const Q=cp(POSES.stand); Q.ef=[60,-300]; Q.hf=[70,-380]; Q.eb=[-30,-300]; Q.hb=[-50,-380]; return Q;}
+  if(name==="happy"){const Q=cp(POSES.stand); Q.ef=[60,-330]; Q.hf=[40,-420]; Q.eb=[-40,-330]; Q.hb=[-20,-420]; Q.head=[0,-452]; return Q;}
+  return cp(POSES[name]);
+}
+function segAt(t){ // [name,start]
+  if(t<M0) return ["sit",0];
+  if(t<W) {const i=Math.floor((t-M0)/MD); return [MON[i][2],M0+i*MD];}
+  if(t<APP) return ["happy",W];
+  return ["dance",APP];
+}
+function bounce(Q,t,amt){const b=t*2, d=Math.abs(Math.sin(Math.PI*b))*amt; ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>Q[j]=[Q[j][0],Q[j][1]+d]); Q.kf=[Q.kf[0]+d*.5,Q.kf[1]+d*.4]; Q.kb=[Q.kb[0]+d*.5,Q.kb[1]+d*.4]; return Q;}
+function dance(t){ const b=(t-APP)*2.0, down=Math.abs(Math.sin(Math.PI*b)), sw=Math.sin(Math.PI*b), beat=Math.floor(b);
+  const Q=cp(POSES.stand); const dip=down*20;
+  ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>{Q[j]=[Q[j][0]+sw*12,Q[j][1]+dip];});
+  Q.kf=[26+dip*.6+sw*8,-118+dip*.4]; Q.kb=[-24+dip*.6+sw*8,-118+dip*.4]; Q.ff=[34,0]; Q.fb=[-34,0];
+  if(beat%4<2){ Q.ef=[96+sw*12,-400+dip]; Q.hf=[80+sw*12,-500+dip-Math.abs(Math.sin(Math.PI*b*2))*30]; Q.eb=[-70+sw*12,-300+dip]; Q.hb=[-30+sw*12,-240+dip]; }
+  else { Q.ef=[70+sw*26,-450+dip]; Q.hf=[90+sw*50,-560+dip]; Q.eb=[-60+sw*26,-450+dip]; Q.hb=[-80+sw*50,-560+dip]; }
+  Q.head=[Q.head[0]+Math.sin(Math.PI*b*2)*4,Q.head[1]+Math.abs(Math.sin(Math.PI*b*2))*5]; return Q;}
+function poseAt(t){ const [n,s]=segAt(t); return n==="dance"?dance(t):(n==="sit"?poseOf(n,t):bounce(poseOf(n,t),t,8)); }
+async function render(t){
+  // background: dark teal, each month gets its own soft colour
+  let bgc="#16403b";
+  if(t>=M0&&t<W){const i=Math.floor((t-M0)/MD), k=cl((t-M0-i*MD)/.25); bgc=hexmix(i?MON[i-1][3]:"#16403b",MON[i][3],k);}
+  $("bg").style.background=`radial-gradient(1000px 900px at 50% 60%,${bgc},#061514 72%)`;
+  // hook — readable on frame 0
+  const top=$("top"); top.style.opacity=t<M0-0.2?1:cl(1-(t-(M0-0.2))/.2); top.style.transform="scale("+(1.05-0.05*eo(cl(t/.4)))+")";
+  // months, two beats each, pop on the beat
+  $("yr").style.opacity=t>=M0&&t<W?1:0;
+  if(t>=M0&&t<W){const i=Math.floor((t-M0)/MD), k=cl((t-M0-i*MD)/.22); $("mon").style.opacity=1; $("mb").textContent=MON[i][0]; $("ms").textContent=MON[i][1];
+    $("mb").style.transform="scale("+(1.25-0.25*back(k))+")"; $("ms").style.transform="translateY("+(1-eo(k))*30+"px)"; $("ms").style.opacity=k;}
+  else $("mon").style.opacity=0;
+  pop($("top3"),t,W+0.1,APP-0.1);
+  // subtitles
+  const s=SUBS.find(x=>t>=x[0]&&t<x[1]); $("sub").style.opacity=s&&t<END?1:0; if(s) $("subt").textContent=s[2];
+  // real app
+  $("flash").style.opacity=t>=APP&&t<APP+.3?(1-(t-APP)/.3)*.5:0;
+  $("cd").style.opacity=t>=APP&&t<END?cl((t-APP)/.3):0; $("cd").style.transform="perspective(2000px) translateX("+(1-back(cl((t-APP)/.45)))*600+"px) rotateY("+(-8+Math.sin(t*.9)*3)+"deg)";
+  $("top2").style.opacity=t>=APP+.2&&t<END?cl((t-APP-.2)/.3):0;
+  $("tag").style.opacity=t>=APP+.5&&t<END?cl((t-APP-.5)/.3):0;
+  if(t>=APP-0.1&&t<END) await seek($("v"),Math.min(15.2,3.6+(t-APP)*1.6));
+  // the person: smooth blend into each new pose (no flips), bounce on the beat
+  const [n,s0]=segAt(t); let Q=poseAt(t);
+  if(t-s0<0.25&&s0>0){ const prev=poseAt(s0-0.001); Q=poseMix(prev,Q,eo(cl((t-s0)/.25))); }
+  let x=300, y=1720, mood=0.2;
+  if(t<M0) mood=-0.5; else if(t<W) mood=0.6; else mood=1;
+  if(t>=APP) x=270;
+  P.mood=mood; P.blink=blink(t); P.talk=t<APP?loud(t):0; P.draw(Q,x,y,SC);
+  // the crate he sits on (fades as he stands up)
+  const cr=$("crate"); cr.setAttribute("transform",`translate(${x-50},${y})`); cr.style.opacity=t<M0?1:cl(1-(t-M0)/.2);
+  // props in his hand
+  const pr=$("prop"), hx=x+Q.hf[0]*SC, hy=y+Q.hf[1]*SC; let html="";
+  if(n==="carry") html=`<g transform="translate(${hx-40},${hy-30})"><rect x="-70" y="-60" width="140" height="110" rx="6" fill="#b88a55" stroke="#7d5a33" stroke-width="4"/><path d="M-70,-36h140" stroke="#7d5a33" stroke-width="4"/></g>`;
+  if(n==="think") html=`<g transform="translate(${hx+10},${hy-10}) rotate(-10)"><rect x="-40" y="-52" width="80" height="104" rx="6" fill="#F4EFE6" stroke="#c9a46b" stroke-width="3"/><path d="M-26,-30h52M-26,-14h52M-26,2h40M-26,18h46" stroke="#9aa" stroke-width="4"/></g>`;
+  if(n==="cheer") html=`<g transform="translate(${hx},${hy-30})"><path d="M-46,0 L0,-22 L46,0 L0,22Z" fill="#1c2a28" stroke="#D8BB8A" stroke-width="3"/><path d="M30,6 v34" stroke="#D8BB8A" stroke-width="4"/></g>`;
+  if(n==="walk") html=`<g transform="translate(${x-150},${y})"><rect x="-44" y="-130" width="88" height="120" rx="14" fill="#2FE0CF" opacity=".85"/><path d="M-20,-130 v-24 h40 v24" fill="none" stroke="#2FE0CF" stroke-width="8"/><circle cx="-26" cy="-4" r="9" fill="#0b2422"/><circle cx="26" cy="-4" r="9" fill="#0b2422"/></g>`;
+  if(n==="wave") html=`<g transform="translate(${x-150},${y})"><rect x="-56" y="-120" width="112" height="84" rx="10" fill="#3a2c50" stroke="#D8BB8A" stroke-width="4"/><path d="M-20,-120 v-16 h40 v16" fill="none" stroke="#D8BB8A" stroke-width="6"/></g>`;
+  pr.innerHTML=html;
+  // end
+  $("end").style.opacity=cl((t-END)/.3); slam($("e1"),t,END+0.2,1.3); pop($("e2"),t,END+1.0); pop($("cta"),t,END+1.5);
+}
+</script></body></html>
