@@ -99,3 +99,10 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-01-daily-done-this-year
 
 ## 1 Dec 2026, 14:30 — founder: CANCELLED «Dear Santa…» (posts/2026-11-30-daily-dear-santa) and «I feel like I haven't done much this year…» (posts/2026-12-01-daily-done-this-year). Never publish them.
 New goal from the founder: get people to FOLLOW. Views without follows are not enough (Let's…: 104 reach, 0 follows).
+
+## 1 Dec 2026, 15:50 — NEW SERIES «Building VELORA» (drafts, waiting for the founder's «Ναι»)
+Founder: more dramatic, like a film, a series that posts every day (Part 1, 2, 3…), longer.
+posts/series-building-velora/part1..5.mp4 (+ src): letterbox, grain, vignette, title cards, rain, heartbeat, the character TALKS (Orus) and VELORA speaks (Kore).
+- Part 1 «3 a.m.» (30.5 s) · Part 2 «Why.» (32.5 s) · Part 3 «Deploy.» (28.3 s) · Part 4 «The first person.» (23.5 s) · Part 5 «Your turn.» (17.5 s, 10 spots + comment VELORA + follow).
+Every part ends: «Part N+1 — tomorrow. Follow so you don't miss it.»
+Ideas used: + «Building VELORA» series (3 a.m. doubt, why, deploy, first person, your turn).
