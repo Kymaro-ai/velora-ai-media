@@ -29,10 +29,28 @@ Log the media id in growth/LOG.md and mark the row ✅.
 | Wed 9/12 | 13:00 | exam | 4 | 4649 | |
 | Wed 9/12 | 19:00 | cafe | 4 | 5819 | |
 | Thu 10/12 | 13:00 | drawer | 1 | 6490 | |
-| Thu 10/12 | 19:00 | grandpa (when ready, else next ready series) | 1 |  | |
+| Thu 10/12 | 19:00 | grandpa | 1 |  | |
 | Fri 11/12 | 13:00 | drawer | 2 | 5700 | |
-| Fri 11/12 | 19:00 | grandpa (when ready, else next ready series) | 2 |  | |
+| Fri 11/12 | 19:00 | grandpa | 2 |  | |
 | Sat 12/12 | 13:00 | drawer | 3 | 5080 | |
-| Sat 12/12 | 19:00 | grandpa (when ready, else next ready series) | 3 |  | |
+| Sat 12/12 | 19:00 | grandpa | 3 |  | |
 | Sun 13/12 | 13:00 | drawer | 4 | 4810 | |
-| Sun 13/12 | 19:00 | grandpa (when ready, else next ready series) | 4 |  | |
+| Sun 13/12 | 19:00 | grandpa | 4 |  | |
+| Mon 14/12 | 13:00 | firstjob | 1 | 6000 | |
+| Mon 14/12 | 19:00 | twolives | 1 | 7000 | |
+| Tue 15/12 | 13:00 | firstjob | 2 | 6000 | |
+| Tue 15/12 | 19:00 | twolives | 2 | 7000 | |
+| Wed 16/12 | 13:00 | firstjob | 3 | 6000 | |
+| Wed 16/12 | 19:00 | twolives | 3 | 7000 | |
+| Thu 17/12 | 13:00 | firstjob | 4 | 6000 | |
+| Thu 17/12 | 19:00 | twolives | 4 | 7000 | |
+| Fri 18/12 | 13:00 | wokeup | 1 | 7000 | |
+| Fri 18/12 | 19:00 | dream | 1 | 6000 | |
+| Sat 19/12 | 13:00 | wokeup | 2 | 7000 | |
+| Sat 19/12 | 19:00 | dream | 2 | 6000 | |
+| Sun 20/12 | 13:00 | wokeup | 3 | 7000 | |
+| Sun 20/12 | 19:00 | dream | 3 | 6000 | |
+| Mon 21/12 | 13:00 | wokeup | 4 | 7000 | |
+| Mon 21/12 | 19:00 | dream | 4 | 6000 | |
+
+After 21/12: repeat the best-performing series' format with new stories (check growth/LOG.md report).
