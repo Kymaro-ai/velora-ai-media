@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+body{background:#061514}
+#bg{position:absolute;inset:0}
+.top{position:absolute;left:60px;right:60px;top:170px;text-align:center;font:300 92px/1.06 "Inter Display";letter-spacing:-.04em;z-index:9}
+.small{font-size:64px;color:#bcd0cc}
+#gu{position:absolute;left:0;right:0;top:190px;text-align:center;font:500 250px/1 "Inter Display";letter-spacing:-.05em;color:#D8BB8A;z-index:10;opacity:0}
+.card{position:absolute;width:470px;height:1018px;left:570px;top:600px;border-radius:54px;overflow:hidden;box-shadow:0 0 0 2px rgba(216,187,138,.4),0 40px 110px rgba(0,0,0,.85),0 0 160px -30px rgba(47,224,207,.6);z-index:7;opacity:0}
+.card video{position:absolute;left:0;top:0;width:470px}
+.tag{position:absolute;left:570px;width:470px;top:540px;text-align:center;font:500 30px "Inter";letter-spacing:.18em;color:#2FE0CF;z-index:9;opacity:0}
+.q{position:absolute;font:500 90px "Inter Display";color:#8fb3ad;z-index:8;opacity:0}
+#flash{position:absolute;inset:0;background:#2FE0CF;opacity:0;pointer-events:none;z-index:40;mix-blend-mode:screen}
+#end{position:absolute;inset:0;z-index:30;opacity:0;background:radial-gradient(900px 900px at 50% 45%,#14403b,#040d0c)}
+</style></head><body>
+<div id="bg"></div>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0"><line x1="0" y1="1720" x2="1080" y2="1720" stroke="rgba(216,187,138,.3)" stroke-width="3"/></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:5"><g id="books">
+ <rect x="-130" y="-96" width="260" height="96" rx="8" fill="#2E4C49" stroke="#1a2f2d" stroke-width="4"/><rect x="-130" y="-60" width="260" height="10" fill="#D8BB8A" opacity=".7"/>
+ <rect x="-118" y="-190" width="236" height="94" rx="8" fill="#8a3f3a" stroke="#5c2825" stroke-width="4"/><rect x="-118" y="-150" width="236" height="10" fill="#F1DDB6" opacity=".6"/>
+ <rect x="-136" y="-288" width="250" height="98" rx="8" fill="#c9a46b" stroke="#8d6f42" stroke-width="4"/><rect x="-136" y="-246" width="250" height="10" fill="#fff" opacity=".45"/>
+ <rect x="-122" y="-384" width="250" height="96" rx="8" fill="#3d5a78" stroke="#273c52" stroke-width="4"/><rect x="-122" y="-344" width="250" height="10" fill="#D8BB8A" opacity=".6"/>
+</g></svg>
+<svg width="1080" height="1920" style="position:absolute;left:0;top:0;z-index:6" id="pp"></svg>
+<div class="q" id="q1" style="left:520px;top:860px">?</div><div class="q" id="q2" style="left:600px;top:760px;font-size:70px">?</div><div class="q" id="q3" style="left:470px;top:720px;font-size:56px">?</div>
+<div class="top" id="top">Me after <span class="gold">3 hours</span><br>of studying…<br><span class="small" id="tops">remembering: nothing.</span></div>
+<div id="gu">Get up.</div>
+<div class="top" id="top1" style="opacity:0;top:520px">Don't re-read it.<br><span class="teal">Get quizzed.</span></div>
+<div class="top" id="top2" style="opacity:0;font-size:78px">Send the PDF.<br><span class="teal">She quizzes you.</span></div>
+<div class="top" id="top3" style="opacity:0;font-size:78px">Wrong answer?<br><span class="teal">She explains why.</span></div>
+<div class="top" id="top4" style="opacity:0;font-size:84px">Now it <span class="gold">sticks.</span> ✨</div>
+<div class="tag" id="tag">THE REAL APP</div>
+<div class="card" id="cd"><video id="v" src="quiz.mp4" preload="auto"></video></div>
+<div id="end">
+ <div style="position:absolute;left:60px;right:60px;top:520px;text-align:center;font:300 104px/1.05 'Inter Display';letter-spacing:-.045em" id="e1">Less to carry.<br><span style="color:#F1DDB6">More to live.</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:880px;text-align:center;font:400 40px/1.4 'Inter';color:#bcd0cc" id="e2">Studying tonight? Yes or no 👇</div>
+ <div id="cta" style="position:absolute;left:0;right:0;top:1460px;text-align:center"><span class="cta">Early access is open — link in bio</span></div>
+</div>
+<div id="flash"></div>
+<script src="person.js"></script><script src="person3.js"></script><script src="kit.js"></script>
+<script>
+const P=PersonHuman($("pp")), cp=x=>JSON.parse(JSON.stringify(x)), blink=t=>(t%2.9)<.1;
+const SC=1.6, GU=2.5, UP=0.9, FIX=3.5, APP=5.0, SW=8.5, DANCE=11.0, END=14.0;
+function bounce(Q,t,amt){const d=Math.abs(Math.sin(Math.PI*t*2))*amt; ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>Q[j]=[Q[j][0],Q[j][1]+d]); Q.kf=[Q.kf[0]+d*.5,Q.kf[1]+d*.4]; Q.kb=[Q.kb[0]+d*.5,Q.kb[1]+d*.4]; return Q;}
+function dance(t){ const b=(t-DANCE)*2.0, down=Math.abs(Math.sin(Math.PI*b)), sw=Math.sin(Math.PI*b), beat=Math.floor(b);
+  const Q=cp(POSES.stand); const dip=down*20;
+  ["head","neck","hip","ef","hf","eb","hb"].forEach(j=>{Q[j]=[Q[j][0]+sw*12,Q[j][1]+dip];});
+  Q.kf=[26+dip*.6+sw*8,-118+dip*.4]; Q.kb=[-24+dip*.6+sw*8,-118+dip*.4]; Q.ff=[34,0]; Q.fb=[-34,0];
+  if(beat%4<2){ Q.ef=[96+sw*12,-400+dip]; Q.hf=[80+sw*12,-500+dip-Math.abs(Math.sin(Math.PI*b*2))*30]; Q.eb=[-70+sw*12,-300+dip]; Q.hb=[-30+sw*12,-240+dip]; }
+  else { Q.ef=[70+sw*26,-450+dip]; Q.hf=[90+sw*50,-560+dip]; Q.eb=[-60+sw*26,-450+dip]; Q.hb=[-80+sw*50,-560+dip]; }
+  Q.head=[Q.head[0]+Math.sin(Math.PI*b*2)*4,Q.head[1]+Math.abs(Math.sin(Math.PI*b*2))*5]; return Q;}
+function sitP(t){const Q=cp(POSES.sitDespair); Q.head=[Q.head[0]+Math.sin(t*1.4)*3,Q.head[1]+Math.sin(t*0.9)*2]; return Q;}
+function proud(){const Q=cp(POSES.stand); Q.ef=[70,-260]; Q.hf=[20,-236]; Q.eb=[-70,-260]; Q.hb=[-20,-236]; Q.head=[2,-452]; return Q;}
+function point(){const Q=cp(POSES.stand); Q.ef=[96,-330]; Q.hf=[170,-380]; Q.head=[8,-448]; return Q;}
+function segAt(t){ if(t<GU) return ["sit",0]; if(t<FIX) return ["up",GU]; if(t<APP) return ["proud",FIX]; if(t<DANCE) return ["point",APP]; return ["dance",DANCE]; }
+function poseAt(t){ const [n]=segAt(t);
+  if(n==="sit") return sitP(t);
+  if(n==="up"){ const k=ease(cl((t-GU)/UP)); return poseMix(sitP(GU),POSES.stand,k); }
+  if(n==="proud") return bounce(proud(),t,7);
+  if(n==="point") return bounce(point(),t,6);
+  return dance(t); }
+async function render(t){
+  let bgc=t<GU?"#122a33":(t<APP?"#16403b":"#14443e");
+  $("bg").style.background=`radial-gradient(1000px 900px at 50% 60%,${bgc},#061514 72%)`;
+  // hook: readable on frame 0
+  const top=$("top"); top.style.opacity=t<GU-0.15?1:cl(1-(t-(GU-0.15))/.15); top.style.transform="scale("+(1.04-0.04*eo(cl(t/.4)))+")";
+  
+  ["q1","q2","q3"].forEach((id,i)=>{const e=$(id); e.style.opacity=t<GU?0.5+0.3*Math.sin(t*3+i*2):cl(1-(t-GU)/.2); e.style.transform="translateY("+Math.sin(t*2+i)*12+"px)";});
+  slam($("gu"),t,GU,1.7,FIX+1.4); if(t>FIX+1.2) $("gu").style.opacity=cl((FIX+1.4-t)/.2);
+  pop($("top1"),t,FIX-0.1,APP-0.1);
+  // real app
+  $("flash").style.opacity=t>=APP&&t<APP+.3?(1-(t-APP)/.3)*.5:0;
+  $("cd").style.opacity=t>=APP&&t<END?cl((t-APP)/.3):0; $("cd").style.transform="perspective(2000px) translateX("+(1-back(cl((t-APP)/.45)))*600+"px) rotateY("+(-8+Math.sin(t*.9)*3)+"deg)";
+  pop($("top2"),t,APP+.2,SW); pop($("top3"),t,SW+.05,DANCE); pop($("top4"),t,DANCE+.05,END);
+  $("tag").style.opacity=t>=APP+.5&&t<END?cl((t-APP-.5)/.3):0;
+  if(t>=APP-0.1&&t<END) await seek($("v"),Math.min(13.55,1.8+(t-APP)*1.96));
+  // the person
+  const [n,s0]=segAt(t); let Q=poseAt(t);
+  if(n!=="up"&&t-s0<0.25&&s0>0){ const prev=poseAt(s0-0.001); Q=poseMix(prev,Q,eo(cl((t-s0)/.25))); }
+  const x=300, y=1720; let mood=t<GU?-0.6:(t<APP?0.3:(t<DANCE?0.7:1));
+  P.mood=mood; P.blink=blink(t); P.talk=0; P.draw(Q,x,y,SC);
+  $("books").setAttribute("transform",`translate(${x-40},${y})`);
+  $("books").style.opacity=t<APP?1:cl(1-(t-APP)/.3);
+  // end
+  $("end").style.opacity=cl((t-END)/.3); slam($("e1"),t,END+0.2,1.3); pop($("e2"),t,END+1.0); pop($("cta"),t,END+1.5);
+}
+</script></body></html>
