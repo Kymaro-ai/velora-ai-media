@@ -25,7 +25,7 @@ deleting or archiving posts, bio/profile changes · anything I'm not sure about.
 No unconfirmed dates/prices. Nothing shown as ready if it isn't ("coming soon"). No fake reviews/customers/numbers.
 No public "no ads" promise (allowed: "Your data stays yours. We never sell your personal data."). No competitors/costs/strategy.
 Music: our own original music is allowed (founder 2/12 16:30 — API publishing cannot pick Instagram-library music). Other people's faces/shops/logos only with permission. Honesty first.
-Captions in English AND Greek, short, clear call to action, 5–10 hashtags.
+Captions in ENGLISH ONLY (founder 2/12 16:32), short, clear call to action, 5–10 hashtags.
 
 ## Variety (check IG_LOG.md before every post)
 - Never two posts in a row of the same type; avoid two in a row of the same format.
@@ -44,3 +44,4 @@ If something goes wrong: tell the founder first.
 ## Decisions 2 Dec 2026, 16:30
 - First post «A new chapter» goes up only AFTER the founder archives the 13 old posts and changes the bio (he says «έγινε»).
 - Bio approved: "Your AI assistant that remembers, organises and reaches out first. From Cyprus 🇨🇾 to the world. Join the waitlist ↓" + link veloraaiapp.com (founder sets it).
+- 2/12 16:32: everything in English only; start now (first post published immediately, not at 19:30).
