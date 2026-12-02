@@ -122,3 +122,5 @@ The «5 stages» trigger fired at 19:00, 7 minutes after Part 1 went live → mo
 All voices done. All 41 parts are in the repo as posts/series-<name>/ig_partN.mp4 (1080p, cold open) with captions. Schedule in growth/SCHEDULE.md runs to 21/12 (13:00 + 19:00).
 Building VELORA Part 1 after ~16 h (Windsor cache): reach 14, views 24, 1 like, 0 comments, followers 8. Too early to judge; full report Sat 5/12.
 Idea to test if reach stays low: Trial Reels (shown only to non-followers).
+
+- Wed 2/12 13:00 — The Letter Part 1 published. Reel 18218553205318754, Story 18382072915211457. No comments yet.

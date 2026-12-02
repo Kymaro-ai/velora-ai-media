@@ -10,7 +10,7 @@ Log the media id in growth/LOG.md and mark the row ✅.
 | Day | Time | Series | Part | thumb_offset | Done |
 |---|---|---|---|---|---|
 | Tue 1/12 | 19:00 | building-velora | 1 | 12500 | ✅ 17931091875429445 |
-| Wed 2/12 | 13:00 | letter | 1 | 6460 | |
+| Wed 2/12 | 13:00 | letter | 1 | 6460 | ✅ 18218553205318754 |
 | Wed 2/12 | 19:00 | building-velora | 2 | 8000 | |
 | Thu 3/12 | 10:00 | STANDALONE «Code → VELORA»: posts/2026-12-02-reel-code-to-velora (reel.mp4 + caption.txt) — goes with Building VELORA «Deploy» | – | 500 | |
 | Thu 3/12 | 13:00 | letter | 2 | 5740 | |
