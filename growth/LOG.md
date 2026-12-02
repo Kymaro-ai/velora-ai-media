@@ -128,3 +128,8 @@ Idea to test if reach stays low: Trial Reels (shown only to non-followers).
 ## 2 Dec 2026, 15:06 — ⛔ STOP: founder paused all Instagram publishing
 «Μην ποστάρεις τίποτα μέχρι να σου πω. Θα τα σβήσω όλα από το Instagram… έχω άλλη εικόνα για τη VELORA. Περίμενε το ναι μου.» Then «Διάγραψέ τα χωρίς να με ρωτάς».
 All scheduled publishing tasks deleted. Website switched to «Something new is coming» page (full site kept in velora-ai website/backup/index-5.4.1.html).
+
+## 2 Dec 2026, 16:20 — new chapter: visual direction
+Founder: «Θα τα κάνεις εσύ… δεν θέλω ανθρώπους… όλα στο χέρι σου με τις εικόνες και τα βίντεο.» → No people (no photos, no character). Premium dark green + gold, logo, real app screens, typography, calm motion.
+Old posts: the founder archives them himself (no deletion). Nothing is published until he says «ναι».
+Drafts in posts/new-chapter/: 5-slide carousel (s1–s5), 16 s reel, 5 Highlight covers, caption.txt, bio.txt.
