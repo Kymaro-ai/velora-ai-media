@@ -124,3 +124,7 @@ Building VELORA Part 1 after ~16 h (Windsor cache): reach 14, views 24, 1 like, 
 Idea to test if reach stays low: Trial Reels (shown only to non-followers).
 
 - Wed 2/12 13:00 — The Letter Part 1 published. Reel 18218553205318754, Story 18382072915211457. No comments yet.
+
+## 2 Dec 2026, 15:06 — ⛔ STOP: founder paused all Instagram publishing
+«Μην ποστάρεις τίποτα μέχρι να σου πω. Θα τα σβήσω όλα από το Instagram… έχω άλλη εικόνα για τη VELORA. Περίμενε το ναι μου.» Then «Διάγραψέ τα χωρίς να με ρωτάς».
+All scheduled publishing tasks deleted. Website switched to «Something new is coming» page (full site kept in velora-ai website/backup/index-5.4.1.html).

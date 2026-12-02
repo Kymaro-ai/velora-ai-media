@@ -1,4 +1,6 @@
 # Instagram schedule (Cyprus time)
+
+**⛔ PAUSED — founder 2/12 15:06: «μην ποστάρεις τίποτα μέχρι να σου πω… Περίμενε το ναι μου.» All publishing tasks deleted. He will delete the posts himself and has a new image for VELORA. Do NOT publish anything until he says «ναι» again.**
 Founder standing approval (1/12 18:52): «Ανέβαζε τα όλα… Σε εμπιστεύομαι. Κάνε ό,τι μπορείς.» — publish without asking each time. New style only (the series). Old items stay skipped. The 19:00 «Code → VELORA» trigger on Wed 2/12 is NOT used — that reel moved to Thu 3/12 10:00.
 
 How to publish a row: Windsor `create_video_post`, account 17841429089864504,
