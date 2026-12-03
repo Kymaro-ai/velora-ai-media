@@ -1,6 +1,15 @@
 # Instagram schedule (Cyprus time)
 
-**⛔ PAUSED — founder 2/12 15:06: «μην ποστάρεις τίποτα μέχρι να σου πω… Περίμενε το ναι μου.» All publishing tasks deleted. He will delete the posts himself and has a new image for VELORA. Do NOT publish anything until he says «ναι» again.**
+**RESUMED 3/12 07:58 — founder: «Όσο για τα ινσταγραμ ποστ συνέχισε όπως είπαμε, δυναμικά. Προωθητικά και πειστικά.» New chapter rules apply (IG_RULES.md): English, no people, 2–3 posts a week, rotate the 4 types. The old series table below is RETIRED (made before the new chapter).**
+
+## New chapter plan
+| Day | Time (CY) | Type | Format | Topic | Done |
+|---|---|---|---|---|---|
+| Thu 3/12 | 08:16 | 1 Feature | Reel + Story | Morning briefing | ✅ 18166527721448380 |
+| Sun 6/12 | 11:30 | 3 Behind the scenes | Carousel | How VELORA is built: small, careful updates | |
+| Tue 8/12 | 19:30 | 2 Problem → solution | Reel | Forgotten tasks / the mental load (only what exists today) | |
+
+**OLD (retired) — ⛔ PAUSED — founder 2/12 15:06: «μην ποστάρεις τίποτα μέχρι να σου πω… Περίμενε το ναι μου.» All publishing tasks deleted. He will delete the posts himself and has a new image for VELORA. Do NOT publish anything until he says «ναι» again.**
 Founder standing approval (1/12 18:52): «Ανέβαζε τα όλα… Σε εμπιστεύομαι. Κάνε ό,τι μπορείς.» — publish without asking each time. New style only (the series). Old items stay skipped. The 19:00 «Code → VELORA» trigger on Wed 2/12 is NOT used — that reel moved to Thu 3/12 10:00.
 
 How to publish a row: Windsor `create_video_post`, account 17841429089864504,
