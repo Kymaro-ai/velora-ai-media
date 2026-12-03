@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden}
+#st{position:absolute;inset:0;width:1080px;height:1920px;background:var(--bg);overflow:hidden}
+#st::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 40% at 50% 30%,rgba(47,224,207,.15),transparent 70%),radial-gradient(ellipse 70% 35% at 50% 102%,rgba(216,187,138,.16),transparent 70%)}
+#sun{position:absolute;left:140px;right:140px;top:1500px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(241,221,180,.55),rgba(216,187,138,.18) 45%,transparent 70%);filter:blur(30px);opacity:0}
+canvas{position:absolute;inset:0}
+.frm{position:absolute;inset:48px;border:1px solid rgba(216,187,138,.2);border-radius:44px}
+.L{position:absolute;left:0;right:0;text-align:center;opacity:0;will-change:transform,opacity}
+#k1{top:690px;font:500 28px I;letter-spacing:.34em;color:var(--gold)}
+#t1{top:760px;font:300 190px/1 ID;letter-spacing:-.05em}
+#s1{top:1010px;font:300 64px/1.2 ID;color:#d9e2df;padding:0 120px}
+#cap{top:190px;font:300 84px/1.08 ID;letter-spacing:-.035em;padding:0 90px}
+#cap2{top:190px;font:300 84px/1.08 ID;letter-spacing:-.035em;padding:0 90px}
+#phone{position:absolute;left:250px;top:520px;width:580px;height:1200px;border-radius:84px;background:#05100f;border:3px solid rgba(216,187,138,.42);box-shadow:0 60px 140px rgba(0,0,0,.6),inset 0 0 0 10px #020807;overflow:hidden;opacity:0}
+#phone .notch{position:absolute;left:50%;top:22px;width:150px;height:40px;margin-left:-75px;border-radius:20px;background:#000;z-index:5}
+#lock{position:absolute;inset:0;background:radial-gradient(ellipse 120% 60% at 50% 0%,#12403b,#061514 60%)}
+#lock .d{position:absolute;top:150px;left:0;right:0;text-align:center;font:500 26px I;color:#cfe0dc}
+#lock .c{position:absolute;top:186px;left:0;right:0;text-align:center;font:300 150px/1 ID;letter-spacing:-.03em;color:#f4efe6}
+#ntf{position:absolute;left:24px;right:24px;top:480px;padding:26px 26px 28px;border-radius:38px;background:rgba(30,52,49,.88);border:1px solid rgba(255,255,255,.08);box-shadow:0 20px 60px rgba(0,0,0,.45);opacity:0}
+#ntf .h{display:flex;align-items:center;gap:14px;font:500 22px I;color:#b8c9c5;letter-spacing:.04em}
+#ntf .h img{width:44px;height:44px;border-radius:11px}
+#ntf .h span:last-child{margin-left:auto;font-weight:400}
+#ntf b{display:block;margin-top:16px;font:500 32px I;color:#fff}
+#ntf p{margin-top:8px;font:400 28px/1.42 I;color:#e3ece9}
+#app{position:absolute;inset:0;background:url(app-briefing.png) center top/cover no-repeat;opacity:0}
+#live{top:1770px;font:500 26px I;letter-spacing:.3em;color:var(--gold)}
+#orb{position:absolute;left:390px;top:430px;width:300px;height:300px;opacity:0}
+#end{top:820px;padding:0 100px}
+#end h2{font:300 112px/1.02 ID;letter-spacing:-.04em}
+#end .pill{margin-top:60px;font-size:34px;padding:24px 42px}
+#end small{display:block;margin-top:42px;font:400 28px I;letter-spacing:.2em;color:var(--mute);text-transform:uppercase}
+#tag{position:absolute;left:0;right:0;bottom:150px;text-align:center;font:300 34px ID;color:var(--gold);opacity:0}
+</style></head><body><div id="st">
+<div id="sun"></div>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div class="frm"></div>
+<div id="k1" class="L">EVERY MORNING</div>
+<div id="t1" class="L">7:59</div>
+<div id="s1" class="L">Before you open<br>a single app…</div>
+<div id="cap" class="L"><span class="g">VELORA</span><br>speaks first.</div>
+<div id="cap2" class="L">One message.<br><span class="g">The time you choose.</span></div>
+<div id="phone"><div class="notch"></div>
+  <div id="lock"><div class="d">Thursday, 3 December</div><div class="c" id="clock">7:59</div>
+    <div id="ntf"><div class="h"><img src="logo.png"><span>VELORA</span><span>now</span></div>
+      <b>Good morning ☀️</b>
+      <p>Today: 09:30 Dentist · 13:00 Pay the electricity bill · 18:30 Gym. +1 more.</p></div>
+  </div>
+  <div id="app"></div>
+</div>
+<div id="live" class="L">● LIVE NOW IN EARLY ACCESS</div>
+<div id="orb" class="orb"><span class="gl"></span><i></i><i></i><i></i><img src="logo.png"></div>
+<div id="end" class="L"><h2>Your day,<br><span class="g">before you ask.</span></h2><div class="pill">Join the waitlist · link in bio</div><small>veloraaiapp.com</small></div>
+<div id="tag">Less to carry. More to live.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-cl(x),3), ei=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const win=(t,a,b,fi=.6,fo=.5)=>cl((t-a)/fi)*cl((b-t)/fo);
+const cv=$("cv"),g=cv.getContext("2d");let P=[];let s=11;const R=()=>{s=(s*16807)%2147483647;return s/2147483647};
+for(let i=0;i<120;i++)P.push({x:R()*1080,y:R()*1920,r:1+R()*2.2,sp:.15+R()*.4,gold:R()<.5,ph:R()*6.28});
+window.DUR=17;
+function render(t){
+  g.clearRect(0,0,1080,1920);
+  for(const p of P){const y=((p.y-t*26*p.sp)%1920+1920)%1920, x=p.x+Math.sin(t*.3*p.sp+p.ph)*36;
+    const al=.42*(0.5+0.5*Math.sin(t*1.2+p.ph));g.fillStyle=p.gold?`rgba(216,187,138,${al})`:`rgba(47,224,207,${al})`;g.beginPath();g.arc(x,y,p.r,0,6.3);g.fill();}
+  // sunrise glow grows through the reel
+  $("sun").style.opacity=.15+.75*eo(t/9); $("sun").style.transform=`translateY(${-eo(t/10)*420}px)`;
+  // scene 1: 7:59
+  const a=win(t,.2,3.3,.6,.45);
+  $("k1").style.opacity=a; $("t1").style.opacity=a; $("t1").style.transform=`translateY(${(1-eo((t-.2)/.7))*40}px)`;
+  $("s1").style.opacity=win(t,1.0,3.3,.6,.45); $("s1").style.transform=`translateY(${(1-eo((t-1.0)/.6))*24}px)`;
+  // phone
+  const ph=$("phone"); const pin=eo((t-3.1)/.8), pout=t>12.4?1-eo((t-12.4)/.5):1;
+  ph.style.opacity=Math.min(pin,pout); ph.style.transform=`translateY(${(1-pin)*120}px) scale(${.96+.04*pin})`;
+  $("clock").textContent=t<4.6?"7:59":"8:00";
+  // notification drops in at 4.6
+  const n=eo((t-4.6)/.55); const nt=$("ntf"); nt.style.opacity=n; nt.style.transform=`translateY(${(1-n)*-60}px) scale(${.94+.06*n})`;
+  $("cap").style.opacity=win(t,3.3,8.2,.6,.4); $("cap").style.transform=`translateY(${(1-eo((t-3.3)/.6))*30}px)`;
+  // scene 3: real settings screen inside the phone
+  const ap=eo((t-8.4)/.6); $("app").style.opacity=ap; $("lock").style.opacity=1-ap;
+  $("cap2").style.opacity=win(t,8.5,12.4,.6,.4); $("cap2").style.transform=`translateY(${(1-eo((t-8.5)/.6))*30}px)`;
+  $("live").style.opacity=win(t,9.2,12.4,.6,.4);
+  // end
+  const en=eo((t-12.8)/.8);
+  $("orb").style.opacity=en; $("orb").style.transform=`scale(${.8+.2*en+.02*Math.sin(t*1.2)})`;
+  [...$("orb").querySelectorAll("i")].forEach((r,i)=>{r.style.transform=`scale(${1+.04*Math.sin(t*1.1+i*2)})`;});
+  $("end").style.opacity=en; $("end").style.transform=`translateY(${(1-en)*30}px)`;
+  $("tag").style.opacity=eo((t-13.6)/.8);
+}
+render(0);
+</script></body></html>
