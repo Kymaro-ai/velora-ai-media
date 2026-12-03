@@ -1,0 +1,174 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+html,body{margin:0;overflow:hidden;background:var(--bg)}
+#st{position:absolute;left:0;top:0;overflow:hidden;background:var(--bg)}
+body.v #st{width:1080px;height:1920px} body.h #st{width:1920px;height:1080px}
+#st::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 40% at 20% 10%,rgba(47,224,207,.12),transparent 70%),radial-gradient(ellipse 70% 40% at 85% 100%,rgba(216,187,138,.13),transparent 70%)}
+canvas{position:absolute;inset:0}
+.frm{position:absolute;inset:40px;border:1px solid rgba(216,187,138,.18);border-radius:40px;pointer-events:none}
+.top{position:absolute;left:96px;top:86px;display:flex;align-items:center;gap:14px;font:500 22px I;letter-spacing:.26em;color:var(--gold);z-index:5}
+.top img{width:40px;height:40px;border-radius:10px}
+.prog{position:absolute;right:96px;top:96px;display:flex;gap:8px;z-index:5}
+.prog i{width:34px;height:4px;border-radius:2px;background:rgba(244,239,230,.15)}
+.prog i.on{background:var(--gold)}
+.sc{position:absolute;inset:0;opacity:0;will-change:opacity}
+.a{opacity:0;will-change:transform,opacity}
+/* typography */
+.kick{font:500 26px I;letter-spacing:.32em;color:var(--teal);text-transform:uppercase}
+.badge{display:inline-flex;align-items:center;gap:12px;border-radius:99px;padding:12px 26px;font:500 26px I;letter-spacing:.24em;color:#071C1B;background:linear-gradient(100deg,#C9A56E,#F1DDB4 50%,#C9A56E)}
+.badge.biz{background:none;color:var(--teal);border:1.5px solid var(--teal)}
+h1{margin:0;font:300 112px/1.02 ID;letter-spacing:-.045em}
+h2{margin:0;font:300 76px/1.06 ID;letter-spacing:-.035em}
+.prob{font:400 34px/1.4 I;color:#cfd8d5}
+.prob b{color:var(--gold);font-weight:500}
+/* feature rows */
+.fl{display:flex;flex-direction:column;gap:18px}
+.f{display:flex;align-items:center;gap:22px;padding:22px 26px;border-radius:26px;background:rgba(255,255,255,.035);border:1px solid rgba(216,187,138,.16)}
+.f .t{flex:1;min-width:0}
+.f .t b{display:block;font:500 31px/1.25 I;color:var(--ivory)}
+.f .t small{display:block;margin-top:6px;font:400 25px/1.4 I;color:#aebdba}
+.st{flex:0 0 auto;font:500 19px I;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;border-radius:99px;white-space:nowrap}
+.st.now{color:#062;background:var(--teal);color:#062e2a}
+.st.soon{color:var(--gold);border:1.5px solid var(--gold)}
+.st.later{color:var(--mute);border:1.5px solid rgba(157,176,172,.5)}
+.grp{font:500 22px I;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin:12px 0 -4px 6px}
+.quote{font:300 44px/1.25 ID;color:var(--gold2);letter-spacing:-.01em}
+.legend{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:16px;z-index:5}
+body.v .legend{bottom:92px} body.h .legend{bottom:66px}
+/* layout: vertical */
+body.v .wrap{position:absolute;left:96px;right:96px;top:230px;bottom:190px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+body.v .cols{display:flex;flex-direction:column;gap:34px}
+/* layout: horizontal */
+body.h .wrap{position:absolute;left:120px;right:120px;top:170px;bottom:150px;display:grid;grid-template-columns:0.9fr 1.1fr;gap:80px;align-items:center}
+body.h .wrap.one{display:flex;flex-direction:column;justify-content:center;gap:34px}
+body.h .cols{display:flex;flex-direction:column;gap:28px}
+body.h h1{font-size:104px} body.h h2{font-size:70px}
+body.h .f{padding:13px 22px;border-radius:20px} body.h .f .t b{font-size:26px} body.h .f .t small{font-size:20px;margin-top:3px}
+body.h .fl{gap:11px} body.h .grp{margin:6px 0 -2px 6px;font-size:19px} body.h .st{font-size:16px;padding:7px 13px}
+body.h .wrap{top:150px;bottom:140px}
+.center{align-items:center;text-align:center}
+.two{display:grid;gap:30px}
+body.v .two{grid-template-columns:1fr}
+body.h .two{grid-template-columns:1fr 1fr;gap:50px}
+.lines{display:flex;flex-direction:column;gap:26px}
+.lines div{font:300 84px/1.05 ID;letter-spacing:-.04em}
+body.h .lines div{font-size:80px}
+</style></head><body><div id="st">
+<canvas id="cv"></canvas>
+<div class="frm"></div>
+<div class="top"><img src="logo.png">VELORA AI</div>
+<div class="prog" id="prog"></div>
+<div id="scenes"></div>
+<div class="legend a" id="legend"><span class="st now">Available now</span><span class="st soon">Coming soon</span><span class="st later">Planned</span></div>
+</div>
+<script>
+const H = location.search.includes("h"); document.body.className = H ? "h" : "v";
+const W = H ? 1920 : 1080, HH = H ? 1080 : 1920;
+const cv = document.getElementById("cv"); cv.width = W; cv.height = HH;
+const NOW = "now", SOON = "soon", LATER = "later";
+const ST = { now: "Available now", soon: "Coming soon", later: "Planned" };
+const f = (s, b, sm) => ({ s, b, sm });
+// ---- the story ----
+const S = [
+ { d: 7, k: "intro" },
+ { d: 7.5, k: "lines", lines: ["Bills you forget.", "Deadlines that sneak up.", "Exams that pile up.", "Calls nobody answers."], end: "VELORA keeps track — <span class='g'>and speaks first.</span>" },
+ { d: 9.5, kick: "The heart of VELORA", title: "It <span class='g'>speaks first.</span>", prob: "Most assistants wait for you to ask. <b>VELORA reaches out</b> — at the right moment, in the right way.", F: [
+    f(NOW, "Morning briefing", "Your day in one calm message, at the time you choose."),
+    f(NOW, "Reminders that arrive", "On your phone — or by email if notifications are off."),
+    f(NOW, "Quiet hours", "22:00–08:00 by default. Your own reminders still come."),
+    f(LATER, "Telegram & phone-call reminders", "For the things you really can't miss.") ] },
+ { d: 10.5, badge: "FREE", title: "Get to know <span class='g'>VELORA.</span>", prob: "Try a real assistant — <b>before you pay anything.</b>", F: [
+    f(NOW, "Chat & natural voice", "Ask anything, in your language."),
+    f(NOW, "Personal memory", "It remembers what matters to you."),
+    f(NOW, "Photos & PDFs", "Send a document, get the answer."),
+    f(SOON, "Your first reminder in 2 minutes", "A short, friendly setup on day one."),
+    f(SOON, "7-day Plus trial", "No automatic charge at the end."),
+    f(LATER, "Bring a friend", "Rewards for both of you.") ] },
+ { d: 12, badge: "STUDENT", title: "The study partner <span class='g'>for exams.</span>", prob: "Too much to study, too little time. <b>Study smarter, not longer.</b>", F: [
+    f(NOW, "Quizzes & flashcards", "Made from your own notes."),
+    f(SOON, "Exam mode", "Pancyprian & Panhellenic first — then SAT, A-levels and more."),
+    f(SOON, "Photo of an exercise", "Step-by-step explanation, not just the answer."),
+    f(SOON, "Study plan with reminders", "Built around your exam dates. It adapts if you miss a day."),
+    f(SOON, "Mock exams & essay feedback", "Timer, grading — and it shows how, never writes it for you."),
+    f(LATER, "Progress report for parents", "Only with the student's consent. Never the chats.") ] },
+ { d: 10, badge: "PLUS", title: "It remembers you.<br><span class='g'>It organises you.</span>", prob: "Life admin quietly eats hours every week. <b>Hand it over.</b>", F: [
+    { grp: "Remembers you" },
+    f(SOON, "“What it remembers” page", "See, fix or delete every memory."),
+    f(LATER, "Life areas", "Home, work, health, travel — each with its own context."),
+    { grp: "Organises you" },
+    f(SOON, "Bills & deadlines from a photo", "Snap it — get a reminder before it's due. In testing now."),
+    f(SOON, "Receipts & warranties", "A reminder before a warranty ends."),
+    f(LATER, "Google Calendar", "Adds events only with your approval.") ] },
+ { d: 9.5, badge: "PLUS", title: "It helps you <span class='g'>everywhere.</span>", prob: "Forms, offices, languages, letters. <b>Less stress, fewer mistakes.</b>", F: [
+    f(SOON, "Paperwork assistant", "What you need and where to go — with official sources. Cyprus first."),
+    f(SOON, "Translate from a photo", "Menus, signs and documents, in your language."),
+    f(SOON, "Formal letters & emails", "Written for you. You check them and you send them."),
+    f(LATER, "VELORA in Telegram", "Same memory, same limits, wherever you chat.") ] },
+ { d: 4.5, k: "biz" },
+ { d: 12, badge: "VELORA RECEPTION", biz: true, title: "An AI receptionist <span class='g'>that answers your phone.</span>", prob: "Starting with restaurants. At peak time <b>nobody can pick up</b> — and bookings are lost.", quote: "“Your bartender never leaves the drinks to answer the phone again.”", F: [
+    f(LATER, "Answers every call", "Says it's a digital assistant. Takes name, date, time, guests, allergies."),
+    f(LATER, "One tap to accept", "Tonight's requests go straight to the manager. Later ones wait in a list."),
+    f(LATER, "SMS confirmation", "The guest gets a message once you approve."),
+    f(LATER, "Daily list & Excel", "Answered calls, missed calls, bookings — exported in one tap.") ] },
+ { d: 10.5, k: "pair", A: { badge: "BOSS ASSISTANT", title: "For the owner.", F: [
+    f(LATER, "Morning business briefing", "Bookings, missed calls, messages waiting."),
+    f(LATER, "Email summaries", "With suggested replies. Never sent without you."),
+    f(LATER, "Meeting notes → to-dos", "Speak or type. Reminders included.") ] },
+    B: { badge: "VELORA INBOX", title: "One inbox.", F: [
+    f(LATER, "Instagram, WhatsApp & email", "Answers opening hours, menu, location, bookings."),
+    f(LATER, "You stay in control", "Anything unclear, sensitive or a complaint goes to you.") ] } },
+ { d: 9, k: "pair", A: { badge: "VELORA STAFF", title: "Train your team.", F: [
+    f(LATER, "From your own menu & rules", "“Which dishes have gluten?” — answered from your data only."),
+    f(LATER, "Quizzes & progress", "New staff ready faster, every season.") ] },
+    B: { badge: "VELORA DOCS", title: "Quotes in minutes.", F: [
+    f(LATER, "From a photo or your voice", "Measurements and notes become a quote."),
+    f(LATER, "Your logo, your price list", "You check it before it goes out.") ] } },
+ { d: 8, k: "promise" },
+ { d: 8.5, k: "end" }
+];
+let T = 0; S.forEach(s => { s.t0 = T; T += s.d; }); window.DUR = T;
+// ---- build ----
+const root = document.getElementById("scenes");
+const feat = (x, cls = "") => x.grp ? `<div class="grp a">${x.grp}</div>` : `<div class="f a ${cls}"><div class="t"><b>${x.b}</b><small>${x.sm}</small></div><span class="st ${x.s}">${ST[x.s]}</span></div>`;
+const col = (o) => `<div class="cols">${o.badge ? `<div class="a"><span class="badge ${o.biz ? "biz" : ""}">${o.badge}</span></div>` : ""}${o.kick ? `<div class="kick a">${o.kick}</div>` : ""}<h2 class="a">${o.title}</h2>${o.prob ? `<div class="prob a">${o.prob}</div>` : ""}${o.quote ? `<div class="quote a">${o.quote}</div>` : ""}</div>`;
+S.forEach((s, i) => {
+  const el = document.createElement("div"); el.className = "sc"; el.id = "s" + i; let h = "";
+  if (s.k === "intro") h = `<div class="wrap one center" style="align-items:center"><div class="orb a"><span class="gl"></span><i></i><i></i><i></i><img src="logo.png"></div><h1 class="a">VELORA <span class="g">AI</span></h1><div class="kick a">Your personal intelligence</div><div class="prob a" style="max-width:860px">One assistant for your life, your studies and your business.</div></div>`;
+  else if (s.k === "lines") h = `<div class="wrap one"><div class="lines">${s.lines.map(x => `<div class="a">${x}</div>`).join("")}</div><h2 class="a" style="margin-top:30px">${s.end}</h2></div>`;
+  else if (s.k === "biz") h = `<div class="wrap one center" style="align-items:center"><div class="kick a">For businesses</div><h1 class="a">One product<br><span class="g">for each real problem.</span></h1><div class="prob a">Priced per business. No ads on business plans.</div></div>`;
+  else if (s.k === "pair") h = `<div class="wrap one"><div class="two">${[s.A, s.B].map(o => `<div class="cols"><div class="a"><span class="badge biz">${o.badge}</span></div><h2 class="a">${o.title}</h2><div class="fl">${o.F.map(x => feat(x)).join("")}</div></div>`).join("")}</div></div>`;
+  else if (s.k === "promise") h = `<div class="wrap one"><div class="kick a">Our promise</div><h1 class="a">VELORA suggests.<br><span class="g">You decide.</span></h1><div class="fl">${[
+      ["Your data stays yours", "We never sell your personal data."],
+      ["Private by default", "Your photos and documents: only you can open them."],
+      ["Honest about what exists", "Everything here is marked: available now, coming soon or planned."],
+      ["Built in Cyprus", "Greece next — then more countries and languages."]].map(x => `<div class="f a"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div></div>`).join("")}</div></div>`;
+  else if (s.k === "end") h = `<div class="wrap one center" style="align-items:center"><div class="orb a"><span class="gl"></span><i></i><i></i><i></i><img src="logo.png"></div><h1 class="a">Less to carry.<br><span class="g">More to live.</span></h1><div class="a"><span class="pill">Join the waitlist · veloraaiapp.com</span></div><div class="kick a">Follow @veloraai.app</div></div>`;
+  else h = `<div class="wrap">${col(s)}<div class="fl">${s.F.map(x => feat(x)).join("")}</div></div>`;
+  el.innerHTML = h; root.append(el);
+});
+document.getElementById("prog").innerHTML = S.map(() => "<i></i>").join("");
+// ---- particles ----
+const g = cv.getContext("2d"); let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const P = Array.from({ length: 110 }, () => ({ x: R() * W, y: R() * HH, r: 1 + R() * 2, sp: .15 + R() * .4, gold: R() < .5, ph: R() * 6.28 }));
+const cl = x => Math.max(0, Math.min(1, x)), eo = x => 1 - Math.pow(1 - cl(x), 3);
+const els = S.map((s, i) => ({ sc: document.getElementById("s" + i), items: [...document.querySelectorAll("#s" + i + " .a")] }));
+function render(t) {
+  g.clearRect(0, 0, W, HH);
+  for (const p of P) { const y = ((p.y - t * 22 * p.sp) % HH + HH) % HH, x = p.x + Math.sin(t * .3 * p.sp + p.ph) * 30;
+    const al = .38 * (.5 + .5 * Math.sin(t * 1.1 + p.ph)); g.fillStyle = p.gold ? `rgba(216,187,138,${al})` : `rgba(47,224,207,${al})`; g.beginPath(); g.arc(x, y, p.r, 0, 6.3); g.fill(); }
+  let cur = 0;
+  S.forEach((s, i) => {
+    const local = t - s.t0, e = els[i];
+    const vis = cl(local / .5) * cl((s.d - local) / .45);
+    e.sc.style.opacity = local < -0.01 || local > s.d ? 0 : vis;
+    if (local >= 0 && local <= s.d) cur = i;
+    const step = Math.min(.32, (s.d * .45) / Math.max(1, e.items.length));
+    e.items.forEach((it, j) => { const k = eo((local - .25 - j * step) / .55); it.style.opacity = k; it.style.transform = `translateY(${(1 - k) * 26}px)`; });
+    e.sc.querySelectorAll(".orb i").forEach((r, j) => r.style.transform = `scale(${1 + .04 * Math.sin(t * 1.1 + j * 2)})`);
+  });
+  [...document.querySelectorAll("#prog i")].forEach((b, i) => b.className = i <= cur ? "on" : "");
+  const lg = document.getElementById("legend"); const s = S[cur]; const show = s.F || s.k === "pair";
+  lg.style.opacity = show ? cl((t - s.t0 - .4) / .5) * cl((s.t0 + s.d - t) / .4) : 0;
+}
+render(0);
+</script></body></html>
