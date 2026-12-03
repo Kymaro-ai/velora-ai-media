@@ -31,6 +31,7 @@ h2{margin:0;font:300 76px/1.06 ID;letter-spacing:-.035em}
 .st.now{color:#062;background:var(--teal);color:#062e2a}
 .st.soon{color:var(--gold);border:1.5px solid var(--gold)}
 .st.later{color:var(--mute);border:1.5px solid rgba(157,176,172,.5)}
+.st.idea{color:#b9a7ee;border:1.5px dashed rgba(185,167,238,.7)}
 .grp{font:500 22px I;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin:12px 0 -4px 6px}
 .quote{font:300 44px/1.25 ID;color:var(--gold2);letter-spacing:-.01em}
 .legend{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:16px;z-index:5}
@@ -59,14 +60,14 @@ body.h .lines div{font-size:80px}
 <div class="top"><img src="logo.png">VELORA AI</div>
 <div class="prog" id="prog"></div>
 <div id="scenes"></div>
-<div class="legend a" id="legend"><span class="st now">Available now</span><span class="st soon">Coming soon</span><span class="st later">Planned</span></div>
+<div class="legend a" id="legend"><span class="st now">Available now</span><span class="st soon">Coming soon</span><span class="st later">Planned</span></div><div class="legend a" id="legend2"><span class="st idea">Idea for the future — tell us if you want it</span></div>
 </div>
 <script>
 const H = location.search.includes("h"); document.body.className = H ? "h" : "v";
 const W = H ? 1920 : 1080, HH = H ? 1080 : 1920;
 const cv = document.getElementById("cv"); cv.width = W; cv.height = HH;
-const NOW = "now", SOON = "soon", LATER = "later";
-const ST = { now: "Available now", soon: "Coming soon", later: "Planned" };
+const NOW = "now", SOON = "soon", LATER = "later", IDEA = "idea";
+const ST = { now: "Available now", soon: "Coming soon", later: "Planned", idea: "Idea" };
 const f = (s, b, sm) => ({ s, b, sm });
 // ---- the story ----
 const S = [
@@ -77,13 +78,25 @@ const S = [
     f(NOW, "Reminders that arrive", "On your phone — or by email if notifications are off."),
     f(NOW, "Quiet hours", "22:00–08:00 by default. Your own reminders still come."),
     f(LATER, "Telegram & phone-call reminders", "For the things you really can't miss.") ] },
- { d: 10.5, badge: "FREE", title: "Get to know <span class='g'>VELORA.</span>", prob: "Try a real assistant — <b>before you pay anything.</b>", F: [
-    f(NOW, "Chat & natural voice", "Ask anything, in your language."),
+ { d: 9.5, kick: "Already in the app", title: "Useful <span class='g'>from day one.</span>", prob: "Early access is open by invitation. <b>Here's what works today.</b>", F: [
+    f(NOW, "“Hey VELORA”", "Talk hands-free, with a natural voice."),
+    f(NOW, "Answers in 100+ languages", "Ask in yours — it answers in yours."),
+    f(NOW, "“What should I cook?”", "From a photo of your fridge."),
+    f(NOW, "Summaries of long PDFs", "Contracts, offers, notes — in seconds."),
+    f(NOW, "Emails & messages for you", "To clients or anyone, in any language."),
+    f(NOW, "Images & logos", "Created in the chat. In early access.") ] },
+ { d: 9.5, kick: "Free in every plan", title: "Access & safety <span class='g'>for everyone.</span>", prob: "Accessibility and safety are free — <b>in every plan, always.</b>", F: [
+    f(SOON, "Simple mode", "Big text, voice and fewer buttons — made for older users."),
+    f(SOON, "Safety steps in an earthquake or fire", "Only from official sources — always with your country's emergency number."),
+    f(LATER, "Live captions for deaf people", "What's said around you appears as text, live."),
+    f(LATER, "Describing the world for blind people", "The camera sees; VELORA describes it. Never for safety decisions.") ] },
+ { d: 11, badge: "FREE", title: "Get to know <span class='g'>VELORA.</span>", prob: "Try a real assistant — <b>before you pay anything.</b>", F: [
+    f(NOW, "Chat, natural voice, photos & PDFs", "Ask anything, in your language."),
     f(NOW, "Personal memory", "It remembers what matters to you."),
-    f(NOW, "Photos & PDFs", "Send a document, get the answer."),
+    f(SOON, "Government letters in plain words", "Snap the letter: what it says and what to do. A few a month."),
+    f(SOON, "Party quiz & trivia with friends", "VELORA hosts the game — and your friends meet VELORA."),
     f(SOON, "Your first reminder in 2 minutes", "A short, friendly setup on day one."),
-    f(SOON, "7-day Plus trial", "No automatic charge at the end."),
-    f(LATER, "Bring a friend", "Rewards for both of you.") ] },
+    f(SOON, "7-day Plus trial", "No automatic charge at the end.") ] },
  { d: 12, badge: "STUDENT", title: "The study partner <span class='g'>for exams.</span>", prob: "Too much to study, too little time. <b>Study smarter, not longer.</b>", F: [
     f(NOW, "Quizzes & flashcards", "Made from your own notes."),
     f(SOON, "Exam mode", "Pancyprian & Panhellenic first — then SAT, A-levels and more."),
@@ -91,6 +104,10 @@ const S = [
     f(SOON, "Study plan with reminders", "Built around your exam dates. It adapts if you miss a day."),
     f(SOON, "Mock exams & essay feedback", "Timer, grading — and it shows how, never writes it for you."),
     f(LATER, "Progress report for parents", "Only with the student's consent. Never the chats.") ] },
+ { d: 8, badge: "STUDENT", title: "Learn more. <span class='g'>Laugh more.</span>", prob: "Studying doesn't have to feel like a chore. <b>Make it a game.</b>", F: [
+    f(SOON, "A personal tutor for every subject", "At your pace — together with Exam mode."),
+    f(SOON, "A quiz or board game from an idea", "Study through play. Rules and cards, ready to print."),
+    f(SOON, "Safe for under-18s", "Parental consent and age-appropriate content, always.") ] },
  { d: 10, badge: "PLUS", title: "It remembers you.<br><span class='g'>It organises you.</span>", prob: "Life admin quietly eats hours every week. <b>Hand it over.</b>", F: [
     { grp: "Remembers you" },
     f(SOON, "“What it remembers” page", "See, fix or delete every memory."),
@@ -98,12 +115,27 @@ const S = [
     { grp: "Organises you" },
     f(SOON, "Bills & deadlines from a photo", "Snap it — get a reminder before it's due. In testing now."),
     f(SOON, "Receipts & warranties", "A reminder before a warranty ends."),
-    f(LATER, "Google Calendar", "Adds events only with your approval.") ] },
- { d: 9.5, badge: "PLUS", title: "It helps you <span class='g'>everywhere.</span>", prob: "Forms, offices, languages, letters. <b>Less stress, fewer mistakes.</b>", F: [
+    f(LATER, "Google Calendar", "Adds events only with your approval."),
+    f(LATER, "Your health, organised", "Medicines, appointments, tests. Never a diagnosis.") ] },
+ { d: 10, badge: "PLUS", title: "It helps you <span class='g'>everywhere.</span>", prob: "Forms, offices, languages, letters. <b>Less stress, fewer mistakes.</b>", F: [
+    f(SOON, "Government letters, no limit", "Snap it — VELORA explains what it says and what you need to do."),
     f(SOON, "Paperwork assistant", "What you need and where to go — with official sources. Cyprus first."),
     f(SOON, "Translate from a photo", "Menus, signs and documents, in your language."),
     f(SOON, "Formal letters & emails", "Written for you. You check them and you send them."),
-    f(LATER, "VELORA in Telegram", "Same memory, same limits, wherever you chat.") ] },
+    f(SOON, "Job interview practice", "A spoken rehearsal and a better CV.") ] },
+ { d: 10, badge: "PLUS · LATER", title: "Then, <span class='g'>even further.</span>", prob: "Your voice, your devices, your bills. <b>VELORA goes with you.</b>", F: [
+    f(LATER, "She calls for you", "Books a table or an appointment. Always says she's an AI — only with your OK."),
+    f(LATER, "Live translation of phone calls", "You speak Greek, they hear German — and back."),
+    f(LATER, "A guide for visitors", "Stories, hidden places and local tips. Cyprus first."),
+    f(LATER, "Better prices for power & mobile", "Only with reliable, up-to-date prices."),
+    f(LATER, "VELORA in Telegram", "Same memory, same limits, wherever you chat."),
+    f(LATER, "Car, watch, smart home & earbuds", "Talk to VELORA wherever you are.") ] },
+ { d: 10.5, badge: "FAMILY", title: "One plan <span class='g'>for the whole family.</span>", prob: "3–5 people, one account — <b>each with their own private memory.</b>", F: [
+    f(LATER, "One list for the whole home", "Shopping, chores and appointments everyone can see."),
+    f(LATER, "Bedtime stories that continue", "Every night it picks up where it stopped, with your child's name."),
+    f(LATER, "Life stories for your children", "Parents and grandparents record the memories that matter."),
+    f(LATER, "Grandma mode", "Big text and voice, on her own member account."),
+    f(LATER, "Greek for children abroad", "Voice lessons, games and stories — in the UK, Australia, the US and beyond.") ] },
  { d: 4.5, k: "biz" },
  { d: 12, badge: "VELORA RECEPTION", biz: true, title: "An AI receptionist <span class='g'>that answers your phone.</span>", prob: "Starting with restaurants. At peak time <b>nobody can pick up</b> — and bookings are lost.", quote: "“Your bartender never leaves the drinks to answer the phone again.”", F: [
     f(LATER, "Answers every call", "Says it's a digital assistant. Takes name, date, time, guests, allergies."),
@@ -123,6 +155,13 @@ const S = [
     B: { badge: "VELORA DOCS", title: "Quotes in minutes.", F: [
     f(LATER, "From a photo or your voice", "Measurements and notes become a quote."),
     f(LATER, "Your logo, your price list", "You check it before it goes out.") ] } },
+ { d: 8.5, badge: "MORE FOR WORK", biz: true, title: "Small jobs, <span class='g'>done for you.</span>", prob: "The tasks that steal your evenings. <b>Hand them over.</b>", F: [
+    f(SOON, "Social media posts", "Written for your business — you approve each one. We use it ourselves first."),
+    f(LATER, "Team plans with an admin", "One admin, one payment, usage reports."),
+    f(LATER, "A helper for your building", "Shared costs, notices, repairs and payment reminders.") ] },
+ { d: 7.5, badge: "ADD-ONS", title: "Add only <span class='g'>what you need.</span>", prob: "For every paid plan. <b>No plan change needed.</b>", F: [
+    f(SOON, "Extra packs", "More messages, images or voice when you run out. Valid 12 months."),
+    f(LATER, "Skills", "Switch on extras — Greek for children, a visitor guide, health.") ] },
  { d: 8, k: "promise" },
  { d: 8.5, k: "end" }
 ];
@@ -136,6 +175,7 @@ S.forEach((s, i) => {
   if (s.k === "intro") h = `<div class="wrap one center" style="align-items:center"><div class="orb a"><span class="gl"></span><i></i><i></i><i></i><img src="logo.png"></div><h1 class="a">VELORA <span class="g">AI</span></h1><div class="kick a">Your personal intelligence</div><div class="prob a" style="max-width:860px">One assistant for your life, your studies and your business.</div></div>`;
   else if (s.k === "lines") h = `<div class="wrap one"><div class="lines">${s.lines.map(x => `<div class="a">${x}</div>`).join("")}</div><h2 class="a" style="margin-top:30px">${s.end}</h2></div>`;
   else if (s.k === "biz") h = `<div class="wrap one center" style="align-items:center"><div class="kick a">For businesses</div><h1 class="a">One product<br><span class="g">for each real problem.</span></h1><div class="prob a">Priced per business. No ads on business plans.</div></div>`;
+  else if (s.k === "ideas") h = `<div class="wrap one center" style="align-items:center"><div class="kick a">Ideas for the future</div><h1 class="a">A thousand ideas.<br><span class="g">One VELORA.</span></h1><div class="prob a">Not promises — ideas. <b>Tell us which ones you want first.</b></div></div>`;
   else if (s.k === "pair") h = `<div class="wrap one"><div class="two">${[s.A, s.B].map(o => `<div class="cols"><div class="a"><span class="badge biz">${o.badge}</span></div><h2 class="a">${o.title}</h2><div class="fl">${o.F.map(x => feat(x)).join("")}</div></div>`).join("")}</div></div>`;
   else if (s.k === "promise") h = `<div class="wrap one"><div class="kick a">Our promise</div><h1 class="a">VELORA suggests.<br><span class="g">You decide.</span></h1><div class="fl">${[
       ["Your data stays yours", "We never sell your personal data."],
@@ -147,6 +187,7 @@ S.forEach((s, i) => {
   el.innerHTML = h; root.append(el);
 });
 document.getElementById("prog").innerHTML = S.map(() => "<i></i>").join("");
+{ const w = Math.min(34, Math.floor((H ? 900 : 560) / S.length) - 8); document.querySelectorAll("#prog i").forEach(i => i.style.width = w + "px"); }
 // ---- particles ----
 const g = cv.getContext("2d"); let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const P = Array.from({ length: 110 }, () => ({ x: R() * W, y: R() * HH, r: 1 + R() * 2, sp: .15 + R() * .4, gold: R() < .5, ph: R() * 6.28 }));
@@ -167,8 +208,9 @@ function render(t) {
     e.sc.querySelectorAll(".orb i").forEach((r, j) => r.style.transform = `scale(${1 + .04 * Math.sin(t * 1.1 + j * 2)})`);
   });
   [...document.querySelectorAll("#prog i")].forEach((b, i) => b.className = i <= cur ? "on" : "");
-  const lg = document.getElementById("legend"); const s = S[cur]; const show = s.F || s.k === "pair";
-  lg.style.opacity = show ? cl((t - s.t0 - .4) / .5) * cl((s.t0 + s.d - t) / .4) : 0;
+  const lg = document.getElementById("legend"), lg2 = document.getElementById("legend2"); const s = S[cur]; const show = s.F || s.k === "pair";
+  const k = show ? cl((t - s.t0 - .4) / .5) * cl((s.t0 + s.d - t) / .4) : 0;
+  lg.style.opacity = s.idea ? 0 : k; lg2.style.opacity = s.idea ? k : 0;
 }
 render(0);
 </script></body></html>
