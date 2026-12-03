@@ -133,3 +133,22 @@ All scheduled publishing tasks deleted. Website switched to «Something new is c
 Founder: «Θα τα κάνεις εσύ… δεν θέλω ανθρώπους… όλα στο χέρι σου με τις εικόνες και τα βίντεο.» → No people (no photos, no character). Premium dark green + gold, logo, real app screens, typography, calm motion.
 Old posts: the founder archives them himself (no deletion). Nothing is published until he says «ναι».
 Drafts in posts/new-chapter/: 5-slide carousel (s1–s5), 16 s reel, 5 Highlight covers, caption.txt, bio.txt.
+
+## 3 Dec 2026 — daily run (numbers, research, new pack)
+Numbers (Windsor, last 30 days, cached): 8 followers (same since 29/11). The old posts are archived, so only 2 posts show now:
+- «A new chapter» carousel (2/12 16:33): reach 5, views 16, 2 likes, 0 saves/shares/comments.
+- Morning briefing Reel (3/12 08:10): reach 4, views 5, 0 likes, avg watch 2.3 s, skip 75% — only ~hours old in the cache, judge on Sat 5/12.
+Compared with before: «Let's…» (30/11) reached 104 with 60.6% skip — the best hook so far. Reach of the new chapter is tiny because the account restarted with 8 followers and carousels are not pushed to non-followers.
+Lesson: Reels remain the only reach engine. The first second must name a feeling (worked for «Let's…»), not a time or a feature. Fresh account = expect very low reach for the first week; consistency matters more than any single post.
+
+Research (New Engen 1/12, Later 27/11): «My kind of Christmas tree» (static), «Christmas wrapping paper reveal», «5 stages of being», «It's NO-vember», «Dear Santa, I'm a size», «Nobody cares what you wear to…», «My coffee sounded weird this morning». Christmas formats peak until ~20/12.
+
+Style note: the founder's 2/12 direction (no people, no character; dark green + gold, real screens) is newer than the daily-task brief (illustrated character), so today's pack follows the 2/12 direction.
+
+New pack (drafts, waiting for «Ναι»): posts/2026-12-03-daily-wrapped
+- Reel 18 s «Christmas reveal»: hook «For everyone who hides scary letters in a drawer», gold gift box bounces on the beat and tears open, phone rises with the real letter clip (photo → plain words, deadline, next step), VELORA voice «Less to carry. More to live.» (r09-b), «Early access is open — link in bio». Feature: documents.
+- Single post «My kind of Christmas tree»: logo as the star, 4 real screens as ornaments (task, letter, quiz from PDF, day plan).
+- Stories 3: «What would you hand over first?» 1–4, Reel teaser «What's inside the box?», «Early access is open — link in bio».
+
+### Ideas used (add)
+- «Christmas reveal — the box that opens scary letters» (reel) · «My kind of Christmas tree» (post) · «What would you hand over first?» (story)
