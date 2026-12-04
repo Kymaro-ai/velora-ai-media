@@ -152,3 +152,22 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-03-daily-wrapped
 
 ### Ideas used (add)
 - «Christmas reveal — the box that opens scary letters» (reel) · «My kind of Christmas tree» (post) · «What would you hand over first?» (story)
+
+## 4 Dec 2026 — daily run (numbers, research, new pack)
+Numbers (Windsor, last 30 days, cached — no refresh on our plan): **9 followers (+1, first new follower since 29/11)**. 2 posts visible (old ones archived):
+- «A new chapter» carousel (2/12): reach 7 (was 5), views 20, 2 likes, 0 saves/shares/comments.
+- Morning briefing Reel (3/12): reach 12 (was 4), views 25, 2 likes, **avg watch 5.8 s** (was 2.3), skip 75%.
+Compared: «Let's…» (30/11) still the best hook (104 reach, 60.6% skip). The new-chapter posts reach only ~10 people: the account restarted, and with 2 posts in 3 days the algorithm has little to test. The 3/12 Christmas-reveal pack is still waiting for «Ναι».
+Lesson: watch time on the morning Reel is decent (5.8 s of 17 s) but 3 of 4 people leave in the first 3 s → the first frame must be a bold, relatable line (not a time/feature). Posting rhythm matters most now: 1 Reel every 1–2 days is the only way to get tested by the algorithm.
+
+Research (New Engen 1/12, SocialBee 3/12, Later 27/11): new this week — «Spotify Wrapped-inspired posts» and Pantone 2027 «Aqua Splash» (SocialBee 3/12); «Paid me no mind», «Lately on my SD card», «Kung Fu bottle stack», «It's NO-vember» (New Engen 1/12). Exam season in Cyprus/Greece (January) = students are our best niche this month.
+
+Style note: same as 3/12 — the founder's 2/12 direction (no people, no character; dark green + gold, real screens) is newer than the daily-task brief, so the pack follows it.
+
+New pack (drafts, waiting for «Ναι»): posts/2026-12-04-daily-nocember
+- Reel 18 s «It's NO-cember — exam season rules for students»: hook readable in frame 0, three «NO» stamps land on the beat and strike through bad habits, phone rises with the real quiz clip (PDF → quiz → right answer + explanation), VELORA voice «Less to carry. More to live.» (r09-b), «Early access is open — link in bio». Feature: quiz from PDF.
+- Carousel 5 slides «Your 2026 Wrapped · student edition» (top 5 «I'll start tomorrow»…, stats «Lost count / Yes. / All of them», 3 real screens, «Which one was your #1? 1–5»).
+- Stories 3: «Exams soon? What's the hardest part?» 1–4, Reel teaser, «Study smarter this winter» + link.
+
+### Ideas used (add)
+- «It's NO-cember — exam season rules» (reel) · «Your 2026 Wrapped · student edition» (carousel) · «Exams soon? What's the hardest part?» (story)
