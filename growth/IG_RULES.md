@@ -11,10 +11,10 @@ Style: calm, premium, warm, never loud. Dark green #071C1B + gold #D8BB8A. NO pe
 
 ## 4 post types (rotate)
 1 Feature (one message) · 2 Problem → solution · 3 Behind the scenes · 4 Progress
-Formats: Reels 15–30 s (reach), Carousels (step by step), images. 2–3 posts/week, steady, at CY/GR times.
+Formats: Reels 7–20 s (reach), Carousels (step by step), images. **Since 5/12: 1 feed post EVERY day (~19:00 CY), 2–3 stories a day, Trial Reels Mon/Wed/Fri/Sun** (founder 5/12 22:01).
 
 ## Publish WITHOUT asking
-Posts of the 4 types that follow every rule. 2–3 per week.
+Posts of the 4 types that follow every rule. 1 feed post a day + stories + trial reels (founder 5/12).
 
 ## ASK FIRST (never publish without the founder)
 Prices, launch dates, new promises · named people, shops, companies, partners · the founder's face or personal info ·
@@ -25,7 +25,7 @@ deleting or archiving posts, bio/profile changes · anything I'm not sure about.
 No unconfirmed dates/prices. Nothing shown as ready if it isn't ("coming soon"). No fake reviews/customers/numbers.
 No public "no ads" promise (allowed: "Your data stays yours. We never sell your personal data."). No competitors/costs/strategy.
 Music: our own original music is allowed (founder 2/12 16:30 — API publishing cannot pick Instagram-library music). Other people's faces/shops/logos only with permission. Honesty first.
-Captions in ENGLISH ONLY (founder 2/12 16:32), short, clear call to action, 5–10 hashtags.
+Captions in ENGLISH ONLY (founder 2/12 16:32), short, clear call to action, 3–5 targeted hashtags (founder 5/12).
 
 ## Variety (check IG_LOG.md before every post)
 - Never two posts in a row of the same type; avoid two in a row of the same format.
@@ -45,3 +45,9 @@ If something goes wrong: tell the founder first.
 - First post «A new chapter» goes up only AFTER the founder archives the 13 old posts and changes the bio (he says «έγινε»).
 - Bio approved: "Your AI assistant that remembers, organises and reaches out first. From Cyprus 🇨🇾 to the world. Join the waitlist ↓" + link veloraaiapp.com (founder sets it).
 - 2/12 16:32: everything in English only; start now (first post published immediately, not at 19:30).
+
+## Decisions 5 Dec 2026, 22:01 — daily growth plan
+Daily scheduled task «VELORA Instagram: daily growth» (18:58 CY) publishes, replies to comments/DMs, logs and reports.
+Series: «Building VELORA, Day X», «A bartender building an AI» (text/visuals only, never his face), «Before VELORA / After VELORA», audience questions.
+Not yet allowed (need the founder's «Ναι» and real features first): referral «move up the list», «founding members», giveaways, collabs.
+Forbidden: bought followers/likes, bots, mass follow/unfollow, spam DMs, fake reviews/numbers.
