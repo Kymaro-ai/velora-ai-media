@@ -51,3 +51,6 @@ Daily scheduled task «VELORA Instagram: daily growth» (18:58 CY) publishes, re
 Series: «Building VELORA, Day X», «A bartender building an AI» (text/visuals only, never his face), «Before VELORA / After VELORA», audience questions.
 Not yet allowed (need the founder's «Ναι» and real features first): referral «move up the list», «founding members», giveaways, collabs.
 Forbidden: bought followers/likes, bots, mass follow/unfollow, spam DMs, fake reviews/numbers.
+
+## Decision 5 Dec 2026, 23:01
+Only Instagram. No Facebook, TikTok, Threads or LinkedIn (founder). Do not suggest them again.
