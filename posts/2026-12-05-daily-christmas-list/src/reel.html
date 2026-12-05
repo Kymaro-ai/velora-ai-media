@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden}
+#st{position:absolute;inset:0;width:1080px;height:1920px;background:var(--bg);overflow:hidden}
+#st::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 40% at 50% 30%,rgba(47,224,207,.14),transparent 70%),radial-gradient(ellipse 70% 35% at 50% 102%,rgba(216,187,138,.16),transparent 70%)}
+canvas{position:absolute;inset:0}
+.frm{position:absolute;inset:48px;border:1px solid rgba(216,187,138,.2);border-radius:44px}
+.L{position:absolute;left:0;right:0;text-align:center;opacity:0}
+#k0{top:190px;font:500 28px I;letter-spacing:.22em;color:var(--teal)}
+#h0{top:260px;font:300 100px/1.05 ID;letter-spacing:-.045em;padding:0 80px}
+#paper{position:absolute;left:100px;right:100px;top:650px;height:1000px;border-radius:40px;border:1px solid rgba(216,187,138,.3);
+ background:linear-gradient(180deg,rgba(244,239,230,.07),rgba(244,239,230,.02));opacity:0}
+#paper .ttl{position:absolute;left:60px;top:44px;font:500 26px I;letter-spacing:.28em;color:var(--gold)}
+#paper .rib{position:absolute;right:56px;top:-34px;width:68px;height:110px;background:linear-gradient(180deg,#E7CF9F,#B8925A);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+.it{position:absolute;left:150px;right:150px;height:180px;display:flex;align-items:center;gap:40px;opacity:0;border-bottom:1px solid rgba(244,239,230,.1)}
+.it b{flex:0 0 92px;height:92px;border-radius:24px;border:3px solid var(--gold);display:grid;place-items:center}
+.it b svg{width:58px;height:58px}
+.it b path{fill:none;stroke:var(--gold2);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80}
+.it span{font:400 46px/1.22 I;color:#e8eeec}
+#i1{top:770px}#i2{top:980px}#i3{top:1190px}#i4{top:1400px;border-bottom:0}
+#phone{position:absolute;left:250px;top:470px;width:580px;height:1200px;border-radius:84px;background:#05100f;border:3px solid rgba(216,187,138,.42);box-shadow:0 60px 140px rgba(0,0,0,.6),inset 0 0 0 10px #020807;overflow:hidden;opacity:0}
+#phone img{position:absolute;left:10px;top:10px;width:560px;height:1180px;object-fit:cover;object-position:top;border-radius:74px}
+#cap,#cap2{top:150px;font:300 84px/1.08 ID;letter-spacing:-.035em;padding:0 80px}
+#real{top:1720px;font:500 24px I;letter-spacing:.24em;color:var(--teal)}
+#orb{position:absolute;left:390px;top:430px;width:300px;height:300px;opacity:0}
+#end{top:800px;padding:0 90px}
+#end h2{font:300 112px/1.02 ID;letter-spacing:-.04em}
+#end .pill{margin-top:60px;font-size:34px;padding:24px 42px}
+#end small{display:block;margin-top:42px;font:400 28px I;letter-spacing:.2em;color:var(--mute);text-transform:uppercase}
+</style></head><body><div id="st">
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div class="frm"></div>
+<div id="k0" class="L">CHRISTMAS LIST · STUDENT EDITION 🎁</div>
+<div id="h0" class="L">Not sure what to ask<br>Santa for? <span class="g">Mine:</span></div>
+<div id="paper"><span class="rib"></span><span class="ttl">DEAR SANTA,</span></div>
+<div id="i1" class="it"><b><svg viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17"/></svg></b><span>Notes that<br>quiz me back</span></div>
+<div id="i2" class="it"><b><svg viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17"/></svg></b><span>Reminders I only<br>ask for once</span></div>
+<div id="i3" class="it"><b><svg viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17"/></svg></b><span>That scary letter,<br>in plain words</span></div>
+<div id="i4" class="it"><b><svg viewBox="0 0 60 60"><path d="M12 31 L25 44 L49 17"/></svg></b><span>A quieter head</span></div>
+<div id="phone"><img id="clip" src="clip/0001.jpg"></div>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<div id="cap" class="L">Turns out<br><span class="g">it's one app.</span></div>
+<div id="cap2" class="L">Ask once.<br><span class="g">It remembers.</span></div>
+<div id="real" class="L">● REAL VELORA APP · EARLY ACCESS</div>
+<div id="orb" class="orb"><span class="gl"></span><i></i><i></i><i></i><img src="logo.png"></div>
+<div id="end" class="L"><h2>Less to carry.<br><span class="g">More to live.</span></h2><div class="pill">Early access is open — link in bio</div><small>veloraaiapp.com</small></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-cl(x),3);
+const win=(t,a,b,fi=.5,fo=.4)=>cl((t-a)/fi)*cl((b-t)/fo);
+let s=17;const R=()=>{s=(s*16807)%2147483647;return s/2147483647};
+const P=[];for(let i=0;i<120;i++)P.push({x:R()*1080,y:R()*1920,r:1+R()*2.4,sp:.2+R()*.5,gold:R()<.6,ph:R()*6.28});
+const TICK=[1.2,2.4,3.6,4.8], LIST_OUT=6.6, CLIP0=7.0, NCLIP=209, END=14.4;
+window.DUR=18.5;
+const imgs=[];for(let i=1;i<=NCLIP;i++){const im=new Image();im.src="clip/"+String(i).padStart(4,"0")+".jpg";imgs.push(im);}
+window.ready=async()=>{await document.fonts.ready;await Promise.all(imgs.map(i=>i.decode().catch(()=>0)));};
+const SP=[];for(let i=0;i<26;i++){const a=R()*6.283;SP.push({a,v:140+R()*240,r:2+R()*3});}
+async function render(t){
+  const g=$("bg").getContext("2d");g.clearRect(0,0,1080,1920);
+  // gentle snow of gold/teal dots falling
+  for(const p of P){const y=((p.y+t*40*p.sp)%1920+1920)%1920,x=p.x+Math.sin(t*.4*p.sp+p.ph)*30;
+    const al=.42*(0.5+0.5*Math.sin(t*1.2+p.ph));g.fillStyle=p.gold?`rgba(216,187,138,${al})`:`rgba(47,224,207,${al})`;g.beginPath();g.arc(x,y,p.r,0,6.3);g.fill();}
+  const hv=t<LIST_OUT?1:1-cl((t-LIST_OUT)/.35);
+  const beat=Math.exp(-((t%0.6)/0.6)*7);
+  $("k0").style.opacity=hv;$("h0").style.opacity=hv;
+  $("h0").style.transform=`scale(${1+.012*beat*(t<LIST_OUT?1:0)})`;
+  // paper visible from frame 0 (empty list = readable promise)
+  $("paper").style.opacity=hv;
+  const f=$("fx").getContext("2d");f.clearRect(0,0,1080,1920);
+  TICK.forEach((a,i)=>{const el=$("i"+(i+1));const u=t-a+.5; // item appears half a beat before its tick
+    const vin=eo(u/.35);el.style.opacity=Math.min(vin,hv);el.style.transform=`translateY(${(1-vin)*30}px)`;
+    const k=t-a; // tick lands on the beat
+    el.querySelector("path").style.strokeDashoffset=80*(1-eo(k/.22));
+    const bx=el.querySelector("b");bx.style.transform=`scale(${1+.14*Math.sin(cl(k/.3)*Math.PI)})`;
+    bx.style.background=k>0?`rgba(216,187,138,${.16*cl(k/.3)})`:"transparent";
+    if(k>0&&k<.8){const cx=150+46,cy=parseInt(getComputedStyle(el).top)+90;
+      for(const q of SP){f.fillStyle=`rgba(241,221,180,${(1-k/.8)*hv})`;f.beginPath();f.arc(cx+Math.cos(q.a)*q.v*k,cy+Math.sin(q.a)*q.v*k,q.r,0,6.3);f.fill();}}
+  });
+  const pin=eo((t-CLIP0+.4)/.7), pout=t>END-.1?1-eo((t-END+.1)/.5):1;
+  const ph=$("phone");ph.style.opacity=Math.min(pin,pout);ph.style.transform=`translateY(${(1-pin)*300}px) scale(${.8+.2*pin})`;
+  const fi=Math.max(0,Math.min(NCLIP-1,Math.floor((t-CLIP0)*30)));
+  const cimg=$("clip"); if(cimg.dataset.i!=fi){cimg.src=imgs[fi].src;cimg.dataset.i=fi;try{await cimg.decode()}catch(e){}}
+  $("cap").style.opacity=win(t,6.8,10.4);$("cap2").style.opacity=win(t,10.6,END-.1);
+  $("real").style.opacity=win(t,7.2,END-.1);
+  const en=eo((t-END)/.8);
+  $("orb").style.opacity=en;$("orb").style.transform=`scale(${.8+.2*en+.02*Math.sin(t*1.2)})`;
+  [...$("orb").querySelectorAll("i")].forEach((r,i)=>{r.style.transform=`scale(${1+.04*Math.sin(t*1.1+i*2)})`;});
+  $("end").style.opacity=en;$("end").style.transform=`translateY(${(1-en)*30}px)`;
+}
+render(0);
+</script></body></html>

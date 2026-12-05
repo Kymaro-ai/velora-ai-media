@@ -171,3 +171,22 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-04-daily-nocember
 
 ### Ideas used (add)
 - «It's NO-cember — exam season rules» (reel) · «Your 2026 Wrapped · student edition» (carousel) · «Exams soon? What's the hardest part?» (story)
+
+## 5 Dec 2026 — daily run (numbers, research, new pack)
+Numbers (Windsor, last 30 days): **9 followers (same as 4/12)**. 2 posts visible (old ones archived):
+- «A new chapter» carousel (2/12): reach 7 (same), views 20, 2 likes, 0 saves/shares/comments — has stopped growing.
+- Morning briefing Reel (3/12): reach 13 (was 12), views 28, 2 likes, avg watch 5.6 s, skip 76.9%.
+Compared: almost flat for 3 days. Nothing new has been published since 3/12, so there is nothing new for the algorithm to test. The three draft packs (3/12 Christmas reveal, 4/12 NO-cember, 5/12 Christmas list) and the behind-the-scenes carousel are all waiting for «Ναι». «Let's…» (30/11, 104 reach, 60.6% skip) is still the best result.
+Lesson: with 9 followers, reach only moves when a new Reel goes out. The biggest lever right now is simply posting (1 Reel every 1–2 days), not a better design. Skip rate 77% → first frame must promise something personal (a list, a confession), which today's Reel does with an empty «Dear Santa» list in frame 0.
+
+Research (Later 4/12, New Engen 4/12, SocialBee 3/12): new — «Christmas list» (Later 4/12, original audio), «The sun is the same» (throwback vs now), «A girl's version of GTA6»; still running — «2026 Wrapped», «My coffee sounded weird», «My kind of Christmas tree», «5 stages of being», «When life gives you…» (carousel, SocialBee 26/11).
+
+Style note: same as 3/12–4/12 — the founder's 2/12 direction (no people, no character; dark green + gold, real screens) is newer than the daily-task brief, so the pack follows it.
+
+New pack (drafts, waiting for «Ναι»): posts/2026-12-05-daily-christmas-list
+- Reel 18.5 s «Christmas list · student edition»: hook + empty «Dear Santa» list in frame 0, 4 gold ticks on the beat (notes that quiz me back / reminders I only ask for once / that scary letter in plain words / a quieter head), «Turns out it's one app.», phone with the real reminder clip («Remind me tomorrow at 9…» → task created), «Ask once. It remembers.», VELORA voice «Less to carry. More to live.» (r09-b, no new voice used), «Early access is open — link in bio».
+- Carousel 5 slides «When life gives you a 40-page PDF… make a quiz» (ingredients, method with real quiz screen, 4 tips incl. flashcards and 100+ languages, «Which subject? One word»).
+- Stories 3: «Dear Santa — what's #1 on your list?» 1–4, Reel teaser, «Ask once. It remembers.» + link.
+
+### Ideas used (add)
+- «Christmas list · student edition» (reel) · «When life gives you a 40-page PDF…» (carousel) · «Dear Santa — what's #1 on your list?» (story)
