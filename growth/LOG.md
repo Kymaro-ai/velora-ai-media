@@ -190,3 +190,7 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-05-daily-christmas-list
 
 ### Ideas used (add)
 - «Christmas list · student edition» (reel) · «When life gives you a 40-page PDF…» (carousel) · «Dear Santa — what's #1 on your list?» (story)
+
+## 5 Dec 2026, 22:10 — founder: daily growth plan («ΣΤΟΧΟΣ: ΑΥΞΗΣΗ FOLLOWERS ΚΑΘΕ ΜΕΡΑ»)
+New standing instruction from the founder (5/12 22:01): publish EVERY day on our own — 1 feed post a day (rotate reel / carousel / image, never the same topic or format two days in a row), 2–3 stories a day, Trial Reels 3–4 times a week, answer all comments the same day and DMs within 24 h, numbers every day, daily 3-line report + weekly report, a 10–15 min «to do» list for him (accounts to engage with, ready comments, collab ideas — never without their agreement). Series: «Building VELORA, Day X», «A bartender building an AI», «Before VELORA / After VELORA», questions/polls. Reels: hook in 1–2 s, 7–20 s, on-screen text, own music, 3–5 hashtags. Forbidden: bought followers/likes, bots, mass follow/unfollow, spam DMs, fake reviews or numbers. Giveaways and collabs only with his OK.
+Published now (founder «Ναι, ανέβασέ τα τώρα»): «Christmas list» Reel 17921405769263914 + 3 stories.
