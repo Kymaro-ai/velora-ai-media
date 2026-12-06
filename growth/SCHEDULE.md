@@ -6,7 +6,7 @@
 | Day | Time (CY) | Type | Format | Topic | Done |
 |---|---|---|---|---|---|
 | Thu 3/12 | 08:16 | 1 Feature | Reel + Story | Morning briefing | ✅ 18166527721448380 |
-| Sun 6/12 | 11:30 | 3 Behind the scenes | Carousel | How VELORA is built: small, careful updates | |
+| Sun 6/12 | 11:30 | 3 Behind the scenes | Carousel | How VELORA is built: small, careful updates | ✅ 18030050036946268 |
 | Tue 8/12 | 19:30 | 2 Problem → solution | Reel | Forgotten tasks / the mental load (only what exists today) | |
 
 **OLD (retired) — ⛔ PAUSED — founder 2/12 15:06: «μην ποστάρεις τίποτα μέχρι να σου πω… Περίμενε το ναι μου.» All publishing tasks deleted. He will delete the posts himself and has a new image for VELORA. Do NOT publish anything until he says «ναι» again.**
