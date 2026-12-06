@@ -194,3 +194,13 @@ New pack (drafts, waiting for «Ναι»): posts/2026-12-05-daily-christmas-list
 ## 5 Dec 2026, 22:10 — founder: daily growth plan («ΣΤΟΧΟΣ: ΑΥΞΗΣΗ FOLLOWERS ΚΑΘΕ ΜΕΡΑ»)
 New standing instruction from the founder (5/12 22:01): publish EVERY day on our own — 1 feed post a day (rotate reel / carousel / image, never the same topic or format two days in a row), 2–3 stories a day, Trial Reels 3–4 times a week, answer all comments the same day and DMs within 24 h, numbers every day, daily 3-line report + weekly report, a 10–15 min «to do» list for him (accounts to engage with, ready comments, collab ideas — never without their agreement). Series: «Building VELORA, Day X», «A bartender building an AI», «Before VELORA / After VELORA», questions/polls. Reels: hook in 1–2 s, 7–20 s, on-screen text, own music, 3–5 hashtags. Forbidden: bought followers/likes, bots, mass follow/unfollow, spam DMs, fake reviews or numbers. Giveaways and collabs only with his OK.
 Published now (founder «Ναι, ανέβασέ τα τώρα»): «Christmas list» Reel 17921405769263914 + 3 stories.
+
+## 6 Dec 2026 — daily run (Sunday, weekly report)
+Numbers (Windsor, cached — no refresh on our plan): **9 followers (same as 5/12; was 8 on 29/11, so +1 this week)**. 4 posts visible:
+- «A new chapter» carousel (2/12): reach 10, views 28, 2 likes, 1 profile visit, 0 saves/shares/follows.
+- Morning briefing Reel (3/12): reach 14, views 29, 2 likes, avg watch 6.3 s of 17, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, 0 likes, **avg watch 9.2 s of 18.5 (best so far)**, skip 93% (very few views, partly cached).
+- Behind-the-scenes carousel (6/12 11:30): reach 4, views 26, 1 like (only hours old).
+Comments: none on any post. DMs: Windsor cannot read Instagram DMs (Meta refuses messaging permission for Windsor's app; reconnecting does not help) → DMs must be checked by the founder in the app.
+Published today: feed post = 11:30 carousel (own task). 2 stories 19:05 (NO-cember 1 and 3). Trial Reel (NO-cember) BLOCKED: «too few followers to create trial reels» — not worked around; the Reel stays ready.
+Lesson: those who stay watch a lot (9.2 s on the Christmas list Reel) but almost everybody skips in the first 3 s, and reach is ~14 per Reel = basically followers + a few. Without Trial Reels, the only way to reach non-followers is regular normal Reels + the founder's own engagement on local accounts. Next week: Reels every other day (Mon NO-cember or Christmas reveal, Wed, Fri), carousel/image between; stronger frame-0 hook (a personal line in big type, no small label).
