@@ -204,3 +204,14 @@ Numbers (Windsor, cached — no refresh on our plan): **9 followers (same as 5/1
 Comments: none on any post. DMs: Windsor cannot read Instagram DMs (Meta refuses messaging permission for Windsor's app; reconnecting does not help) → DMs must be checked by the founder in the app.
 Published today: feed post = 11:30 carousel (own task). 2 stories 19:05 (NO-cember 1 and 3). Trial Reel (NO-cember) BLOCKED: «too few followers to create trial reels» — not worked around; the Reel stays ready.
 Lesson: those who stay watch a lot (9.2 s on the Christmas list Reel) but almost everybody skips in the first 3 s, and reach is ~14 per Reel = basically followers + a few. Without Trial Reels, the only way to reach non-followers is regular normal Reels + the founder's own engagement on local accounts. Next week: Reels every other day (Mon NO-cember or Christmas reveal, Wed, Fri), carousel/image between; stronger frame-0 hook (a personal line in big type, no small label).
+
+## 7 Dec 2026 — daily run (Mon)
+Numbers (Windsor, last 30 days): **9 followers (same as 6/12)**. Posts:
+- «A new chapter» carousel (2/12): reach 11, views 30, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, 2 likes, avg watch 6.3 s, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, avg watch 9.2 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 4, views 28, 1 like.
+Comments: 0 on all posts → nothing to reply to. DMs: not readable through Windsor (Meta messaging permission) → founder checks in the app.
+Published: Reel «Christmas reveal — scary letters» (17943804780398705, documents, frame-0 hook = a feeling) + 3 stories. Trial Reel blocked again (too few followers) — retry only when followers grow; until then Mon/Wed/Fri/Sun trial attempts will keep failing.
+Lesson: still ~14 reach per Reel = followers only. Without Trial Reels the founder's own daily engagement on local accounts is the main way new people find us. Best signal so far: watch time (9.2 s on Christmas list) → stories that show a real result hold people.
+Next: Tue = carousel or image (not documents): «My kind of Christmas tree» image or «Wrapped · student edition» carousel; Wed Reel (NO-cember as normal Reel).
