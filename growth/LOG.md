@@ -215,3 +215,15 @@ Comments: 0 on all posts → nothing to reply to. DMs: not readable through Wind
 Published: Reel «Christmas reveal — scary letters» (17943804780398705, documents, frame-0 hook = a feeling) + 3 stories. Trial Reel blocked again (too few followers) — retry only when followers grow; until then Mon/Wed/Fri/Sun trial attempts will keep failing.
 Lesson: still ~14 reach per Reel = followers only. Without Trial Reels the founder's own daily engagement on local accounts is the main way new people find us. Best signal so far: watch time (9.2 s on Christmas list) → stories that show a real result hold people.
 Next: Tue = carousel or image (not documents): «My kind of Christmas tree» image or «Wrapped · student edition» carousel; Wed Reel (NO-cember as normal Reel).
+
+## 8 Dec 2026 — daily run (Tue)
+Numbers (Windsor, last 30 days): **9 followers (same as 7/12)**. Posts:
+- «A new chapter» carousel (2/12): reach 12, views 35, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, 2 likes, avg watch 6.3 s, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, avg watch 9.2 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 5, views 34, 1 like.
+- Christmas reveal Reel (7/12): reach 7, views 11, avg watch 3.1 s, skip 71% (1 day old).
+Comments: 0 on all posts → nothing to reply to. DMs: still not readable through Windsor (Meta messaging permission) → founder checks in the app.
+Published: carousel «Your 2026 Wrapped · student edition» (17943146553407474, format change after yesterday's Reel, humour, no documents) + 3 new stories (posts/2026-12-08-daily-stories: Wrapped teaser, «What would you want VELORA to remember?» 1–4, first «A bartender building an AI» story, text only). No Trial Reel (Tuesday).
+Lesson: reach per post stays at ~5–14 = only followers. Carousels collect views (34–35) from people swiping, Reels collect reach. Nothing has brought a follower since 4/12 → the founder's own daily engagement on local accounts is the lever; content alone won't move 9 followers.
+Next: Wed 9/12 = Reel (NO-cember, posts/2026-12-04-daily-nocember/reel.mp4 — re-check, normal Reel; also try it as Trial Reel). Thu image («My kind of Christmas tree» — careful, it shows documents again; or a new «Building VELORA, Day X» image).
