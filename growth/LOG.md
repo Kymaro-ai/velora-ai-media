@@ -227,3 +227,19 @@ Comments: 0 on all posts → nothing to reply to. DMs: still not readable throug
 Published: carousel «Your 2026 Wrapped · student edition» (17943146553407474, format change after yesterday's Reel, humour, no documents) + 3 new stories (posts/2026-12-08-daily-stories: Wrapped teaser, «What would you want VELORA to remember?» 1–4, first «A bartender building an AI» story, text only). No Trial Reel (Tuesday).
 Lesson: reach per post stays at ~5–14 = only followers. Carousels collect views (34–35) from people swiping, Reels collect reach. Nothing has brought a follower since 4/12 → the founder's own daily engagement on local accounts is the lever; content alone won't move 9 followers.
 Next: Wed 9/12 = Reel (NO-cember, posts/2026-12-04-daily-nocember/reel.mp4 — re-check, normal Reel; also try it as Trial Reel). Thu image («My kind of Christmas tree» — careful, it shows documents again; or a new «Building VELORA, Day X» image).
+
+## 9 Dec 2026 — daily run (Wed)
+Numbers (Windsor, last 30 days): **9 followers (same as 8/12; no change since 4/12)**. Posts:
+- «A new chapter» carousel (2/12): reach 12, views 35, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, 2 likes, avg watch 6.3 s, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, avg watch 9.2 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 6, views 37, 1 like.
+- Christmas reveal Reel (7/12): reach 7, views 11, avg watch 3.1 s, skip 71%.
+- Wrapped carousel (8/12): reach 3, views 15, 1 like (1 day old).
+- «VELORA Creators» Reel (9/12 18:03, NOT published by this task): reach 4, views 8, 1 like, avg watch 5.3 s, skip 75% (1 hour old).
+Comments: 0 on all posts → nothing to reply to. DMs: still not readable through Windsor → founder checks in the app.
+Feed post: skipped — the «VELORA Creators» Reel already went up today (rule: exactly 1 feed post a day). The NO-cember Reel would also have repeated yesterday's topic (students / quiz from PDF), so it stays ready for later (not before ~15/12).
+Published: 3 stories (posts/2026-12-09-daily-stories). Trial Reel blocked again (follower requirement).
+Flag for founder: the Creators Reel promises a reward (a month of VELORA Plus per 10 active people). If it was not him, he should check it; this task will not repeat or promote that offer until he confirms it.
+Lesson: 9 followers for 5 days; reach per post 3–14 = followers only. Content is consistent now; growth needs outside reach — the founder's own comments on local accounts, and Trial Reels once allowed.
+Next: Thu 10/12 = image (not quiz/students, not reminders): «Building VELORA, Day X» or «A bartender building an AI» image. Fri 11/12 = Reel (memory or voice, new real screen needed).
