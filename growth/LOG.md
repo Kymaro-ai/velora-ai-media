@@ -243,3 +243,19 @@ Published: 3 stories (posts/2026-12-09-daily-stories). Trial Reel blocked again 
 Flag for founder: the Creators Reel promises a reward (a month of VELORA Plus per 10 active people). If it was not him, he should check it; this task will not repeat or promote that offer until he confirms it.
 Lesson: 9 followers for 5 days; reach per post 3–14 = followers only. Content is consistent now; growth needs outside reach — the founder's own comments on local accounts, and Trial Reels once allowed.
 Next: Thu 10/12 = image (not quiz/students, not reminders): «Building VELORA, Day X» or «A bartender building an AI» image. Fri 11/12 = Reel (memory or voice, new real screen needed).
+
+## 10 Dec 2026 — daily run (Thu)
+Numbers (Windsor, last 30 days): **9 followers (same since 4/12)**. Posts:
+- «A new chapter» carousel (2/12): reach 12, views 35, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, avg watch 6.8 s, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, avg watch 9.3 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 6, views 37, 1 like.
+- Christmas reveal Reel (7/12): reach 7, views 11, avg watch 4.5 s, skip 71%.
+- Wrapped carousel (8/12): reach 4, views 22, 1 like.
+- «VELORA Creators» Reel (9/12 18:03, founder's session): reach 13, views 18, 2 likes, avg 3.8 s, skip 85%.
+- «Ask in yours» languages Reel (9/12 19:40, founder's session): reach 8, views 11, 2 likes, **1 save (first save in this chapter)**, avg 5.4 s, skip 88%.
+Windsor action history shows both 9/12 Reels came from the founder's own Claude session (same Windsor member) — not unknown publishers.
+Comments: 0 on all posts → nothing to reply to. DMs: still not readable through Windsor (Meta messaging permission) → founder checks in the app.
+Published: image «A bartender building an AI · 3» (18119799269136383) + 3 stories (posts/2026-12-10-daily-bartender). Format rotation: carousel (8/12) → Reels (9/12) → image (10/12). Headline changed from «No tech degree» to «Before the code, there were shifts» because the degree claim is not confirmed. No Trial Reel (Thursday).
+Lesson: the multilingual Reel got the first save — a practical, real-screen use case is what people keep. Reach still = followers only (4–14).
+Next: Fri 11/12 = Reel (trial day too; trial will be blocked until followers grow). Topic not languages/reminders/documents: memory («tell it once») or voice, real screen. Sat = carousel.
