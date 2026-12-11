@@ -5,7 +5,7 @@ Main goal: waitlist sign-ups (veloraaiapp.com). Then link clicks, profile visits
 
 ## What VELORA is
 AI assistant that remembers you, organises you and reaches out first. Global, starting with Cyprus and Greece.
-Available today: chat, voice, memory, tasks, documents. Everything else = "coming soon" (see website «What's coming»).
+Available today: chat, voice, memory, tasks, documents, and a business website builder (VELORA builds a business's website in front of you — founder confirmed 12/12: «Υπάρχει. Φτιάχνει»). Everything else = "coming soon" (see website «What's coming»).
 Founder story (usable): waiter, barman, delivery, driver, aluminium work; builds VELORA alone. His face/personal info only with his OK.
 Style: calm, premium, warm, never loud. Dark green #071C1B + gold #D8BB8A. NO people in visuals (founder 2/12). Real app screens only for "available now".
 

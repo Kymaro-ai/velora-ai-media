@@ -279,3 +279,6 @@ Published: 3 stories (posts/2026-12-11-daily-stories). Trial Reel blocked again 
 Flag for founder: today's roadmap carousel names public dates (January 2027, Spring 2027) and the Reel says VELORA «builds your business website». This task keeps NOT mentioning dates, and will not use the website-builder claim until the founder confirms it exists in the app today.
 Lesson: still 9 followers, reach 3–14 per post = followers only. Two feed posts in one day from two sessions split the little reach we have; better 1 a day. Outside reach (founder's comments on local accounts) remains the only lever until Trial Reels unlock.
 Next: Sat 12/12 = carousel (not roadmap, not documents): «Before VELORA / After VELORA» carousel (weekend chores, light humour). Sun 13/12 = weekly report + Reel (trial day).
+
+## 12 Dec 2026 — founder reply
+Website builder: founder confirmed it exists in the app today («Υπάρχει. Φτιάχνει»). Added to «Available today» in IG_RULES.md — can be shown with real screens. Public 2027 dates: no answer yet → still not mentioned by this task.
