@@ -259,3 +259,23 @@ Comments: 0 on all posts → nothing to reply to. DMs: still not readable throug
 Published: image «A bartender building an AI · 3» (18119799269136383) + 3 stories (posts/2026-12-10-daily-bartender). Format rotation: carousel (8/12) → Reels (9/12) → image (10/12). Headline changed from «No tech degree» to «Before the code, there were shifts» because the degree claim is not confirmed. No Trial Reel (Thursday).
 Lesson: the multilingual Reel got the first save — a practical, real-screen use case is what people keep. Reach still = followers only (4–14).
 Next: Fri 11/12 = Reel (trial day too; trial will be blocked until followers grow). Topic not languages/reminders/documents: memory («tell it once») or voice, real screen. Sat = carousel.
+
+## 11 Dec 2026 — daily run (Fri)
+Numbers (Windsor, last 30 days): **9 followers (same since 4/12)**. Posts:
+- «A new chapter» carousel (2/12): reach 12, views 35, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, avg watch 6.8 s, skip 71%.
+- Christmas list Reel (5/12): reach 14, views 26, avg watch 9.3 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 6, views 37, 1 like.
+- Christmas reveal Reel (7/12): reach 7, views 11, avg 4.5 s, skip 71%.
+- Wrapped carousel (8/12): reach 4, views 22, 1 like.
+- «VELORA Creators» Reel (9/12): reach 13, views 18, 2 likes, avg 3.8 s, skip 85%.
+- «Ask in yours» Reel (9/12): reach 8, views 12, 2 likes, 1 save, avg 4.9 s, skip 89%.
+- Bartender 3 image (10/12): reach 6, views 17, 0 likes.
+- Roadmap carousel (11/12 02:46, founder's session): reach 3, views 10, 1 like.
+- «Wait. Don't scroll.» Reel (11/12 18:58, founder's session): just published, no data yet.
+Comments: 0 on all posts → nothing to reply to. DMs: not readable through Windsor → founder checks in the app.
+Feed post: skipped — the founder's own session already published 2 feed posts today (roadmap carousel + Reel).
+Published: 3 stories (posts/2026-12-11-daily-stories). Trial Reel blocked again (follower requirement).
+Flag for founder: today's roadmap carousel names public dates (January 2027, Spring 2027) and the Reel says VELORA «builds your business website». This task keeps NOT mentioning dates, and will not use the website-builder claim until the founder confirms it exists in the app today.
+Lesson: still 9 followers, reach 3–14 per post = followers only. Two feed posts in one day from two sessions split the little reach we have; better 1 a day. Outside reach (founder's comments on local accounts) remains the only lever until Trial Reels unlock.
+Next: Sat 12/12 = carousel (not roadmap, not documents): «Before VELORA / After VELORA» carousel (weekend chores, light humour). Sun 13/12 = weekly report + Reel (trial day).
