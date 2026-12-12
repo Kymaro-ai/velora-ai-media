@@ -282,3 +282,24 @@ Next: Sat 12/12 = carousel (not roadmap, not documents): «Before VELORA / After
 
 ## 12 Dec 2026 — founder reply
 Website builder: founder confirmed it exists in the app today («Υπάρχει. Φτιάχνει»). Added to «Available today» in IG_RULES.md — can be shown with real screens. Public 2027 dates: no answer yet → still not mentioned by this task.
+
+## 12 Dec 2026 — daily run (Sat)
+Numbers (Windsor, cached): **9 followers (same since 4/12)**, following 0. Posts (lifetime):
+- «A new chapter» carousel (2/12): reach 12, views 35, 2 likes.
+- Morning briefing Reel (3/12): reach 14, views 29, avg 6.8 s, skip 71%.
+- Christmas list Reel (5/12): reach 15, views 27, avg 8.8 s, skip 93%.
+- Behind-the-scenes carousel (6/12): reach 6, views 37, 1 like.
+- Christmas reveal Reel (7/12): reach 8, views 12, avg 4.2 s, skip 75%.
+- Wrapped carousel (8/12): reach 4, views 22, 1 like.
+- Creators Reel (9/12): reach 14, views 19, 2 likes, avg 3.9 s, skip 79%.
+- «Ask in yours» Reel (9/12): reach 9, views 13, 2 likes, 1 save, avg 5.1 s, skip 80%.
+- Bartender 3 image (10/12): reach 6, views 18.
+- Roadmap carousel (11/12): reach 4, views 15, 1 like.
+- «Wait. Don't scroll.» Reel (11/12): reach 13, views 20, 1 like, avg 5.8 s, skip 79%.
+- «Got a paper?» Reel (12/12 09:13, founder's session): reach 10, views 18, avg 4.1 s, skip 92% (same day).
+Account, last 7 days: reach 9–18 a day; **non-follower reach rising: 10 on 11/12** (from 2–9). Profile link taps: 0 every day.
+Comments: 0 → nothing to reply to. DMs: Windsor still cannot read Direct messages (Meta messaging permission) → founder checks in the app.
+Feed post: skipped — the founder's own session published the «Got a paper» Reel at 09:13 (1 feed post a day).
+Published: 3 stories (posts/2026-12-12-daily-stories). No Trial Reel (Saturday).
+Lesson: 9 followers for 8 days. Reels reach 9–15, carousels/images 4–12; skip rate 80–93% → frame 0 still loses people. 0 link taps all week: the CTA reaches people, but nobody acts yet. Outside reach (founder's own comments) remains the lever.
+Next: Sun 13/12 = weekly report + Reel (trial day; trial will likely be blocked). Topic not documents (12/12 Reel) and not languages: website builder (now confirmed) needs a real screen recording from the founder, otherwise memory/«tell it once». Mon = carousel.
