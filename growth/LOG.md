@@ -303,3 +303,24 @@ Feed post: skipped — the founder's own session published the «Got a paper» R
 Published: 3 stories (posts/2026-12-12-daily-stories). No Trial Reel (Saturday).
 Lesson: 9 followers for 8 days. Reels reach 9–15, carousels/images 4–12; skip rate 80–93% → frame 0 still loses people. 0 link taps all week: the CTA reaches people, but nobody acts yet. Outside reach (founder's own comments) remains the lever.
 Next: Sun 13/12 = weekly report + Reel (trial day; trial will likely be blocked). Topic not documents (12/12 Reel) and not languages: website builder (now confirmed) needs a real screen recording from the founder, otherwise memory/«tell it once». Mon = carousel.
+
+## 13 Dec 2026 — daily run (Sun) + weekly report
+Numbers (Windsor, cached): **9 followers (same since 4/12)**, following 0, 14 media. Posts this week (lifetime):
+- Christmas reveal Reel (7/12): reach 8, views 12, avg 4.2 s, skip 75%.
+- Wrapped carousel (8/12): reach 4, views 22, 1 like.
+- Creators Reel (9/12): reach 14, views 19, 2 likes, avg 3.9 s, skip 79%.
+- «Ask in yours» Reel (9/12): reach 9, views 13, 2 likes, 1 save, avg 5.1 s, skip 80%.
+- Bartender 3 image (10/12): reach 6, views 18, 1 profile visit.
+- Roadmap carousel (11/12): reach 4, views 15, 1 like.
+- «Wait. Don't scroll.» Reel (11/12): reach 13, views 20, 1 like, avg 5.8 s, skip 79%.
+- «Got a paper?» Reel (12/12): reach 11, views 19, avg 3.9 s, skip 92%.
+- «That email» Reel (13/12 09:06, founder's session): reach 4, views 5, avg 6.3 s, skip 75% (same day).
+- «VELORA Shield» Reel (13/12 10:45, founder's session): reach 8, views 15, avg 1.8 s, skip 88% (same day).
+Account, 7 days: reach 9–18 a day, non-follower reach 2–10, profile link taps 0 every day, accounts engaged 0–2.
+Comments: 0 on every post → nothing to reply to. DMs: Windsor still cannot read Direct messages (Meta messaging permission) → founder checks in the app.
+Feed post: skipped — the founder's own session already published 2 Reels today.
+Published: 3 stories (posts/2026-12-13-daily-stories). Trial Reel not attempted (still 9 followers; blocked 4 times this week).
+Flag: the Shield Reel shows a price (€4.99/month) and a sensitive topic (gambling). This task stays away from Shield and prices until the founder says otherwise.
+Weekly lesson: 9 followers all week. Best reach: Creators (14) and «Wait. Don't scroll.» (13) Reels. Best hold: email Reel (6.3 s) and «Wait» (5.8 s). Only save: «Ask in yours». Weakest: carousels (reach 4) and the Shield Reel (1.8 s hold). Two sessions posting 2–3 feed posts a day split a tiny audience; 0 link taps means the CTA isn't converting yet.
+Next week: one feed post a day in total (if the founder posts, this task does stories only); Reels first (they reach 2–3× more than carousels); frame-0 hook as a feeling, real screen by second 2; ask the founder for one real website-builder screen recording. Mon 14/12 = carousel only if no founder post (not email/documents/languages).
+Engagement accounts suggested to the founder today (verified): @thebasecy, @universityofcyprus, @lostandfounddrinkery.
