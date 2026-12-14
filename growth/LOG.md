@@ -324,3 +324,24 @@ Flag: the Shield Reel shows a price (€4.99/month) and a sensitive topic (gambl
 Weekly lesson: 9 followers all week. Best reach: Creators (14) and «Wait. Don't scroll.» (13) Reels. Best hold: email Reel (6.3 s) and «Wait» (5.8 s). Only save: «Ask in yours». Weakest: carousels (reach 4) and the Shield Reel (1.8 s hold). Two sessions posting 2–3 feed posts a day split a tiny audience; 0 link taps means the CTA isn't converting yet.
 Next week: one feed post a day in total (if the founder posts, this task does stories only); Reels first (they reach 2–3× more than carousels); frame-0 hook as a feeling, real screen by second 2; ask the founder for one real website-builder screen recording. Mon 14/12 = carousel only if no founder post (not email/documents/languages).
 Engagement accounts suggested to the founder today (verified): @thebasecy, @universityofcyprus, @lostandfounddrinkery.
+
+## 14 Dec 2026 — daily run (Mon)
+Numbers (Windsor, cached): **9 followers (same since 4/12)**, following 0. Posts (lifetime):
+- Christmas reveal Reel (7/12): reach 8, views 12, avg 4.2 s, skip 75%.
+- Wrapped carousel (8/12): reach 4, views 22, 1 like.
+- Creators Reel (9/12): reach 14, views 19, 2 likes, avg 3.9 s, skip 79%.
+- «Ask in yours» Reel (9/12): reach 9, views 13, 2 likes, 1 save, avg 5.1 s, skip 80%.
+- Bartender 3 image (10/12): reach 6, views 18, 1 profile visit.
+- «Wait. Don't scroll.» Reel (11/12): reach 13, views 20, 1 like, avg 5.8 s, skip 79%.
+- Roadmap carousel (11/12): reach 4, views 15, 1 like.
+- «Got a paper?» Reel (12/12): reach 11, views 19, avg 3.9 s, skip 92%.
+- «That email» Reel (13/12): reach 4, views 5, avg 5.3 s, skip 75%.
+- Shield Reel (13/12): reach 9, views 16, 1 like, avg 1.8 s, skip 89%.
+- Name-change teaser Reel (14/12 10:02, founder's session): reach 6, views 9, avg 2.4 s, skip 83% (same day).
+Comments: 0 on every post → nothing to reply to. DMs: Windsor still cannot read Direct messages → founder checks in the app.
+Feed post: skipped — the founder's teaser Reel is today's feed post.
+Published: 3 stories, first ones in the NEW LOOK (midnight + gold + violet, wordmark only, no old logo): anticipation, Monday question, bartender 5 (posts/2026-12-14-daily-stories). No name, no hint, no date.
+Trial Reel: not attempted (still 9 followers; blocked every time).
+Lesson: the teaser holds only 2.4 s (skip 83%) — frame 0 needs one strong line readable instantly. Reach still = followers. The rename is the best hook we have had: build curiosity daily in stories, with questions people can answer.
+Next: Tue 15/12 = feed post only if the founder posts nothing: carousel in the new look, «Something new is coming» anticipation or «Building VELORA, Day X» (real screen, new colours). Old green drafts retired.
+Engagement accounts suggested today (verified): @cyprusinno, @cyprusuniversitytechnology, @universityofnicosia, @igersnicosia.
