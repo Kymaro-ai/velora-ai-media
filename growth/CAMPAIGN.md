@@ -1,6 +1,6 @@
 # Instagram campaign: "Speak. It's handled."
 
-Approved by the founder on 14 Dec 2026 ("start a proper campaign to collect followers, use roughly the same strategy as ChatGPT and Claude, with small differences"). The daily growth task follows this file. Nothing here overrides IG_RULES.md or the rules in the task prompt.
+Approved by the founder on 14 Dec 2026 ("start a proper campaign to collect followers, use roughly the same strategy as ChatGPT and Claude, with small differences"). Founder, 14 Dec 19:08: the audience is WORLDWIDE, content ONLY in English. The daily growth task follows this file. Nothing here overrides IG_RULES.md or the rules in the task prompt.
 
 The new name is SECRET until the founder announces the reveal. This repo is public: never write the new name in this repo, in captions, alt text, file names or comments before the reveal.
 
@@ -12,9 +12,9 @@ The new name is SECRET until the founder announces the reveal. This repo is publ
 ## Our version (the small differences)
 
 1. **One line, everywhere:** "Speak. It's handled." (like Claude's single line). End every Reel on it.
-2. **Everyday moments, but ours** (like ChatGPT, but local): bills and letters, exams, shifts, family, Cyprus life. Real app features only.
+2. **Everyday moments, but ours** (like ChatGPT): bills and letters, exams, shifts, family, busy weeks. Universal moments anyone, anywhere recognises. Real app features only.
 3. **It comes to you:** our main difference. Show the app reaching the person (morning briefing, 09:00 reminder, Sunday week), not a chat box waiting.
-4. **Greek, for real · made in Cyprus.** Local places in location tags, local hashtags.
+4. **Your language, for real.** It writes in 100+ languages and speaks about 80. Origin story: built by one person in Cyprus, made for everyone.
 5. **Build in public:** «A bartender building an AI» — honest founder story, no face, no private details.
 6. **Honesty as style:** never fake numbers, reviews or testimonials. Show real screens.
 
@@ -38,7 +38,7 @@ The new name is SECRET until the founder announces the reveal. This repo is publ
 - D3: Carousel "6 things that make us different" (from the website).
 - D4: Reel "A day with us" (07:30 briefing → 09:00 bill → 13:10 voice → 20:30 quiz → Sunday week).
 - D5: Founder story.
-- D6: Reel "Greek, for real".
+- D6: Reel "Your language, for real".
 - D7: Recap + question to the audience.
 
 ## Phase 2 — growth rhythm (4 weeks after the reveal)
@@ -49,7 +49,7 @@ The new name is SECRET until the founder announces the reveal. This repo is publ
 | Tue | Carousel «Save this»: useful list (e.g. "5 things to hand over this week") |
 | Wed | Reel «Say it once» |
 | Thu | Founder story / build in public |
-| Fri | Reel: local moment or «Greek, for real» |
+| Fri | Reel «Your language, for real» or a universal everyday moment |
 | Sat | Humour: «Before / After» |
 | Sun | «Your week» recap + question with numbered answers |
 
@@ -59,14 +59,14 @@ Stories every day: 1 question/poll, 1 teaser of today's post, 1 link-in-bio or s
 
 - Reply to every comment in the same run; ask questions people can answer with a number.
 - Share every Reel to Stories.
-- Location tags: Nicosia, Limassol, Paphos, Larnaca. Hashtags: 3–5, mix of local and topic.
-- Collab posts with Cyprus micro-creators (students, gyms, cafés, parents) — ONLY after the founder's «Ναι» for each one. No payment promised.
+- Hashtags: 3–5, topic-based and global (productivity, students, AI assistant, organisation). No location focus.
+- Collab posts with English-speaking micro-creators worldwide (students, productivity, busy parents, shift workers) — ONLY after the founder's «Ναι» for each one. No payment promised.
 - "Comment START and we send you the link": reply only to people who commented, never DM strangers.
 - Trial Reels: blocked by Instagram under the follower minimum. Retry weekly.
 
 ## Paid (later)
 
-After the first revenue and only with the founder's «Ναι»: boost the best Reel of the week, about €3–5 a day, Cyprus, 18–40.
+After the first revenue and only with the founder's «Ναι»: boost the best Reel of the week, about €3–5 a day, English-speaking countries, 18–40.
 
 ## What we measure (weekly, Sunday report)
 
