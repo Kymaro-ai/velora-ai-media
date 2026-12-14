@@ -15,7 +15,7 @@ The new name is SECRET until the founder announces the reveal. This repo is publ
 2. **Everyday moments, but ours** (like ChatGPT): bills and letters, exams, shifts, family, busy weeks. Universal moments anyone, anywhere recognises. Real app features only.
 3. **It comes to you:** our main difference. Show the app reaching the person (morning briefing, 09:00 reminder, Sunday week), not a chat box waiting.
 4. **Your language, for real.** It writes in 100+ languages and speaks about 80. Origin story: built by one person in Cyprus, made for everyone.
-5. **Build in public:** «A bartender building an AI» — honest founder story, no face, no private details.
+5. **Build in public:** «A 25-year-old building VELORA» (founder, 14 Dec) — young, hungry, building to win. No face, no private life, never past jobs.
 6. **Honesty as style:** never fake numbers, reviews or testimonials. Show real screens.
 
 ## Visual system (every post)
@@ -48,7 +48,7 @@ The new name is SECRET until the founder announces the reveal. This repo is publ
 | Mon | Reel «Say it once»: one spoken sentence → the result appears |
 | Tue | Carousel «Save this»: useful list (e.g. "5 things to hand over this week") |
 | Wed | Reel «Say it once» |
-| Thu | Founder story / build in public |
+| Thu | «A 25-year-old building it» / build in public |
 | Fri | Reel «Your language, for real» or a universal everyday moment |
 | Sat | Humour: «Before / After» |
 | Sun | «Your week» recap + question with numbered answers |
