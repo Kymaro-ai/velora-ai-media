@@ -345,3 +345,7 @@ Trial Reel: not attempted (still 9 followers; blocked every time).
 Lesson: the teaser holds only 2.4 s (skip 83%) — frame 0 needs one strong line readable instantly. Reach still = followers. The rename is the best hook we have had: build curiosity daily in stories, with questions people can answer.
 Next: Tue 15/12 = feed post only if the founder posts nothing: carousel in the new look, «Something new is coming» anticipation or «Building VELORA, Day X» (real screen, new colours). Old green drafts retired.
 Engagement accounts suggested today (verified): @cyprusinno, @cyprusuniversitytechnology, @universityofnicosia, @igersnicosia.
+
+## 14 Dec 2026 — founder reply (evening)
+«Δεν είμαι bartender. Είμαι απλά ένα παιδί 25 χρόνων που προσπαθεί να πετύχει… ακόμα και στα post θέλω να είσαι ambitious και σίγουρος… με σιγουριά και τόλμη.»
+→ Bartender series retired (story «A bartender building an AI · 5», 17917826733589701, was already live; expires in 24 h). New founder series: «A 25-year-old building VELORA». Bold, certain tone everywhere. Rules updated in IG_RULES.md; scheduled task prompt updated.

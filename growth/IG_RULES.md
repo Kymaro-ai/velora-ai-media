@@ -54,3 +54,8 @@ Forbidden: bought followers/likes, bots, mass follow/unfollow, spam DMs, fake re
 
 ## Decision 5 Dec 2026, 23:01
 Only Instagram. No Facebook, TikTok, Threads or LinkedIn (founder). Do not suggest them again.
+
+## Decision 14 Dec 2026, evening — founder: «Δεν είμαι bartender. Είμαι απλά ένα παιδί 25 χρόνων που προσπαθεί να πετύχει.»
+- The «A bartender building an AI» series is RETIRED. Never call the founder a bartender, waiter, barman, driver or aluminium worker again; never list past jobs.
+- Founder story from now on: «A 25-year-old building VELORA» — young, hungry, building to win. No face, no private life.
+- TONE in posts, captions, stories AND replies: ambitious, certain, bold. State what we do as fact. No "maybe", "perhaps", "if you'd like", no soft or apologetic lines. Confident, never rude, never fake (honesty rules still apply).
