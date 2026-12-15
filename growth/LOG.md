@@ -349,3 +349,16 @@ Engagement accounts suggested today (verified): @cyprusinno, @cyprusuniversityte
 ## 14 Dec 2026 — founder reply (evening)
 «Δεν είμαι bartender. Είμαι απλά ένα παιδί 25 χρόνων που προσπαθεί να πετύχει… ακόμα και στα post θέλω να είσαι ambitious και σίγουρος… με σιγουριά και τόλμη.»
 → Bartender series retired (story «A bartender building an AI · 5», 17917826733589701, was already live; expires in 24 h). New founder series: «A 25-year-old building VELORA». Bold, certain tone everywhere. Rules updated in IG_RULES.md; scheduled task prompt updated.
+
+## 15 Dec 2026 — daily run (Tue)
+Numbers (Windsor, cached; refresh on request not in plan): **9 followers (same since 4/12)**, following 0, 15 media before today's post.
+- Name-change teaser Reel (14/12): reach 7, views 10, avg 2.6 s, skip 86%.
+- «Wait. Don't scroll.» Reel (11/12): reach 13, views 20 — still the best reach; «That email» Reel best hold (5.3 s).
+Account, 7 days: reach 10–18 a day, non-follower reach 2–10 (3 on 14/12), profile link taps 0 every day, accounts engaged 0–2.
+Comments: 0 on every post → nothing to reply to. DMs: Windsor still has no Direct message permission → founder checks in the app.
+Feed post: no founder post today (Windsor action history) → published carousel «Say it once: Your head is not a to-do list» (6 slides, new look, gold→violet gradient word, 4 real features + 100+ languages, Phase 0 close). Format rotation: Reel (14/12) → carousel today → image next.
+Stories: 3 (teaser, Tuesday question 1–4, «A 25-year-old building VELORA · 2»). No name, no hint, no date.
+Trial Reel: not a trial day (Tue).
+Lesson: 11 days at 9 followers. Reels with a feeling in frame 0 reach 2–3× carousels; the teaser Reel lost people in 3 s (86%). Growth will not come from our 9 followers: it needs the founder's own comments on bigger accounts and a Collab. Carousel today tests whether "save-able" everyday content earns saves.
+Next: Wed 16/12 = image (not «Say it once» again): «A 25-year-old building VELORA» founder image or «Before / After» humour; trial day → retry Trial Reel only if followers grew (otherwise log). Need a NEW original Reel for Thu/Fri with a new original track.
+Engagement accounts suggested today (verified, worldwide): @aliabdaal, @mattdavella, @rowancheung.
