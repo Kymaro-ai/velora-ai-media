@@ -362,3 +362,17 @@ Trial Reel: not a trial day (Tue).
 Lesson: 11 days at 9 followers. Reels with a feeling in frame 0 reach 2–3× carousels; the teaser Reel lost people in 3 s (86%). Growth will not come from our 9 followers: it needs the founder's own comments on bigger accounts and a Collab. Carousel today tests whether "save-able" everyday content earns saves.
 Next: Wed 16/12 = image (not «Say it once» again): «A 25-year-old building VELORA» founder image or «Before / After» humour; trial day → retry Trial Reel only if followers grew (otherwise log). Need a NEW original Reel for Thu/Fri with a new original track.
 Engagement accounts suggested today (verified, worldwide): @aliabdaal, @mattdavella, @rowancheung.
+
+## 16 Dec 2026 — daily run (Wed)
+Numbers (Windsor): **9 followers (same since 4/12)**, following 0. Account reach: 10, 16, 14, 13, 12, 9 (10–15/12) — falling slowly; profile link taps 0 every day.
+- «Say it once» carousel (15/12): reach 4, views 24, 0 likes/saves/shares.
+- Teaser Reel (14/12): reach 7, views 10, avg 2.6 s.
+- Best still: «Christmas list» Reel (5/12) reach 15, avg 8.8 s; morning-briefing Reel (3/12) reach 14, avg 6.8 s; Creators Reel reach 14.
+Comments: 0 on every post → nothing to reply to. DMs: Windsor still has no Direct message permission → founder checks in the app.
+Trends: checked (see TRENDS.md). Used «December Really Said…» (peaking IG text hook) as a Before / After image.
+Feed post: no founder post today → image «December really said "all of it. now."» (18133862662863552). Rotation: Reel 14 → carousel 15 → image 16 → Reel next.
+Stories: 3 (teaser, Wednesday question 1–4, «A 25-year-old building VELORA · 3»). No name, no hint, no date.
+Trial Reel: not attempted (9 followers, blocked every time).
+Lesson: our two best Reels ever (5/12, 3/12) held 7–9 s with a clear everyday moment in frame 0. Carousels and images reach 4–6. Tomorrow must be a NEW Reel (new original music), frame 0 = a feeling.
+Next: Thu 17/12 = Reel (not Before/After, not December list): «A 25-year-old building VELORA» or an everyday-moment «Say it once» Reel with a real screen by second 2. Prepare «Leave it in 2026» Reel for 27–31 Dec.
+Engagement accounts suggested today (verified): @tomfrankly, @fortelabsco, @mrwhosetheboss.
