@@ -376,3 +376,15 @@ Trial Reel: not attempted (9 followers, blocked every time).
 Lesson: our two best Reels ever (5/12, 3/12) held 7–9 s with a clear everyday moment in frame 0. Carousels and images reach 4–6. Tomorrow must be a NEW Reel (new original music), frame 0 = a feeling.
 Next: Thu 17/12 = Reel (not Before/After, not December list): «A 25-year-old building VELORA» or an everyday-moment «Say it once» Reel with a real screen by second 2. Prepare «Leave it in 2026» Reel for 27–31 Dec.
 Engagement accounts suggested today (verified): @tomfrankly, @fortelabsco, @mrwhosetheboss.
+
+## 17 Dec 2026 — daily run (Thu) — reveal day
+Numbers (Windsor): **9 followers (same since 4/12)**, following 0, 18 media, account @lyrnix.ai. Reach a day: 16, 14, 13, 12, 9, 6, 9 (11–17/12); non-follower reach 2 today; profile link taps 0 every day.
+- Reveal Reel «Goodbye, VELORA. Hello, Lyrnix.» (14:20): reach 6, views 11, 1 like, avg 3.2 s, skip 100% (first hours only).
+- «December really said» image (16/12): reach 3, views 8. «Say it once» carousel (15/12): reach 4, views 24.
+- Best Reel in the last 7 days still «Wait. Don't scroll.» (reach 13, 5.6 s).
+Stories 16/12: reach 7–8 each, 0 replies.
+Comments: 0 → nothing to reply to. DMs: Windsor still has no Direct message permission → founder checks in the app.
+Feed post: reveal Reel already published today → no second feed post. Stories: 2 new (day-one question 1–4, «A 25-year-old building Lyrnix · 4») + reveal story = 3. First stories with orb + LYRNIX wordmark.
+Lesson: reach is shrinking (16 → 6–9) with 9 followers; the reveal is a moment for people who already know us, not for strangers. Strangers need a feeling in frame 0 (tomorrow's film) and outside activity (founder comments on bigger accounts).
+Next: Fri 18/12 = film «Where did all your time go?» (Reel, thumb_offset 15500) + Story share; trial day → retry Trial Reel only if followers > 9. Then rotation: carousel 19/12, image 20/12.
+Engagement accounts suggested today (verified): @lvanderkam, @jamesclear, @_rubygranger, @sierra.honeycutt.
