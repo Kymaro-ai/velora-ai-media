@@ -46,3 +46,17 @@ Check before every post: type, format, feature, tone, CTA must differ from the p
 **17 Dec 2026, 14:20 — THE REVEAL IS DONE.** Founder moved it to today («Τώρα, μαζί»). Name: **Lyrnix** (Greek «Το Lyrnix», English "it"). Instagram is now **@lyrnix.ai**. Website lyrnix.com, app app.lyrnix.com. Phase 1 starts. Next feed post (18 Dec): the approved 20 s film «Where did all your time go?» — file brand/lyrnix/film-x13/lyrnix-x13-music-v6.mp4 in the app repo (copy it here under posts/2026-12-18-time/ before publishing).
 | 17 Dec 2026 | 19:2x | Story ×2 (Lyrnix look: orb + LYRNIX wordmark) | Stories (image) | «Day one · Thursday question: What does Lyrnix take off your plate first?» 1–4 · «A 25-year-old building Lyrnix · 4: New name. Same hunger. Bigger aim.» (+ reveal Reel story of 14:20 = 3 today) | Question / founder (bold) | What does Lyrnix take off your plate first? · New name. Same hunger. Bigger aim. | Reply with the number / lyrnix.com · link in bio | 17857867254697260, 18580521112072014 (posts/2026-12-17-daily-stories) |
 | 17 Dec 2026 | – | – | Feed post — skipped (reveal Reel 14:20 is today's feed post) · Trial Reel — not a trial day (Thu) | – | – | – | – | – |
+| 18 Dec 2026 | ~19:05 | Everyday moment / reflection (trend: year-end «I feel like I haven't done much this year» / where-did-the-year-go) | Reel 20 s (+ Story share) | Where did all your time go? — chat writes the message (WhatsApp/SMS/Email), tasks & calendar, voice; ends «Speak. It's handled.» (founder-approved film, cover thumb_offset 15500) | Bold / reflective | Where did all your time go? ⏳ | Send-prompt «Send this to the friend who says "where did December go?"» + lyrnix.com — link in bio | 18116509136269178 (story 18660166399051222) |
+| 18 Dec 2026 | ~19:10 | Story ×2 (Lyrnix look) | Stories (image) | «Friday question: Where did your 2026 time really go?» 1–4 · «A 25-year-old building Lyrnix · 5: Everyone wants more time. I'm building it.» | Question / founder (bold) | Where did your 2026 time really go? · Everyone wants more time. | Reply with the number / lyrnix.com · link in bio | 17959164486336302, 18452020858176229 (posts/2026-12-18-daily-stories) |
+| 18 Dec 2026 | – | – | Trial Reel — not attempted (Fri) | – | – | – | – | Still 9 followers; every earlier attempt blocked («too few followers»). Retry when followers grow. |
+
+### Reel post-mortems (VIRAL MANDATE B) — written 18 Dec 2026
+- 3/12 Morning briefing «It's 7:59»: reach 14, avg 6.8 s, skip 71% (lowest) — a clock-time moment in frame 0 held best. 0 shares.
+- 5/12 Christmas list: reach 15 (best), avg 8.8 s (best), skip 93% — question hook + seasonal list kept those who stayed; most skipped frame 0.
+- 7/12 Scary letters: reach 8, avg 4.2 s, skip 75%. Emotional line but slow start.
+- 9/12 Creators: reach 14, avg 3.9 s. 9/12 «Ask in yours»: reach 9, avg 5.1 s, 1 save (only save on a Reel).
+- 11/12 «Wait. Don't scroll.»: reach 14, avg 5.3 s, skip 80% — pattern-break hook works for reach, not for hold.
+- 12/12 Paper: reach 11, avg 3.9 s, skip 92%. 13/12 Email: reach 5, avg 5.3 s. 13/12 Shield: reach 9, avg 1.8 s (worst hold).
+- 14/12 Teaser «Something big»: reach 7, avg 2.6 s — vague teaser loses people.
+- 17/12 Reveal «Goodbye, VELORA»: reach 11, views 17, 2 likes, avg 4.0 s, skip 100%, 0 shares — brand moment, means nothing to strangers.
+Pattern: 0 shares on every Reel ever. Best hold = an everyday moment or a question in frame 0 (3/12, 5/12). Brand/teaser hooks lose. → Next Reels: relatable moment in frame 0 + an explicit send-to-a-friend line on screen, 7–15 s.

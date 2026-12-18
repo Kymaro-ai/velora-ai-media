@@ -22,3 +22,13 @@ Seen (socialpilot.co IG Reels trends, published 14/12; virlo.ai/trends/2026-12 a
 Used today: none for the feed — the founder's reveal Reel (14:20) is today's feed post. Stories used the rename itself as the hook (our own moment).
 Tomorrow's film «Where did all your time go?» fits the rising year-end reflection mood (Wrapped / nostalgic POV) — on time.
 Prediction: «Wrapped»-style recaps peak 20–31 Dec. Prepare a carousel «Your 2026, handled» / «Lyrnix 2026 Wrapped: build in public» (real numbers only, no fake stats) for ~21–23 Dec; then «Leave it in 2026» Reel 27–31 Dec.
+
+## 18 Dec 2026 (Fri)
+Seen (socialpilot.co IG Reels trends, published 14/12; startups.co.uk «social media trends December 2026»; virlo.ai/trends/2026-12 — no new TikTok trend after 27/10 listed):
+- «I feel like I haven't done much this year» — on-screen text, then one photo per month; payoff = you did more than you thought (IG/TikTok) — RISING.
+- «ChatGPT Wrapped» AI-chat year recap (IG) — RISING.
+- «Dear Santa, I'm a size…» unusual-wish joke, made for group chats — rising.
+- «December Really Said…» — PEAK (used 16/12, done).
+- Cozy instrumental holiday audio («December Magic», «Hot Cocoa Swing») — rising; licensed → mood only, our own music.
+Used: year-end reflection («where did the year / time go») — today's film «Where did all your time go?» fits it directly + a send-to-a-friend line in the caption. Why: universal, December anxiety, no licensed audio, real features only.
+Prediction: «I haven't done much this year» month-by-month recaps will peak ~26–31 Dec. Our honest version: a Reel «I feel like I didn't build much this year» → month by month of building Lyrnix (real milestones only, no fake numbers), founder series, ~27–29 Dec. «Leave it in 2026» still planned for 30–31 Dec.

@@ -388,3 +388,14 @@ Feed post: reveal Reel already published today → no second feed post. Stories:
 Lesson: reach is shrinking (16 → 6–9) with 9 followers; the reveal is a moment for people who already know us, not for strangers. Strangers need a feeling in frame 0 (tomorrow's film) and outside activity (founder comments on bigger accounts).
 Next: Fri 18/12 = film «Where did all your time go?» (Reel, thumb_offset 15500) + Story share; trial day → retry Trial Reel only if followers > 9. Then rotation: carousel 19/12, image 20/12.
 Engagement accounts suggested today (verified): @lvanderkam, @jamesclear, @_rubygranger, @sierra.honeycutt.
+
+## 18 Dec 2026 — daily run (Fri)
+Numbers (Windsor): **9 followers (same since 4/12)**. Account reach a day: 14, 13, 12, 9, 6, 14 (12–17/12); 5 so far today. Reveal Reel (17/12): reach 11, views 17, 2 likes, avg 4.0 s, skip 100%, 0 shares.
+Post-mortems for every Reel written in IG_LOG.md. Key: 0 shares on any Reel ever; best hold = everyday moment / question in frame 0 (3/12, 5/12).
+Comments: 0 on every post → nothing to reply to. DMs: Windsor has no Direct message permission → founder checks in the app.
+Feed post: founder-approved film «Where did all your time go?» (20 s, cover 15.5 s) → 18116509136269178 + story share. Caption adds a send-to-a-friend prompt (first test of the "sends" signal).
+Stories: 3 (Reel share, Friday question 1–4, «A 25-year-old building Lyrnix · 5»).
+Trial Reel: not attempted (9 followers).
+Lesson: the reveal reached 11 but held nobody to the end; strangers don't care about our name. From 19/12 every Reel opens on a relatable moment and puts the send-line ON SCREEN, 7–15 s, loopable end.
+Next: Sat 19/12 = new Reel (not «time» again): relatable POV everyday moment, e.g. «POV: you said "I'll remember it" (you didn't)» → say it once → reminder arrives; send-to-friend on screen; new original music. Prepare «I didn't build much this year» founder Reel for 27–29 Dec.
+Engagement accounts suggested today (verified): @mkbhd, @melrobbins, @gretchenrubin, @keepproductive.
