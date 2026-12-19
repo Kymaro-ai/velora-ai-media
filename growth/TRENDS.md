@@ -32,3 +32,13 @@ Seen (socialpilot.co IG Reels trends, published 14/12; startups.co.uk «social m
 - Cozy instrumental holiday audio («December Magic», «Hot Cocoa Swing») — rising; licensed → mood only, our own music.
 Used: year-end reflection («where did the year / time go») — today's film «Where did all your time go?» fits it directly + a send-to-a-friend line in the caption. Why: universal, December anxiety, no licensed audio, real features only.
 Prediction: «I haven't done much this year» month-by-month recaps will peak ~26–31 Dec. Our honest version: a Reel «I feel like I didn't build much this year» → month by month of building Lyrnix (real milestones only, no fake numbers), founder series, ~27–29 Dec. «Leave it in 2026» still planned for 30–31 Dec.
+
+## 19 Dec 2026 (Sat)
+Seen (socialpilot.co IG Reels trends, published 14/12; socialpilot.co TikTok trends 1–10/12; blog.mean.ceo IG Reels trends Dec 2026, 9/12; HELLO! 15/12 on the «2027 ick list»; virlo.ai/trends/2026-12 — no new TikTok trend since 8/11 itemised):
+- «2027 ick list» — instead of goals, list the habits and drains you are leaving behind (viral via a big self-help creator's TikTok, press 15/12) — RISING, early.
+- «ChatGPT Wrapped» AI-chat year recap (IG) — RISING.
+- Year-end recap / «lessons learned» / «predictions for 2027» (founders, brands) — rising into 31/12.
+- «December Really Said…» — PEAK (used 16/12).
+- Cozy instrumental holiday audio («December Magic», «Hot Cocoa Swing») — rising; licensed → mood only.
+Used: «2027 ick list» as our Reel «My 2027 ick list» (13.6 s). Why: it is early (not peaked), universal, list format fits "say it once" perfectly, a send-line comes naturally ("send this to your 'I'll remember it' friend"), no licensed audio, real features only. We did not name or copy the creator.
+Prediction: from ~26 Dec «ick list» / «what I'm leaving in 2026» will peak together with New Year resets; first-week-of-January «back to work, new system» content will rise from 1–4 Jan. Plan: 27–29 Dec founder Reel «I didn't build much this year» (real milestones only); 30–31 Dec «Leave it in 2026» (second hook of today's idea if today wins); 3–4 Jan «Monday reset: your week, laid out» (coming-up week view).

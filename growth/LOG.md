@@ -399,3 +399,16 @@ Trial Reel: not attempted (9 followers).
 Lesson: the reveal reached 11 but held nobody to the end; strangers don't care about our name. From 19/12 every Reel opens on a relatable moment and puts the send-line ON SCREEN, 7–15 s, loopable end.
 Next: Sat 19/12 = new Reel (not «time» again): relatable POV everyday moment, e.g. «POV: you said "I'll remember it" (you didn't)» → say it once → reminder arrives; send-to-friend on screen; new original music. Prepare «I didn't build much this year» founder Reel for 27–29 Dec.
 Engagement accounts suggested today (verified): @mkbhd, @melrobbins, @gretchenrubin, @keepproductive.
+
+## 19 Dec 2026 — daily run (Sat)
+Numbers (Windsor, cache — refresh on request not in plan): **9 followers (same since 4/12)**. Account reach a day: 13, 12, 9, 6, 14, 12 (13–18/12); non-follower reach 3–6 on the days it shows; profile link taps 0 every day; shares 0 every day.
+- «Where did all your time go?» (18/12, ~24 h): reach 3, views 8, avg 5.9 s, skip 100%, 0 shares.
+- Reveal (17/12): reach 11, views 17, 2 likes, avg 4.0 s.
+Comments: 0 on every post → nothing to reply to. DMs: Windsor still has no Direct message permission (instagram_business_manage_messages) → founder checks in the app.
+Trend: «2027 ick list» (rising, early). Feed post: Reel «My 2027 ick list» 13.6 s, own new music, send-line on screen (18026289032950226) + story share.
+Stories: 3 (Reel share, Saturday question 1–4, «A 25-year-old building Lyrnix · 6»).
+Trial Reel: not a trial day (Sat).
+Raw-URL note: raw.githubusercontent.com/…/main/ returned 404 for ~1 min after push (CDN lag); published from the commit-SHA URL instead (same public file).
+Lesson: the film held 5.9 s but was 20 s long and reached only 3 — length and a slow first frame cost reach. Today tests: shorter (13.6 s), a new line every 1.4 s, send-line on screen. Compare tomorrow.
+Next: Sun 20/12 = weekly report + a NON-list format (not ick list again): carousel «Your week, laid out» or a Sunday «Before / After» Reel; trial day → retry Trial Reel only if followers > 9.
+Engagement accounts suggested today (verified): @mariekondo, @marieforleo, @timferriss, @studywithjess.
